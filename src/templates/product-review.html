@@ -1,0 +1,146 @@
+<nav class="container breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/categories/">Categories</a></li>
+    <li><a href="/categories/{{CATEGORY_SLUG}}/">{{CATEGORY_SHORT}}</a></li>
+    <li aria-current="page">{{NAME}}</li>
+  </ol>
+</nav>
+
+<header class="page-header">
+  <div class="container page-header__inner">
+    <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.75rem;">
+      <span class="kicker">{{CATEGORY_NAME}}</span>
+      {{STATUS_BADGE}}
+    </div>
+    <h1>{{NAME}}</h1>
+    <p class="lead">{{SHORT_DESCRIPTION}}</p>
+    <div class="page-meta">
+      <span>By <a href="{{AUTHOR_URL}}"><strong>{{AUTHOR_NAME}}</strong></a></span>
+      <span>Brand: <strong>{{BRAND}}</strong></span>
+      <span>Method: <strong>{{METHOD_LABEL}}</strong></span>
+      <span class="tabular">Updated <time datetime="{{LAST_UPDATED_ISO}}">{{LAST_UPDATED_DISPLAY}}</time></span>
+    </div>
+  </div>
+</header>
+
+<div class="container article-layout">
+  <article class="article-main prose">
+    {{SAMPLE_BANNER}}
+
+    <figure class="review-figure">
+      <picture>
+        {{WEBP_SOURCE}}
+        <img src="{{IMAGE_FALLBACK}}" alt="{{IMAGE_ALT}}" width="{{IMAGE_WIDTH}}" height="{{IMAGE_HEIGHT}}" fetchpriority="high" decoding="async">
+      </picture>
+      <figcaption>{{IMAGE_CAPTION}}</figcaption>
+    </figure>
+
+    <section class="glance-box" id="at-a-glance" aria-labelledby="glance-heading">
+      <h2 class="glance-box__title" id="glance-heading" style="margin:0 0 1rem; padding:0; border:0;">At a glance</h2>
+      <div class="glance-grid">
+        <div class="glance-item">
+          <div class="glance-item__label">Best for</div>
+          <div class="glance-item__value">{{BEST_FOR}}</div>
+        </div>
+        <div class="glance-item">
+          <div class="glance-item__label">Who should avoid it</div>
+          <div class="glance-item__value">{{AVOID_SUMMARY}}</div>
+        </div>
+        <div class="glance-item">
+          <div class="glance-item__label">Category</div>
+          <div class="glance-item__value"><a href="/categories/{{CATEGORY_SLUG}}/">{{CATEGORY_NAME}}</a></div>
+        </div>
+        <div class="glance-item">
+          <div class="glance-item__label">Pricing note</div>
+          <div class="glance-item__value">Check live price &amp; availability on Amazon</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pros-cons" aria-labelledby="pros-cons-heading">
+      <h2 id="pros-cons-heading">Pros &amp; cons</h2>
+      <div class="ledger">
+        <div class="ledger__col ledger__col--pros">
+          <div class="ledger__heading">Strengths</div>
+          <ul class="ledger__list">
+            {{PROS_LIST}}
+          </ul>
+        </div>
+        <div class="ledger__col ledger__col--cons">
+          <div class="ledger__heading">Trade-offs</div>
+          <ul class="ledger__list">
+            {{CONS_LIST}}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="fit" aria-labelledby="fit-heading">
+      <h2 id="fit-heading">Who should buy it — and who should skip it</h2>
+      <h3>Consider this if</h3>
+      <ul>
+        {{BUY_LIST}}
+      </ul>
+      <h3>Look elsewhere if</h3>
+      <ul>
+        {{AVOID_LIST}}
+      </ul>
+    </section>
+
+    <section id="specifications" aria-labelledby="specs-heading">
+      <h2 id="specs-heading">Key specifications</h2>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <tbody>
+            {{SPECS_ROWS}}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {{REVIEW_SECTIONS}}
+
+    <section class="verdict-panel" id="bottom-line" aria-labelledby="bottom-line-heading">
+      <span class="kicker">Bottom Line</span>
+      <h2 id="bottom-line-heading">Editorial takeaway</h2>
+      <p>{{BOTTOM_LINE}}</p>
+      <div class="verdict-panel__actions">
+        {{AFFILIATE_CTA_INLINE}}
+        {{COMPARISON_LINK}}
+      </div>
+      <p class="rail-cta-note">{{AFFILIATE_NOTE}}</p>
+    </section>
+  </article>
+
+  <aside class="article-rail" aria-label="Review summary and navigation">
+    <div class="rail-card">
+      <div class="rail-card__title">On this page</div>
+      <ul class="toc-list">
+        <li><a href="#at-a-glance">At a glance</a></li>
+        <li><a href="#pros-cons">Pros &amp; cons</a></li>
+        <li><a href="#fit">Who should buy / skip</a></li>
+        <li><a href="#specifications">Key specifications</a></li>
+        {{TOC_EXTRA_ITEMS}}
+        <li><a href="#bottom-line">Bottom line</a></li>
+      </ul>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-card__title">Retailer check</div>
+      {{AFFILIATE_CTA_RAIL}}
+      <p class="rail-cta-note">{{AFFILIATE_NOTE}}</p>
+    </div>
+
+    <div class="rail-card">
+      <div class="rail-card__title">Share &amp; standards</div>
+      <div style="display:flex; flex-direction:column; gap:0.55rem; font-size:0.86rem;">
+        <button type="button" class="btn btn--secondary" data-copy-text="{{CANONICAL_URL}}" style="width:100%;">Copy link to this page</button>
+        <a href="/editorial-policy/">How we evaluate &rarr;</a>
+        <a href="/affiliate-disclosure/">Affiliate disclosure &rarr;</a>
+      </div>
+    </div>
+  </aside>
+</div>
+
+{{RELATED_PRODUCTS_SECTION}}

@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "fashion",
+    "indexLabel": "03",
+    "name": "Fashion & Apparel",
+    "shortName": "Fashion",
+    "pinterestBoard": "Timeless Everyday Wardrobe Staples",
+    "tagline": "Wardrobe staples built to outlast trends.",
+    "description": "Paused for initial launch to keep focus sharp on Home & Kitchen and Everyday & Travel. Copy back into categories.json anytime to activate.",
+    "metaDescription": "Calm, material-first reviews and buying guides for everyday Fashion & Apparel at BigBird Reviews.",
+    "lastUpdated": "2026-12-16"
+  },
+  {
+    "slug": "electronics",
+    "indexLabel": "04",
+    "name": "Electronics & Tech",
+    "shortName": "Electronics",
+    "pinterestBoard": "Clean Desk & Everyday Tech",
+    "tagline": "Less spec-sheet noise, more daily clarity.",
+    "description": "Paused for initial launch to keep focus sharp on Home & Kitchen and Everyday & Travel. Copy back into categories.json anytime to activate.",
+    "metaDescription": "Practical Electronics & Tech product briefs, comparisons, and guides from BigBird Reviews.",
+    "lastUpdated": "2026-12-16"
+  }
+]

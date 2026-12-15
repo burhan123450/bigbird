@@ -1,0 +1,142 @@
+[
+  {
+    "type": "Category",
+    "title": "Home & Kitchen",
+    "description": "Tools and organizers that earn permanent counter space.",
+    "url": "/categories/home-kitchen/",
+    "category": "Home & Kitchen",
+    "keywords": "Straightforward evaluations of kettles, coffee gear, pantry storage, and everyday household essentials — separating durable daily drivers from gimmicks.",
+    "isSample": false
+  },
+  {
+    "type": "Category",
+    "title": "Everyday & Travel",
+    "description": "Dependable carry for commutes and carry-ons.",
+    "url": "/categories/everyday-travel/",
+    "category": "Everyday & Travel",
+    "keywords": "Backpacks, packing cubes, organizers, and low-fuss travel essentials assessed for stitching, pocket layout, comfort, and practical everyday loadouts.",
+    "isSample": false
+  },
+  {
+    "type": "Review Brief",
+    "title": "Fieldline Electric Gooseneck Kettle (Sample)",
+    "description": "Fictional demonstration entry showing how a Kitchen appliance review layout handles pour-control trade-offs, specs, and clear disclosures without fake ratings or prices.",
+    "url": "/reviews/fieldline-gooseneck-kettle-sample/",
+    "category": "Home & Kitchen",
+    "brand": "Demo Brand — Sample Data",
+    "keywords": "kettle gooseneck coffee bar kitchen pour over countertop",
+    "isSample": true
+  },
+  {
+    "type": "Review Brief",
+    "title": "Hearthstone Ceramic Pour-Over Set (Sample)",
+    "description": "Fictional sample brief illustrating a non-electric manual coffee maker paired against our gooseneck kettle entry in the comparison matrix.",
+    "url": "/reviews/hearthstone-ceramic-pourover-sample/",
+    "category": "Home & Kitchen",
+    "brand": "Demo Brand — Sample Data",
+    "keywords": "coffee pour over ceramic dripper carafe kitchen",
+    "isSample": true
+  },
+  {
+    "type": "Review Brief",
+    "title": "Pantryline Glass Storage Jar Set (Sample)",
+    "description": "Fictional Home & Kitchen organization template showing how to cover lid seals, stackable shelf fit, glass weight, and dishwashing limits honestly.",
+    "url": "/reviews/pantryline-glass-storage-jars-sample/",
+    "category": "Home & Kitchen",
+    "brand": "Demo Brand — Sample Data",
+    "keywords": "pantry organization glass jars kitchen storage airtight containers home",
+    "isSample": true
+  },
+  {
+    "type": "Review Brief",
+    "title": "Wayfarer Waxed Canvas Daypack (Sample)",
+    "description": "Fictional Everyday & Travel sample brief highlighting how carry volume, laptop fit, strap ergonomics, and weather-resistance notes are presented.",
+    "url": "/reviews/wayfarer-waxed-daypack-sample/",
+    "category": "Everyday & Travel",
+    "brand": "Demo Brand — Sample Data",
+    "keywords": "backpack daypack travel commuter waxed canvas carry-on",
+    "isSample": true
+  },
+  {
+    "type": "Review Brief",
+    "title": "Transitfold Packing Cube Set (Sample)",
+    "description": "Fictional travel organizer template showing how to cover fabric denier, zipper stress, compression reality, and suitcase dimensions plainly.",
+    "url": "/reviews/transitfold-packing-cubes-sample/",
+    "category": "Everyday & Travel",
+    "brand": "Demo Brand — Sample Data",
+    "keywords": "packing cubes carry-on packing travel organizer suitcase weekend trip",
+    "isSample": true
+  },
+  {
+    "type": "Comparison",
+    "title": "Sample Comparison: Electric Gooseneck Kettle vs. Ceramic Pour-Over Set",
+    "description": "A fictional side-by-side demonstration showing how BigBird Reviews lines up shared specs, different form factors, key trade-offs, and direct links without fake winner badges.",
+    "url": "/compare/kettle-vs-ceramic-dripper-sample/",
+    "category": "Home & Kitchen",
+    "keywords": "compare versus side by side",
+    "isSample": true
+  },
+  {
+    "type": "Buying Guide",
+    "title": "How to Choose a Pour-Over Coffee Setup Without Overbuying",
+    "description": "A calm, practical checklist covering dripper materials, kettle spout control, filter costs, and cleaning habits before you buy.",
+    "url": "/guides/how-to-choose-a-pour-over-coffee-setup/",
+    "category": "Home & Kitchen",
+    "keywords": "guide checklist how to choose",
+    "isSample": false
+  },
+  {
+    "type": "Buying Guide",
+    "title": "What Actually Matters in an Everyday Commuter Daypack",
+    "description": "Six straightforward questions covering laptop clearance, pocket layout, rain resistance, hardware durability, and comfortable carry weight.",
+    "url": "/guides/everyday-carry-daypack-checklist/",
+    "category": "Everyday & Travel",
+    "keywords": "guide checklist how to choose",
+    "isSample": false
+  },
+  {
+    "type": "Policy & Info",
+    "title": "About BigBird Reviews",
+    "description": "Who we are, what our tagline means, and why BigBird Reviews focuses on calm, transparent product evaluations.",
+    "url": "/about/",
+    "category": "Publication",
+    "keywords": "about contact disclosure privacy editorial policy",
+    "isSample": false
+  },
+  {
+    "type": "Policy & Info",
+    "title": "Contact Us",
+    "description": "Send corrections, product suggestions, privacy requests, or media inquiries to BigBird Reviews.",
+    "url": "/contact/",
+    "category": "Get in Touch",
+    "keywords": "about contact disclosure privacy editorial policy",
+    "isSample": false
+  },
+  {
+    "type": "Policy & Info",
+    "title": "Privacy Policy",
+    "description": "Plain-English Privacy Policy for BigBird Reviews covering server logs, outbound Amazon affiliate links, and contact emails.",
+    "url": "/privacy-policy/",
+    "category": "Legal",
+    "keywords": "about contact disclosure privacy editorial policy",
+    "isSample": false
+  },
+  {
+    "type": "Policy & Info",
+    "title": "Affiliate Disclosure",
+    "description": "Amazon Associates and FTC affiliate disclosure explaining how BigBird Reviews earns commissions while staying independent.",
+    "url": "/affiliate-disclosure/",
+    "category": "Transparency",
+    "keywords": "about contact disclosure privacy editorial policy",
+    "isSample": false
+  },
+  {
+    "type": "Policy & Info",
+    "title": "Editorial Policy",
+    "description": "Our standards for evaluation labels, zero fake ratings, honest update dates, corrections, and tool transparency.",
+    "url": "/editorial-policy/",
+    "category": "Standards",
+    "keywords": "about contact disclosure privacy editorial policy",
+    "isSample": false
+  }
+]

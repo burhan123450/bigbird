@@ -1,0 +1,81 @@
+/* ==========================================================================
+   BigBird Reviews — Design Tokens
+   Editorial palette, typography scale, spacing & layout rhythm
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Warm Editorial Paper & Forest Pine */
+  --bg-canvas: #F8F6F1;
+  --bg-surface: #FFFFFF;
+  --bg-linen: #EFECE4;
+  --bg-stone: #E6E1D5;
+  --bg-ink-bar: #1B2723;
+
+  --border-rule: #DCD6C8;
+  --border-strong: #C3BBA9;
+  --border-light: #E8E3D8;
+
+  --ink: #1B1E21;
+  --ink-secondary: #4B5055;
+  --ink-muted: #5F6469;
+  --ink-inverse: #F8F6F1;
+  --ink-inverse-muted: #D5DBD8;
+
+  --accent-pine: #1F4A3E;
+  --accent-pine-hover: #16382E;
+  --accent-pine-soft: #E8F0ED;
+  --accent-pine-line: #B8CEC6;
+
+  --accent-ochre: #965210;
+  --accent-ochre-hover: #7A420C;
+  --accent-ochre-soft: #F6EFE3;
+  --accent-ochre-line: #DFC9A4;
+
+  --status-keep: #23593F;
+  --status-keep-bg: #EBF2EE;
+  --status-skip: #8B372F;
+  --status-skip-bg: #F6ECEA;
+
+  /* Typography */
+  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: clamp(1.2rem, 1.1rem + 0.45vw, 1.4rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --text-3xl: clamp(1.9rem, 1.55rem + 1.5vw, 2.75rem);
+  --text-4xl: clamp(2.3rem, 1.75rem + 2.4vw, 3.65rem);
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Layout */
+  --container-max: 1240px;
+  --container-narrow: 780px;
+  --reading-width: 66ch;
+  --gutter: clamp(1.1rem, 3vw, 2.25rem);
+  --header-height: 72px;
+
+  /* Shape & Motion */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --transition-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-med: 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}

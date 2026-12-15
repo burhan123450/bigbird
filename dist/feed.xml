@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>BigBird Reviews</title>
+    <link>https://bigbirdcuration.com/</link>
+    <description>Independent editorial product evaluations, side-by-side comparisons, and practical buying guides focused on Home &amp; Kitchen and Everyday Travel Essentials.</description>
+    <language>en-us</language>
+    <atom:link href="https://bigbirdcuration.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Choose a Pour-Over Coffee Setup Without Overbuying</title>
+      <link>https://bigbirdcuration.com/guides/how-to-choose-a-pour-over-coffee-setup/</link>
+      <guid>https://bigbirdcuration.com/guides/how-to-choose-a-pour-over-coffee-setup/</guid>
+      <description>A calm, practical checklist covering dripper materials, kettle spout control, filter costs, and cleaning habits before you buy.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://bigbirdcuration.com/assets/images/pins/how-to-choose-a-pour-over-coffee-setup-pin-a.jpg" length="151083" type="image/jpeg"/>
+      <media:content url="https://bigbirdcuration.com/assets/images/pins/how-to-choose-a-pour-over-coffee-setup-pin-a.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+    <item>
+      <title>What Actually Matters in an Everyday Commuter Daypack</title>
+      <link>https://bigbirdcuration.com/guides/everyday-carry-daypack-checklist/</link>
+      <guid>https://bigbirdcuration.com/guides/everyday-carry-daypack-checklist/</guid>
+      <description>Six straightforward questions covering laptop clearance, pocket layout, rain resistance, hardware durability, and comfortable carry weight.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <enclosure url="https://bigbirdcuration.com/assets/images/pins/everyday-carry-daypack-checklist-pin-a.jpg" length="148438" type="image/jpeg"/>
+      <media:content url="https://bigbirdcuration.com/assets/images/pins/everyday-carry-daypack-checklist-pin-a.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+    </item>
+  </channel>
+</rss>

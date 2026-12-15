@@ -1,0 +1,22 @@
+<nav class="container breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li aria-current="page">{{TITLE}}</li>
+  </ol>
+</nav>
+
+<header class="page-header">
+  <div class="container page-header__inner">
+    <span class="kicker">{{KICKER}}</span>
+    <h1>{{TITLE}}</h1>
+    <div class="page-meta">
+      <span class="tabular">Last updated <time datetime="{{LAST_UPDATED_ISO}}">{{LAST_UPDATED_DISPLAY}}</time></span>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container container--narrow prose" style="margin-inline:auto;">
+    {{PAGE_BODY}}
+  </div>
+</section>

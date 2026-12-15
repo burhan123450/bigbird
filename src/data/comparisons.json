@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "kettle-vs-ceramic-dripper-sample",
+    "shortTitle": "Kettle vs. Pour-Over Set",
+    "title": "Sample Comparison: Electric Gooseneck Kettle vs. Ceramic Pour-Over Set",
+    "category": "home-kitchen",
+    "dataMode": "sample",
+    "indexable": false,
+    "authorId": "editorial-desk",
+    "datePublished": "2026-12-12",
+    "lastUpdated": "2026-12-16",
+    "intro": "A fictional side-by-side demonstration showing how BigBird Reviews lines up shared specs, different form factors, key trade-offs, and direct links without fake winner badges.",
+    "productIds": ["sample-gooseneck-kettle", "sample-ceramic-dripper"],
+    "takeaways": [
+      {
+        "heading": "How the comparison template works",
+        "body": "Add a matchup inside src/data/comparisons.json referencing any 2 to 4 product IDs from products.json. The build script automatically gathers every specification label across those items, aligns rows cleanly, keeps the left label column sticky on mobile phones, and links back to each full review brief."
+      },
+      {
+        "heading": "Honest trade-offs instead of forced winners",
+        "body": "Real shoppers often need different tools rather than one universal winner. On live comparisons, use this section to state plainly which buyer profile benefits from each option — including when combining two complementary tools makes sense."
+      }
+    ]
+  }
+]

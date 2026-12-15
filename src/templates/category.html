@@ -1,0 +1,30 @@
+<nav class="container breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/categories/">Categories</a></li>
+    <li aria-current="page">{{CATEGORY_NAME}}</li>
+  </ol>
+</nav>
+
+<header class="page-header">
+  <div class="container page-header__inner">
+    <span class="kicker">Department {{CATEGORY_INDEX}}</span>
+    <h1>{{CATEGORY_NAME}}</h1>
+    <p class="lead">{{CATEGORY_DESCRIPTION}}</p>
+    <div class="page-meta">
+      <span class="tabular"><strong>{{ITEM_COUNT}}</strong> {{ITEM_LABEL}}</span>
+      <span>Last updated <time datetime="{{LAST_UPDATED_ISO}}">{{LAST_UPDATED_DISPLAY}}</time></span>
+    </div>
+  </div>
+</header>
+
+<section class="section" aria-labelledby="cat-entries-heading">
+  <div class="container">
+    <h2 class="sr-only" id="cat-entries-heading">{{CATEGORY_NAME}} entries</h2>
+    <div class="grid grid--3">
+      {{PRODUCT_CARDS}}
+    </div>
+  </div>
+</section>
+
+{{RELATED_SECTION}}

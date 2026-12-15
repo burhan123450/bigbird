@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-hidden="true">
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="4" fill="#F8F6F1" stroke="#DCD6C8" stroke-width="1.5"/>
+  <!-- Minimal geometric editorial bird-wing / quill profile -->
+  <path d="M10 27.5C11.2 18.2 17.6 11.4 26.8 10.6C24.8 12.8 24.1 14.9 25 17.4L30.2 16.4L26.2 19.8C24.8 24.8 19.8 28.4 13.8 28.4C12.3 28.4 11.1 28.1 10 27.5Z" fill="#1F4A3E"/>
+  <path d="M12.4 26.6C16.2 24.2 19.4 20.6 21.8 16.4" fill="none" stroke="#F8F6F1" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="22.8" cy="14.5" r="1.25" fill="#9A5512"/>
+</svg>

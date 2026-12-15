@@ -1,0 +1,19 @@
+{
+  "name": "bigbird-reviews",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BigBird Reviews — Static editorial affiliate review website built with zero external dependencies.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "serve": "node scripts/serve.mjs",
+    "pins": "python scripts/generate_pins.py",
+    "test": "node tests/verify-site.mjs",
+    "backup": "node scripts/package-backup.mjs",
+    "check": "node scripts/build.mjs && node scripts/validate.mjs && node tests/verify-site.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

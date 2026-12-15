@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sample-merino-sweater",
+    "slug": "northloom-merino-crewneck-sample",
+    "name": "Northloom Merino Crewneck Sweater (Sample)",
+    "brand": "Demo Brand — Sample Data",
+    "category": "fashion",
+    "note": "Archived sample from initial 4-category build. Re-add to products.json after restoring fashion in categories.json."
+  },
+  {
+    "id": "sample-quietline-headphones",
+    "slug": "quietline-wireless-headphones-sample",
+    "name": "Quietline Over-Ear Headphones (Sample)",
+    "brand": "Demo Brand — Sample Data",
+    "category": "electronics",
+    "note": "Archived sample from initial 4-category build. Re-add to products.json after restoring electronics in categories.json."
+  }
+]

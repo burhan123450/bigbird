@@ -1,0 +1,114 @@
+<section class="hero" aria-label="Featured editorial introduction">
+  <div class="container hero__grid">
+    <div>
+      <div class="hero__eyebrow">
+        <span class="kicker">Independent Editorial Reviews</span>
+      </div>
+      <h1 class="hero__title">{{TAGLINE}}</h1>
+      <p class="lead hero__lead">Calm, uncluttered product evaluations focused on <strong>Home &amp; Kitchen</strong> and <strong>Everyday &amp; Travel</strong> — written for buyers in the United States who want honest trade-offs instead of hype.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="/categories/">Browse All Categories</a>
+        <a class="btn btn--secondary" href="/editorial-policy/">How We Evaluate</a>
+      </div>
+      <div class="hero__categories">
+        <span class="hero__categories-label">Jump to:</span>
+        {{HERO_CATEGORY_LINKS}}
+      </div>
+    </div>
+
+    <div>
+      {{FEATURED_CARD}}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="categories-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <span class="kicker">Departments</span>
+        <h2 id="categories-heading">Explore by category</h2>
+        <p>Focused, easy-to-scan collections built to grow cleanly without drowning you in filler picks.</p>
+      </div>
+      <a class="section-header__link" href="/categories/">View all categories &rarr;</a>
+    </div>
+    <div class="{{CATEGORY_GRID_CLASS}}">
+      {{CATEGORY_TILES}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--linen" aria-labelledby="latest-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <span class="kicker kicker--ochre">Template Catalog</span>
+        <h2 id="latest-heading">Latest product briefs</h2>
+        <p>Initial demonstration entries are clearly labeled <em>Sample Data</em> so our review layout, pros/cons ledgers, and spec tables can be inspected honestly before real products replace them.</p>
+      </div>
+      <a class="section-header__link" href="/categories/">Filter all entries &rarr;</a>
+    </div>
+    <div class="{{LATEST_GRID_CLASS}}">
+      {{LATEST_PRODUCT_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="compare-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <span class="kicker">Side-by-Side</span>
+        <h2 id="compare-heading">Product comparisons</h2>
+        <p>When two options solve the same everyday job differently, we line up the specifications and trade-offs on one calm screen.</p>
+      </div>
+      <a class="section-header__link" href="/compare/">All comparisons &rarr;</a>
+    </div>
+    {{COMPARISON_SPOTLIGHT}}
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="standards-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <span class="kicker">Editorial Standards</span>
+        <h2 id="standards-heading">Built on transparency, not urgency</h2>
+      </div>
+      <a class="section-header__link" href="/editorial-policy/">Read our Editorial Policy &rarr;</a>
+    </div>
+    <div class="standards-grid">
+      <div class="standard-item">
+        <div class="standard-item__num">01</div>
+        <h3>No fake ratings or testing</h3>
+        <p>We never invent star scores, customer quotes, or laboratory claims. Every article states clearly whether it is hands-on, research-based, or sample layout data.</p>
+      </div>
+      <div class="standard-item">
+        <div class="standard-item__num">02</div>
+        <h3>Honest Amazon links</h3>
+        <p>No static guessed prices and no countdown pressure. Every Amazon button is disclosed plainly and sends you straight to the live listing.</p>
+      </div>
+      <div class="standard-item">
+        <div class="standard-item__num">03</div>
+        <h3>Who should skip it</h3>
+        <p>A useful review saves you from the wrong purchase. Every product page pairs its strengths with clear drawbacks and reasons to look elsewhere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="guides-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <span class="kicker">Evergreen Reading</span>
+        <h2 id="guides-heading">Buying guides</h2>
+        <p>Start with the fundamentals before comparing models — what actually matters, what is marketing noise, and how to buy once.</p>
+      </div>
+      <a class="section-header__link" href="/guides/">All buying guides &rarr;</a>
+    </div>
+    <div class="grid grid--2">
+      {{GUIDE_CARDS}}
+    </div>
+  </div>
+</section>

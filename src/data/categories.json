@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "home-kitchen",
+    "indexLabel": "01",
+    "name": "Home & Kitchen",
+    "shortName": "Home & Kitchen",
+    "pinterestBoard": "Smart Home & Kitchen Essentials",
+    "tagline": "Tools and organizers that earn permanent counter space.",
+    "description": "Straightforward evaluations of kettles, coffee gear, pantry storage, and everyday household essentials — separating durable daily drivers from gimmicks.",
+    "metaDescription": "Editorial reviews, comparisons, and buying guides for Home & Kitchen tools and organizers at BigBird Reviews.",
+    "lastUpdated": "2026-12-16"
+  },
+  {
+    "slug": "everyday-travel",
+    "indexLabel": "02",
+    "name": "Everyday & Travel",
+    "shortName": "Everyday & Travel",
+    "pinterestBoard": "Minimalist Travel & Carry Essentials",
+    "tagline": "Dependable carry for commutes and carry-ons.",
+    "description": "Backpacks, packing cubes, organizers, and low-fuss travel essentials assessed for stitching, pocket layout, comfort, and practical everyday loadouts.",
+    "metaDescription": "Everyday carry and minimalist travel gear evaluations and buying guides at BigBird Reviews.",
+    "lastUpdated": "2026-12-16"
+  }
+]

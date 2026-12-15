@@ -1,0 +1,16 @@
+# Dependencies (none expected, kept as safeguard)
+node_modules/
+
+# Local production backups (stored safely on disk, not pushed to GitHub)
+backups/*.zip
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Temporary files
+src/assets/images/raw/
+tmp/
+.cache/

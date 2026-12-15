@@ -1,0 +1,51 @@
+<nav class="container breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li aria-current="page">Categories</li>
+  </ol>
+</nav>
+
+<header class="page-header">
+  <div class="container page-header__inner">
+    <span class="kicker">Departments</span>
+    <h1>Product Categories</h1>
+    <p class="lead">Browse BigBird Reviews by department or filter the entire catalog below. Adding another 20 or 100 items later updates these listings automatically.</p>
+  </div>
+</header>
+
+<section class="section" aria-labelledby="all-depts-heading">
+  <div class="container">
+    <h2 class="sr-only" id="all-depts-heading">Browse departments</h2>
+    <div class="{{CATEGORY_GRID_CLASS}}">
+      {{CATEGORY_TILES}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--linen" aria-labelledby="catalog-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-header__copy">
+        <span class="kicker">Filterable Catalog</span>
+        <h2 id="catalog-heading">All published entries</h2>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="filter-pills" role="group" aria-label="Filter by category">
+        {{FILTER_PILLS}}
+      </div>
+      <label class="sr-only" for="sort-select">Sort entries</label>
+      <select class="toolbar__select" id="sort-select" data-sort-select>
+        <option value="updated-desc">Sort: Recently updated</option>
+        <option value="updated-asc">Sort: Oldest updated</option>
+        <option value="title-asc">Sort: Title (A–Z)</option>
+      </select>
+    </div>
+
+    <div class="grid grid--3" data-filter-grid>
+      {{ALL_PRODUCT_CARDS}}
+    </div>
+    <p class="search-empty" data-filter-empty hidden>No entries match this filter yet.</p>
+  </div>
+</section>

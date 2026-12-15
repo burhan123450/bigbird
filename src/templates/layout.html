@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="robots" content="{{ROBOTS}}">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+
+  <!-- Open Graph & Social Previews -->
+  <meta property="og:site_name" content="{{BRAND_NAME}}">
+  <meta property="og:type" content="{{OG_TYPE}}">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="{{CANONICAL_URL}}">
+  <meta property="og:locale" content="{{LOCALE}}">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta property="og:image:alt" content="{{OG_IMAGE_ALT}}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITLE}}">
+  <meta name="twitter:description" content="{{DESCRIPTION}}">
+  <meta name="twitter:image" content="{{OG_IMAGE}}">
+
+  <!-- Icons, Theme & Feed -->
+  <link rel="icon" href="/assets/images/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/images/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="{{BRAND_NAME}} RSS Feed" href="/feed.xml">
+  <meta name="theme-color" content="#F8F6F1">
+  <meta name="color-scheme" content="light">
+
+  <!-- Fonts & Styles (100% self-hosted, zero third-party tracking) -->
+  {{FONT_PRELOADS}}
+  <link rel="stylesheet" href="/assets/css/styles.min.css?v={{ASSET_VERSION}}">
+
+  <!-- Accurate Structured Data (JSON-LD) -->
+  {{JSON_LD}}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  {{HEADER}}
+
+  <main id="main-content" tabindex="-1">
+    {{MAIN_CONTENT}}
+  </main>
+
+  {{FOOTER}}
+
+  <!-- Client-Side Search Overlay -->
+  <div class="search-modal" id="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-modal__backdrop" data-search-close></div>
+    <div class="search-modal__dialog">
+      <div class="search-modal__bar">
+        <label class="sr-only" for="search-input" id="search-dialog-title">Search BigBird Reviews</label>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <input class="search-modal__input" id="search-input" type="search" placeholder="Search reviews, categories, comparisons, guides…" autocomplete="off">
+        <button type="button" class="icon-btn" data-search-close aria-label="Close search">Esc</button>
+      </div>
+      <div class="search-modal__results" id="search-results" role="region" aria-live="polite" aria-label="Search results">
+        <p class="search-empty">Start typing to search reviews, guides, and comparisons.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site navigation">
+    <div class="mobile-drawer__backdrop" data-menu-close></div>
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <a class="brand" href="/">
+          <img class="brand__mark" src="/assets/images/brand/logo-mark.svg" alt="" width="34" height="34">
+          <span class="brand__text">
+            <span class="brand__name">{{WORDMARK_TOP}}</span>
+            <span class="brand__sub">{{WORDMARK_BOTTOM}}</span>
+          </span>
+        </a>
+        <button type="button" class="icon-btn" data-menu-close aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile primary navigation">
+        {{MOBILE_NAV}}
+      </nav>
+      <div class="mobile-drawer__secondary">
+        <a href="/editorial-policy/">Editorial Policy</a>
+        <a href="/affiliate-disclosure/">Affiliate Disclosure</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+      </div>
+      <p class="mobile-drawer__note">{{DISCLOSURE_REQUIRED}}</p>
+    </div>
+  </div>
+
+  <script src="/assets/js/main.js?v={{ASSET_VERSION}}" defer></script>
+  <script src="/assets/js/search.js?v={{ASSET_VERSION}}" defer></script>
+</body>
+</html>

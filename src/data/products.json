@@ -1,0 +1,380 @@
+[
+  {
+    "id": "sample-gooseneck-kettle",
+    "slug": "fieldline-gooseneck-kettle-sample",
+    "name": "Fieldline Electric Gooseneck Kettle (Sample)",
+    "brand": "Demo Brand — Sample Data",
+    "category": "home-kitchen",
+    "dataMode": "sample",
+    "indexable": false,
+    "featured": true,
+    "datePublished": "2026-12-10",
+    "lastUpdated": "2026-12-16",
+    "authorId": "editorial-desk",
+    "comparisonSlug": "kettle-vs-ceramic-dripper-sample",
+    "relatedIds": ["sample-ceramic-dripper", "sample-glass-jars", "sample-waxed-daypack"],
+    "image": {
+      "webp": "/assets/images/products/sample-kettle.webp",
+      "fallback": "/assets/images/products/sample-kettle.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Unbranded matte charcoal-black electric gooseneck kettle with a walnut wood handle beside a ceramic mug on warm travertine stone",
+      "caption": "Sample editorial visual — illustrative unbranded concept image for template demonstration only. Replace with authorized product photography before launch."
+    },
+    "shortDescription": "Fictional demonstration entry showing how a Kitchen appliance review layout handles pour-control trade-offs, specs, and clear disclosures without fake ratings or prices.",
+    "bestFor": "Calm template example of a countertop appliance review",
+    "avoidSummary": "You are looking for a real commercial kettle recommendation right now",
+    "keywords": ["kettle", "gooseneck", "coffee bar", "kitchen", "pour over", "countertop"],
+    "pinterestHook": "Pour-Over Kettle Essentials: What Actually Matters",
+    "affiliateUrl": "#sample",
+    "ctaLabel": "Check Current Price on Amazon",
+    "keySpecs": [
+      { "label": "Entry status", "value": "Fictional sample data (not a real product)" },
+      { "label": "Illustration capacity", "value": "0.9 L (example spec slot)" },
+      { "label": "Body material", "value": "Matte-coated stainless steel (example)" },
+      { "label": "Handle style", "value": "Contoured walnut-tone grip (example)" },
+      { "label": "Spout geometry", "value": "Narrow gooseneck for controlled pour (example)" },
+      { "label": "Base footprint", "value": "Compact square power base (example)" }
+    ],
+    "pros": [
+      "Clean two-column pros/cons balance with zero fake star scores.",
+      "Highlights build material, spout control, and counter footprint.",
+      "Links straight to the paired Home & Kitchen comparison matrix."
+    ],
+    "cons": [
+      "Sample entry only — specifications are illustrative placeholders, not lab measurements.",
+      "Must be replaced with a verified real product and authorized photo before going live.",
+      "Outbound button intentionally points to the disclosure notice rather than a live affiliate tag."
+    ],
+    "whoShouldBuy": [
+      "Site owners inspecting how BigBird Reviews formats kitchen product briefs.",
+      "Editors checking mobile readability, sticky table-of-contents links, and disclosures."
+    ],
+    "whoShouldAvoid": [
+      "Shoppers looking for an actual commercial product recommendation — replace sample entries before publishing.",
+      "Anyone expecting static Amazon pricing or fake customer quotes on this site."
+    ],
+    "bottomLine": "This fictional sample entry shows the exact structure your live product reviews will follow: clear evaluation status at the top, balanced strengths and trade-offs, clean specifications, and zero fabricated claims.",
+    "reviewContent": [
+      {
+        "id": "overview",
+        "heading": "Editorial overview (sample layout)",
+        "paragraphs": [
+          "On a live BigBird Reviews article, this section explains in plain English what problem the product solves, why it made the shortlist, and what everyday details separate it from flashier alternatives. Keep paragraphs short, factual, and free of filler clichés.",
+          "Notice that no fabricated personal testing stories or invented temperature measurements appear here. When you physically evaluate a real kettle, update dataMode in src/data/products.json to \"hands-on\" and include real observations; when summarizing verified maker specs, use \"research-based\"."
+        ]
+      },
+      {
+        "id": "daily-fit",
+        "heading": "Countertop ergonomics & care",
+        "paragraphs": [
+          "For real kitchen appliances, document lid fit, spout balance when half-full versus full, cord length, descaling guidance, and warranty length straight from the manufacturer manual.",
+          "Keeping this section focused on practical ownership prevents hype and helps readers picture the product inside their own kitchen before clicking through to Amazon."
+        ]
+      },
+      {
+        "id": "alternatives",
+        "heading": "Alternatives & replacement checklist",
+        "paragraphs": [
+          "Before changing this entry's indexable flag to true, swap the placeholder name, brand, specifications, review prose, photo, and affiliateUrl inside src/data/products.json, then run npm run check to rebuild and validate every internal link."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sample-ceramic-dripper",
+    "slug": "hearthstone-ceramic-pourover-sample",
+    "name": "Hearthstone Ceramic Pour-Over Set (Sample)",
+    "brand": "Demo Brand — Sample Data",
+    "category": "home-kitchen",
+    "dataMode": "sample",
+    "indexable": false,
+    "featured": false,
+    "datePublished": "2026-12-09",
+    "lastUpdated": "2026-12-15",
+    "authorId": "editorial-desk",
+    "comparisonSlug": "kettle-vs-ceramic-dripper-sample",
+    "relatedIds": ["sample-gooseneck-kettle", "sample-glass-jars"],
+    "image": {
+      "webp": "/assets/images/products/sample-dripper.webp",
+      "fallback": "/assets/images/products/sample-dripper.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Minimalist editorial specimen plate of a matte stoneware pour-over coffee dripper resting on a fluted glass carafe",
+      "caption": "Sample editorial plate illustration created locally for template demonstration. No real commercial product is depicted."
+    },
+    "shortDescription": "Fictional sample brief illustrating a non-electric manual coffee maker paired against our gooseneck kettle entry in the comparison matrix.",
+    "bestFor": "Comparing low-tech filter coffee gear beside electric appliances",
+    "avoidSummary": "Live shopping — this is a fictional template demonstration item",
+    "keywords": ["coffee", "pour over", "ceramic", "dripper", "carafe", "kitchen"],
+    "pinterestHook": "Manual Pour-Over Gear: Pros & Care Trade-Offs",
+    "affiliateUrl": "#sample",
+    "ctaLabel": "Check Current Price on Amazon",
+    "keySpecs": [
+      { "label": "Entry status", "value": "Fictional sample data (not a real product)" },
+      { "label": "Illustration capacity", "value": "500 ml carafe (example spec slot)" },
+      { "label": "Body material", "value": "Glazed stoneware & glass (example)" },
+      { "label": "Power requirement", "value": "None — manual brewing (example)" },
+      { "label": "Filter format", "value": "Standard cone paper filters (example)" },
+      { "label": "Dishwasher care", "value": "Top-rack safe note goes here (example)" }
+    ],
+    "pros": [
+      "No motors or electronics to fail over years of daily use.",
+      "Demonstrates fair comparison rows against electric kettles.",
+      "Flags ongoing consumable costs like standard paper filters."
+    ],
+    "cons": [
+      "Fictional placeholder entry — no real product testing or durability data is claimed.",
+      "Requires an existing kettle or hot-water source in real-world setups.",
+      "Must be replaced with verified details before setting indexable: true."
+    ],
+    "whoShouldBuy": [
+      "Design reviewers testing how manual coffee gear renders alongside electric appliances.",
+      "Editors evaluating how consumable notes and care guidelines fit cleanly on the page."
+    ],
+    "whoShouldAvoid": [
+      "Readers shopping for a real pour-over dripper today.",
+      "Anyone looking for price comparisons or fake user reviews."
+    ],
+    "bottomLine": "This sample entry demonstrates a clean, honest structure for durable everyday kitchen tools — including calling out ongoing filter costs and required companion gear right up front.",
+    "reviewContent": [
+      {
+        "id": "overview",
+        "heading": "Why manual gear belongs in a separate slot",
+        "paragraphs": [
+          "On a real publication, manual brewing setups stand out because there are no motors, thermal fuses, or apps to fail. Calling out simplicity as a genuine criterion helps readers decide whether they need a full electric kit or a calm ceramic dripper.",
+          "Remember to verify real dimensions, filter availability in the United States, and dishwasher-safe instructions directly from the maker before publishing."
+        ]
+      },
+      {
+        "id": "ownership-notes",
+        "heading": "Cleaning & consumable reminders",
+        "paragraphs": [
+          "Good editorial writing notes hidden recurring purchases: paper filters, descaling packets, replacement gaskets, or fragile glass carafes. Mentioning those plainly builds far more trust than hype."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sample-glass-jars",
+    "slug": "pantryline-glass-storage-jars-sample",
+    "name": "Pantryline Glass Storage Jar Set (Sample)",
+    "brand": "Demo Brand — Sample Data",
+    "category": "home-kitchen",
+    "dataMode": "sample",
+    "indexable": false,
+    "featured": false,
+    "datePublished": "2026-12-08",
+    "lastUpdated": "2026-12-14",
+    "authorId": "editorial-desk",
+    "comparisonSlug": null,
+    "relatedIds": ["sample-ceramic-dripper", "sample-gooseneck-kettle"],
+    "image": {
+      "webp": "/assets/images/products/sample-jars.webp",
+      "fallback": "/assets/images/products/sample-jars.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Minimalist editorial specimen plate of three stackable borosilicate glass pantry storage jars with fitted lids",
+      "caption": "Sample editorial plate illustration created locally for template demonstration. No real kitchenware brand is depicted."
+    },
+    "shortDescription": "Fictional Home & Kitchen organization template showing how to cover lid seals, stackable shelf fit, glass weight, and dishwashing limits honestly.",
+    "bestFor": "Previewing pantry organization and dry-goods storage reviews",
+    "avoidSummary": "Actual kitchen storage measurements — placeholder specs only",
+    "keywords": ["pantry organization", "glass jars", "kitchen storage", "airtight containers", "home"],
+    "pinterestHook": "Pantry Glass Jars: Seal & Shelf-Fit Checklist",
+    "affiliateUrl": "#sample",
+    "ctaLabel": "Check Current Price on Amazon",
+    "keySpecs": [
+      { "label": "Entry status", "value": "Fictional sample data (not a real set)" },
+      { "label": "Container material", "value": "Clear borosilicate glass (example)" },
+      { "label": "Lid style", "value": "Wood lid with silicone gasket (example)" },
+      { "label": "Set layout", "value": "3 graduated dry-goods heights (example)" },
+      { "label": "Care note", "value": "Hand-wash lids; glass jars note (example)" },
+      { "label": "Shelf fit", "value": "Measure exact cabinet depth first (example)" }
+    ],
+    "pros": [
+      "Addresses Pinterest's top pantry-organization criteria cleanly.",
+      "Separates lid care from jar care so buyers avoid warped wood.",
+      "Zero hype words, zero fabricated airtightness lab scores."
+    ],
+    "cons": [
+      "Sample placeholder only — dimensions and seal life are not real tests.",
+      "Glass weighs more than plastic canisters and can chip if dropped.",
+      "Replace with verified brand dimensions and authorized photography before indexing."
+    ],
+    "whoShouldBuy": [
+      "Site owners previewing Home & Kitchen organization briefs tailored for Pinterest readers.",
+      "Editors setting up consistent canister criteria across pantry guides."
+    ],
+    "whoShouldAvoid": [
+      "Shoppers measuring real cabinets today — use verified maker dimensions first.",
+      "Households preferring shatter-resistant lightweight plastic bins."
+    ],
+    "bottomLine": "Kitchen organization reviews win readers on practical details: real shelf height clearance, whether replacement silicone gaskets exist, and honest lid-washing rules.",
+    "reviewContent": [
+      {
+        "id": "overview",
+        "heading": "What makes pantry storage genuinely useful",
+        "paragraphs": [
+          "Photos of matching glass jars always look calm online, yet everyday satisfaction depends on mouth width (can a measuring cup fit inside?), stackability, and lid seals that stay snug after months of refills.",
+          "On live BigBird Reviews pages, list exact manufacturer widths and heights in inches for US shelves alongside care instructions."
+        ]
+      },
+      {
+        "id": "care-notes",
+        "heading": "Glass vs. lid maintenance",
+        "paragraphs": [
+          "Wooden or bamboo lids almost always require quick hand-washing and thorough drying even when the glass bodies are labeled dishwasher safe. Stating that up front saves readers from ruined lids."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sample-waxed-daypack",
+    "slug": "wayfarer-waxed-daypack-sample",
+    "name": "Wayfarer Waxed Canvas Daypack (Sample)",
+    "brand": "Demo Brand — Sample Data",
+    "category": "everyday-travel",
+    "dataMode": "sample",
+    "indexable": false,
+    "featured": false,
+    "datePublished": "2026-12-06",
+    "lastUpdated": "2026-12-13",
+    "authorId": "editorial-desk",
+    "comparisonSlug": null,
+    "relatedIds": ["sample-packing-cubes", "sample-gooseneck-kettle"],
+    "image": {
+      "webp": "/assets/images/products/sample-daypack.webp",
+      "fallback": "/assets/images/products/sample-daypack.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Unbranded structured commuter daypack in waxed olive-slate canvas with walnut leather zipper pulls on a warm travertine plinth",
+      "caption": "Sample editorial visual — illustrative unbranded concept image for template demonstration only. Replace with authorized product photography before launch."
+    },
+    "shortDescription": "Fictional Everyday & Travel sample brief highlighting how carry volume, laptop fit, strap ergonomics, and weather-resistance notes are presented.",
+    "bestFor": "Inspecting commuter backpack and personal-item carry briefs",
+    "avoidSummary": "Live pack purchasing — fictional template demonstration data",
+    "keywords": ["backpack", "daypack", "travel", "commuter", "waxed canvas", "carry-on"],
+    "pinterestHook": "Commuter Daypack Guide: Specs Before You Pack",
+    "affiliateUrl": "#sample",
+    "ctaLabel": "Check Current Price on Amazon",
+    "keySpecs": [
+      { "label": "Entry status", "value": "Fictional sample data (not a real bag)" },
+      { "label": "Illustration volume", "value": "20 L commuter size (example spec slot)" },
+      { "label": "Shell fabric", "value": "Waxed cotton canvas (example)" },
+      { "label": "Zipper pulls & trim", "value": "Full-grain leather tabs (example)" },
+      { "label": "Water resistance", "value": "Light rain note vs. waterproof (example)" },
+      { "label": "Care note", "value": "Spot clean; never machine wash waxed canvas" }
+    ],
+    "pros": [
+      "Clearly separates light-rain resistance from full waterproofing.",
+      "Highlights zipper hardware, pocket access, and care requirements.",
+      "Pairs directly with the Everyday Carry Daypack buying guide."
+    ],
+    "cons": [
+      "Fictional sample item — no actual weight, seam-load, or rain testing conducted.",
+      "Waxed canvas generally needs spot cleaning rather than machine washing.",
+      "Replace with verified product specs and live Amazon link prior to launch."
+    ],
+    "whoShouldBuy": [
+      "Anyone reviewing the Everyday & Travel flow from homepage to guide to review.",
+      "Editors planning consistent luggage and daypack specification rows."
+    ],
+    "whoShouldAvoid": [
+      "Travelers shopping for a real carry-on or commuter bag right now.",
+      "Anyone expecting live stock or color availability."
+    ],
+    "bottomLine": "When real bags populate this department, keep measurements precise (external dimensions, empty weight, laptop sleeve clearance) and clearly separate light-rain resistance from seam-taped waterproofing.",
+    "reviewContent": [
+      {
+        "id": "overview",
+        "heading": "Why bag reviews need exact dimensions",
+        "paragraphs": [
+          "Capacity numbers in liters tell only half the story. For real commuter and travel packs, include airline personal-item sizing notes, true padded laptop compartment width, and whether water-bottle pockets take space away from the main cavity.",
+          "Honest everyday-carry writing also notes break-in behavior — waxed canvas develops creases and picks up lint differently than slick nylon."
+        ]
+      },
+      {
+        "id": "weather",
+        "heading": "Weather & maintenance trade-offs",
+        "paragraphs": [
+          "Never call a waxed or coated fabric \"waterproof\" unless the manufacturer certifies taped seams and waterproof zippers. Calling out light-rain performance accurately prevents disappointed readers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sample-packing-cubes",
+    "slug": "transitfold-packing-cubes-sample",
+    "name": "Transitfold Packing Cube Set (Sample)",
+    "brand": "Demo Brand — Sample Data",
+    "category": "everyday-travel",
+    "dataMode": "sample",
+    "indexable": false,
+    "featured": false,
+    "datePublished": "2026-12-05",
+    "lastUpdated": "2026-12-12",
+    "authorId": "editorial-desk",
+    "comparisonSlug": null,
+    "relatedIds": ["sample-waxed-daypack", "sample-glass-jars"],
+    "image": {
+      "webp": "/assets/images/products/sample-cubes.webp",
+      "fallback": "/assets/images/products/sample-cubes.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Minimalist editorial specimen plate of three nested rectangular travel packing cubes with zipper seams",
+      "caption": "Sample editorial plate illustration created locally for template demonstration. No real travel brand is depicted."
+    },
+    "shortDescription": "Fictional travel organizer template showing how to cover fabric denier, zipper stress, compression reality, and suitcase dimensions plainly.",
+    "bestFor": "Previewing carry-on packing cube and organizer guides",
+    "avoidSummary": "Live trip packing — fictional template demonstration item",
+    "keywords": ["packing cubes", "carry-on packing", "travel organizer", "suitcase", "weekend trip"],
+    "pinterestHook": "Packing Cubes: Do Compression Zippers Help?",
+    "affiliateUrl": "#sample",
+    "ctaLabel": "Check Current Price on Amazon",
+    "keySpecs": [
+      { "label": "Entry status", "value": "Fictional sample data (not a real set)" },
+      { "label": "Piece count", "value": "3 graduated cubes (example spec slot)" },
+      { "label": "Shell fabric", "value": "Lightweight ripstop nylon (example)" },
+      { "label": "Zipper style", "value": "Double-zipper perimeter seam (example)" },
+      { "label": "Wash care", "value": "Gentle cold wash or spot clean (example)" },
+      { "label": "Best fit", "value": "Carry-on spinner or 25–35 L bag (example)" }
+    ],
+    "pros": [
+      "Separates realistic outfit organization from magic space claims.",
+      "Highlights zipper durability as the #1 failure point on organizers.",
+      "Strong cross-link partner for commuter and carry-on daypack guides."
+    ],
+    "cons": [
+      "Sample placeholder only — zero real suitcase trials or zipper cycle tests.",
+      "Compression zippers never reduce garment weight and can wrinkle linens.",
+      "Replace with verified brand details and authorized photography before publishing."
+    ],
+    "whoShouldBuy": [
+      "Site owners evaluating how small travel accessories sit beside daypacks.",
+      "Editors setting up honest luggage-organization review templates."
+    ],
+    "whoShouldAvoid": [
+      "Travelers looking for a verified real packing-cube set today.",
+      "Anyone expecting exaggerated 'fits 3x more clothes' claims."
+    ],
+    "bottomLine": "Packing cubes are simple organization tools, not physics hacks. Real reviews should focus on rectangular footprint efficiency, zipper smoothness around corners, and truthful fabric weight.",
+    "reviewContent": [
+      {
+        "id": "overview",
+        "heading": "Compression honesty & zipper quality",
+        "paragraphs": [
+          "The most common complaint across travel organizers is burst zippers caused by stuffing cubes beyond seam tolerance. On live pages, note whether a maker names its zipper supplier and shares exact empty dimensions.",
+          "Remember that compression cubes only trim trapped air from soft knits and jackets; total luggage weight stays identical at the airport scale."
+        ]
+      },
+      {
+        "id": "layout",
+        "heading": "Matching cubes to your actual bag",
+        "paragraphs": [
+          "Measure the interior rectangle of your carry-on or travel backpack before choosing a multi-piece bundle. Three well-sized cubes generally outperform bulky novelty six-packs filled with awkward tiny pouches."
+        ]
+      }
+    ]
+  }
+]

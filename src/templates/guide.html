@@ -1,0 +1,49 @@
+<nav class="container breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/guides/">Buying Guides</a></li>
+    <li aria-current="page">{{SHORT_TITLE}}</li>
+  </ol>
+</nav>
+
+<header class="page-header">
+  <div class="container page-header__inner">
+    <span class="kicker">{{CATEGORY_NAME}} Guide</span>
+    <h1>{{TITLE}}</h1>
+    <p class="lead">{{DESCRIPTION}}</p>
+    <div class="page-meta">
+      <span>By <a href="{{AUTHOR_URL}}"><strong>{{AUTHOR_NAME}}</strong></a></span>
+      <span>{{READ_TIME}}</span>
+      <span class="tabular">Updated <time datetime="{{LAST_UPDATED_ISO}}">{{LAST_UPDATED_DISPLAY}}</time></span>
+    </div>
+  </div>
+</header>
+
+<div class="container article-layout">
+  <article class="article-main prose">
+    <figure class="review-figure">
+      <picture>
+        {{WEBP_SOURCE}}
+        <img src="{{IMAGE_FALLBACK}}" alt="{{IMAGE_ALT}}" width="{{IMAGE_WIDTH}}" height="{{IMAGE_HEIGHT}}" fetchpriority="high" decoding="async" style="aspect-ratio:16/10;">
+      </picture>
+      <figcaption>{{IMAGE_CAPTION}}</figcaption>
+    </figure>
+
+    {{GUIDE_SECTIONS}}
+  </article>
+
+  <aside class="article-rail" aria-label="Guide outline">
+    <div class="rail-card">
+      <div class="rail-card__title">Guide outline</div>
+      <ul class="toc-list">
+        {{TOC_ITEMS}}
+      </ul>
+    </div>
+    <div class="rail-card">
+      <div class="rail-card__title">Editorial promise</div>
+      <p class="rail-cta-note" style="margin-top:0;">Our guides explain decision criteria plainly without sponsored placements or fabricated scores. <a href="/editorial-policy/">Read our Editorial Policy</a>.</p>
+    </div>
+  </aside>
+</div>
+
+{{RELATED_PRODUCTS_SECTION}}

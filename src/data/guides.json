@@ -1,0 +1,118 @@
+[
+  {
+    "slug": "how-to-choose-a-pour-over-coffee-setup",
+    "shortTitle": "Pour-Over Coffee Checklist",
+    "title": "How to Choose a Pour-Over Coffee Setup Without Overbuying",
+    "category": "home-kitchen",
+    "indexable": true,
+    "authorId": "editorial-desk",
+    "readTime": "4 min read",
+    "datePublished": "2026-12-14",
+    "lastUpdated": "2026-12-16",
+    "description": "A calm, practical checklist covering dripper materials, kettle spout control, filter costs, and cleaning habits before you buy.",
+    "image": {
+      "webp": "/assets/images/editorial/editorial-desk.webp",
+      "fallback": "/assets/images/editorial/editorial-desk.jpg",
+      "width": 1280,
+      "height": 800,
+      "alt": "Minimalist pale oak editorial desk with a forest-pine linen notebook, brass caliper, coffee mug, and folded neutral cotton swatch",
+      "caption": "BigBird Reviews editorial desk concept visual — created locally for our buying-guide layout."
+    },
+    "relatedProductIds": ["sample-gooseneck-kettle", "sample-ceramic-dripper"],
+    "sections": [
+      {
+        "id": "start-simple",
+        "heading": "Start with the pieces that affect daily consistency",
+        "paragraphs": [
+          "Pour-over coffee does not require a crowded counter full of specialty accessories. Most home setups depend on just three fundamentals: a repeatable hot-water pour, a brewer that fits your cup size, and widely available paper filters you can actually reorder."
+        ],
+        "bullets": [
+          "Check filter availability in the United States before committing to a proprietary dripper shape.",
+          "Decide whether you brew one mug or a small carafe most mornings so you match capacity honestly.",
+          "Confirm whether glass or ceramic parts fit comfortably beside your sink for daily rinsing."
+        ]
+      },
+      {
+        "id": "kettle-considerations",
+        "heading": "Electric gooseneck kettle vs. stovetop",
+        "paragraphs": [
+          "A narrow gooseneck spout gives calmer flow control than a wide utility kettle, especially when saturating fresh coffee grounds slowly. Electric models add counter space and a power cord, while stovetop versions stay simpler mechanically but require watching the stove."
+        ],
+        "bullets": [
+          "Look for clear warranty length and simple descaling instructions if your tap water is hard.",
+          "Check handle balance and lid tightness before focusing on decorative screens or extra presets."
+        ]
+      },
+      {
+        "id": "materials-and-care",
+        "heading": "Ceramic, glass, or stainless steel?",
+        "paragraphs": [
+          "Stoneware and ceramic feel solid on the counter and hold heat nicely once pre-warmed, though they can chip if knocked against a sink faucet. Glass lets you inspect flow easily while demanding gentler handling. Stainless steel resists drops best if you travel with your brewing kit."
+        ]
+      },
+      {
+        "id": "skip-the-hype",
+        "heading": "What you can safely skip at first",
+        "paragraphs": [
+          "Smart Bluetooth kettle apps, proprietary subscription pods, and fragile multi-piece display stands rarely improve daily mornings as much as a dependable grinder, fresh beans, and a simple routine you enjoy cleaning up."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "everyday-carry-daypack-checklist",
+    "shortTitle": "Daypack Buying Checklist",
+    "title": "What Actually Matters in an Everyday Commuter Daypack",
+    "category": "everyday-travel",
+    "indexable": true,
+    "authorId": "editorial-desk",
+    "readTime": "4 min read",
+    "datePublished": "2026-12-13",
+    "lastUpdated": "2026-12-16",
+    "description": "Six straightforward questions covering laptop clearance, pocket layout, rain resistance, hardware durability, and comfortable carry weight.",
+    "image": {
+      "webp": "/assets/images/editorial/guide-daypack.webp",
+      "fallback": "/assets/images/editorial/guide-daypack.jpg",
+      "width": 1280,
+      "height": 800,
+      "alt": "Unbranded structured commuter daypack in waxed olive-slate canvas standing on a travertine block in natural morning light",
+      "caption": "Illustrative unbranded concept image for the BigBird Reviews Everyday & Travel buying guide."
+    },
+    "relatedProductIds": ["sample-waxed-daypack"],
+    "sections": [
+      {
+        "id": "volume-and-fit",
+        "heading": "Match liter capacity to your real daily load",
+        "paragraphs": [
+          "Oversized backpacks encourage overpacking, while cramped slim bags bulge awkwardly the moment you add a light jacket or lunch container. Measure what you carry on a normal Tuesday before choosing capacity."
+        ],
+        "bullets": [
+          "Light laptop commuters often stay comfortable around 16–20 liters.",
+          "Gym clothes, cameras, or overnight basics generally benefit from 22–26 liters.",
+          "Check external height and depth if you plan to tuck the bag beneath an airline seat."
+        ]
+      },
+      {
+        "id": "laptop-protection",
+        "heading": "Check for a suspended laptop sleeve",
+        "paragraphs": [
+          "The most useful durability detail on a commuter bag is simple: does the laptop pocket stop an inch or so above the floor of the bag? A false bottom keeps a notebook from taking the brunt of every drop onto concrete or hardwood."
+        ]
+      },
+      {
+        "id": "weather-claims",
+        "heading": "Read water-resistance claims carefully",
+        "paragraphs": [
+          "Heavy canvas, coated nylon, and waxed cotton handle brief light showers well, yet stitched seams and standard zippers can still let water seep in during a prolonged downpour. Only treat a pack as truly waterproof when the manufacturer specifies taped seams or welded construction."
+        ]
+      },
+      {
+        "id": "hardware-and-care",
+        "heading": "Hardware, straps, and easy upkeep",
+        "paragraphs": [
+          "Zippers and shoulder-strap anchor points fail long before thick outer fabric does. Check whether the brand names its zipper hardware, publishes straightforward cleaning instructions (spot-clean versus washable), and backs stitched stress points with a clear warranty."
+        ]
+      }
+    ]
+  }
+]

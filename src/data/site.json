@@ -1,0 +1,48 @@
+{
+  "brandName": "BigBird Reviews",
+  "shortName": "BigBird",
+  "wordmarkTop": "BigBird",
+  "wordmarkBottom": "Reviews",
+  "tagline": "We test the hype. We keep only what works.",
+  "description": "Independent editorial product evaluations, side-by-side comparisons, and practical buying guides focused on Home & Kitchen and Everyday Travel Essentials.",
+  "siteUrl": "https://bigbirdcuration.com",
+  "domainIsPlaceholder": false,
+  "locale": "en_US",
+  "language": "en",
+  "market": "United States",
+  "contactEmail": "hello@bigbirdcuration.com",
+  "emailIsPlaceholder": true,
+  "amazonAssociates": {
+    "disclosureShort": "Reader-supported. When you buy through Amazon links on our site, we may earn an affiliate commission at no extra cost to you.",
+    "disclosureRequiredVerbatim": "As an Amazon Associate I earn from qualifying purchases.",
+    "trackingTagConfigured": false,
+    "trackingTagNote": "Replace sample affiliate URLs in src/data/products.json with your official Amazon Associates links once approved."
+  },
+  "robots": {
+    "allowAiSearch": true,
+    "blockAiTraining": true
+  },
+  "social": [],
+  "navigation": [
+    { "label": "Categories", "url": "/categories/" },
+    { "label": "Comparisons", "url": "/compare/" },
+    { "label": "Guides", "url": "/guides/" },
+    { "label": "About", "url": "/about/" }
+  ],
+  "footerLinks": {
+    "editorial": [
+      { "label": "All Categories", "url": "/categories/" },
+      { "label": "Comparisons", "url": "/compare/" },
+      { "label": "Buying Guides", "url": "/guides/" },
+      { "label": "RSS Feed", "url": "/feed.xml" }
+    ],
+    "company": [
+      { "label": "About Us", "url": "/about/" },
+      { "label": "Editorial Policy", "url": "/editorial-policy/" },
+      { "label": "Affiliate Disclosure", "url": "/affiliate-disclosure/" },
+      { "label": "Contact Us", "url": "/contact/" },
+      { "label": "Privacy Policy", "url": "/privacy-policy/" }
+    ]
+  },
+  "lastSiteConfigUpdate": "2026-12-16"
+}
