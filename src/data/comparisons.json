@@ -1,24 +1,47 @@
 [
   {
-    "slug": "kettle-vs-ceramic-dripper-sample",
-    "shortTitle": "Kettle vs. Pour-Over Set",
-    "title": "Sample Comparison: Electric Gooseneck Kettle vs. Ceramic Pour-Over Set",
+    "slug": "fellow-stagg-ekg-vs-cosori-gooseneck",
+    "shortTitle": "Fellow Stagg EKG vs. Cosori",
+    "title": "Fellow Stagg EKG vs. Cosori Gooseneck (CO108-NK): Which Kettle Fits Your Routine?",
     "category": "home-kitchen",
-    "dataMode": "sample",
-    "indexable": false,
+    "dataMode": "research-based",
+    "indexable": true,
     "authorId": "editorial-desk",
-    "datePublished": "2026-12-12",
+    "datePublished": "2026-12-16",
     "lastUpdated": "2026-12-16",
-    "intro": "A fictional side-by-side demonstration showing how BigBird Reviews lines up shared specs, different form factors, key trade-offs, and direct links without fake winner badges.",
-    "productIds": ["sample-gooseneck-kettle", "sample-ceramic-dripper"],
+    "intro": "Both are 1200W-class gooseneck kettles backed by 2-year US warranties, yet they serve two distinct morning styles: single-degree pour-over precision versus fast one-touch tea and coffee presets.",
+    "productIds": ["fellow-stagg-ekg", "cosori-gooseneck-kettle"],
     "takeaways": [
       {
-        "heading": "How the comparison template works",
-        "body": "Add a matchup inside src/data/comparisons.json referencing any 2 to 4 product IDs from products.json. The build script automatically gathers every specification label across those items, aligns rows cleanly, keeps the left label column sticky on mobile phones, and links back to each full review brief."
+        "heading": "Choose the Fellow Stagg EKG if you dial in pour-over recipes",
+        "body": "If you brew light-roast pour-over coffee daily, care about exact degree-by-degree temperature adjustments, and want a minimalist dial-driven silhouette that looks calm on an open counter, the Fellow Stagg EKG lineup (0.9 L) is purpose-built for that routine."
       },
       {
-        "heading": "Honest trade-offs instead of forced winners",
-        "body": "Real shoppers often need different tools rather than one universal winner. On live comparisons, use this section to state plainly which buyer profile benefits from each option — including when combining two complementary tools makes sense."
+        "heading": "Choose the Cosori CO108-NK if you prefer one-touch presets",
+        "body": "If you switch between green tea (180°F), oolong (195°F), coffee (205°F), and boiling water (212°F), value a plastic-free 304 stainless-steel water path, and want a straightforward 60-minute hold button without paying for boutique styling, the Cosori CO108-NK (0.8 L) covers the fundamentals cleanly."
+      }
+    ]
+  },
+  {
+    "slug": "chemex-6cup-vs-hario-v60-02",
+    "shortTitle": "Chemex 6-Cup vs. Hario V60 02",
+    "title": "Chemex Classic 6-Cup vs. Hario V60 Ceramic 02: Carafe Simplicity vs. Single-Mug Speed",
+    "category": "home-kitchen",
+    "dataMode": "research-based",
+    "indexable": true,
+    "authorId": "editorial-desk",
+    "datePublished": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "intro": "Two timeless manual pour-over brewers with zero electronics — comparing batch capacity, filter style, dishwasher convenience, and countertop footprint.",
+    "productIds": ["chemex-classic-6cup", "hario-v60-ceramic-02"],
+    "takeaways": [
+      {
+        "heading": "Choose the Chemex Classic 6-Cup for 2–3 mugs and table serving",
+        "body": "The CM-6A (30 oz) combines brewer and borosilicate serving carafe in one sculptural piece. Just plan on stocking Chemex Bonded filters and untying the wooden collar before dishwashing."
+      },
+      {
+        "heading": "Choose the Hario V60 Ceramic 02 for single mugs and effortless cleanup",
+        "body": "Made in Japan from Arita-yaki porcelain, the compact V60 02 sits directly atop a single mug or server, stores easily inside a cabinet, and goes straight into the dishwasher with zero disassembly."
       }
     ]
   }

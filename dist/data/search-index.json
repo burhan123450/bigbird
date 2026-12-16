@@ -19,62 +19,101 @@
   },
   {
     "type": "Review Brief",
-    "title": "Fieldline Electric Gooseneck Kettle (Sample)",
-    "description": "Fictional demonstration entry showing how a Kitchen appliance review layout handles pour-control trade-offs, specs, and clear disclosures without fake ratings or prices.",
-    "url": "/reviews/fieldline-gooseneck-kettle-sample/",
+    "title": "Fellow Stagg EKG Electric Pour-Over Kettle",
+    "description": "A precision variable-temperature 0.9 L gooseneck kettle designed specifically for slow, controlled pour-over coffee and tea brewing.",
+    "url": "/reviews/fellow-stagg-ekg-electric-kettle/",
     "category": "Home & Kitchen",
-    "brand": "Demo Brand — Sample Data",
-    "keywords": "kettle gooseneck coffee bar kitchen pour over countertop",
-    "isSample": true
+    "brand": "Fellow",
+    "keywords": "Fellow Stagg EKG electric gooseneck kettle pour-over kettle coffee bar variable temperature kettle",
+    "isSample": false
   },
   {
     "type": "Review Brief",
-    "title": "Hearthstone Ceramic Pour-Over Set (Sample)",
-    "description": "Fictional sample brief illustrating a non-electric manual coffee maker paired against our gooseneck kettle entry in the comparison matrix.",
-    "url": "/reviews/hearthstone-ceramic-pourover-sample/",
+    "title": "Cosori Electric Gooseneck Kettle (CO108-NK)",
+    "description": "A 0.8 L 1200W stainless-steel gooseneck kettle with 5 one-touch tea and coffee temperature presets, 60-minute hold mode, and a plastic-free water path.",
+    "url": "/reviews/cosori-electric-gooseneck-kettle-co108/",
     "category": "Home & Kitchen",
-    "brand": "Demo Brand — Sample Data",
-    "keywords": "coffee pour over ceramic dripper carafe kitchen",
-    "isSample": true
+    "brand": "Cosori",
+    "keywords": "Cosori gooseneck kettle CO108-NK electric tea kettle pour-over kettle stainless steel kettle",
+    "isSample": false
   },
   {
     "type": "Review Brief",
-    "title": "Pantryline Glass Storage Jar Set (Sample)",
-    "description": "Fictional Home & Kitchen organization template showing how to cover lid seals, stackable shelf fit, glass weight, and dishwashing limits honestly.",
-    "url": "/reviews/pantryline-glass-storage-jars-sample/",
+    "title": "Chemex Classic 6-Cup Pour-Over Coffeemaker (CM-6A)",
+    "description": "A 30 oz non-porous borosilicate glass hourglass brewer with removable wood collar that serves both as brewer and table carafe.",
+    "url": "/reviews/chemex-classic-6-cup-coffeemaker/",
     "category": "Home & Kitchen",
-    "brand": "Demo Brand — Sample Data",
-    "keywords": "pantry organization glass jars kitchen storage airtight containers home",
-    "isSample": true
+    "brand": "Chemex",
+    "keywords": "Chemex 6-cup CM-6A pour-over coffee maker borosilicate glass carafe manual coffee brewer",
+    "isSample": false
+  },
+  {
+    "type": "Review Brief",
+    "title": "Hario V60 Ceramic Coffee Dripper (Size 02, VDC-02)",
+    "description": "A classic Japanese Arita-yaki porcelain 60-degree pour-over cone sized for 1–4 cups, dishwasher safe, and compact enough to brew directly over a single mug.",
+    "url": "/reviews/hario-v60-ceramic-coffee-dripper-02/",
+    "category": "Home & Kitchen",
+    "brand": "Hario",
+    "keywords": "Hario V60 VDC-02 ceramic coffee dripper pour-over cone Japanese ceramic dripper",
+    "isSample": false
+  },
+  {
+    "type": "Review Brief",
+    "title": "OXO Good Grips 5-Piece POP Container Set",
+    "description": "A modular, stackable 5-piece BPA-free dry-goods pantry set featuring one-press airtight silicone-gasket lids and dishwasher-safe construction.",
+    "url": "/reviews/oxo-good-grips-pop-container-5-piece-set/",
+    "category": "Home & Kitchen",
+    "brand": "OXO",
+    "keywords": "OXO POP containers pantry organization airtight food storage kitchen containers BPA-free canisters",
+    "isSample": false
+  },
+  {
+    "type": "Review Brief",
+    "title": "Stasher Reusable Silicone Starter Kit (4-Pack)",
+    "description": "A 4-piece food-grade platinum silicone storage kit with leak-free Pinch-Loc seals that transitions from freezer to microwave, dishwasher, and oven up to 425°F.",
+    "url": "/reviews/stasher-reusable-silicone-starter-kit-4-pack/",
+    "category": "Home & Kitchen",
+    "brand": "Stasher",
+    "keywords": "Stasher bags reusable silicone bags platinum silicone zero waste kitchen food storage",
+    "isSample": false
   },
   {
     "type": "Review Brief",
     "title": "Wayfarer Waxed Canvas Daypack (Sample)",
-    "description": "Fictional Everyday & Travel sample brief highlighting how carry volume, laptop fit, strap ergonomics, and weather-resistance notes are presented.",
+    "description": "Temporary Everyday & Travel sample brief (to be replaced in Batch 2 with real verified commuter backpacks and travel organizers).",
     "url": "/reviews/wayfarer-waxed-daypack-sample/",
     "category": "Everyday & Travel",
     "brand": "Demo Brand — Sample Data",
-    "keywords": "backpack daypack travel commuter waxed canvas carry-on",
+    "keywords": "backpack daypack travel commuter carry-on",
     "isSample": true
   },
   {
     "type": "Review Brief",
     "title": "Transitfold Packing Cube Set (Sample)",
-    "description": "Fictional travel organizer template showing how to cover fabric denier, zipper stress, compression reality, and suitcase dimensions plainly.",
+    "description": "Temporary Everyday & Travel sample brief (to be replaced in Batch 2 with real verified packing cubes).",
     "url": "/reviews/transitfold-packing-cubes-sample/",
     "category": "Everyday & Travel",
     "brand": "Demo Brand — Sample Data",
-    "keywords": "packing cubes carry-on packing travel organizer suitcase weekend trip",
+    "keywords": "packing cubes carry-on packing travel organizer suitcase",
     "isSample": true
   },
   {
     "type": "Comparison",
-    "title": "Sample Comparison: Electric Gooseneck Kettle vs. Ceramic Pour-Over Set",
-    "description": "A fictional side-by-side demonstration showing how BigBird Reviews lines up shared specs, different form factors, key trade-offs, and direct links without fake winner badges.",
-    "url": "/compare/kettle-vs-ceramic-dripper-sample/",
+    "title": "Fellow Stagg EKG vs. Cosori Gooseneck (CO108-NK): Which Kettle Fits Your Routine?",
+    "description": "Both are 1200W-class gooseneck kettles backed by 2-year US warranties, yet they serve two distinct morning styles: single-degree pour-over precision versus fast one-touch tea and coffee presets.",
+    "url": "/compare/fellow-stagg-ekg-vs-cosori-gooseneck/",
     "category": "Home & Kitchen",
     "keywords": "compare versus side by side",
-    "isSample": true
+    "isSample": false
+  },
+  {
+    "type": "Comparison",
+    "title": "Chemex Classic 6-Cup vs. Hario V60 Ceramic 02: Carafe Simplicity vs. Single-Mug Speed",
+    "description": "Two timeless manual pour-over brewers with zero electronics — comparing batch capacity, filter style, dishwasher convenience, and countertop footprint.",
+    "url": "/compare/chemex-6cup-vs-hario-v60-02/",
+    "category": "Home & Kitchen",
+    "keywords": "compare versus side by side",
+    "isSample": false
   },
   {
     "type": "Buying Guide",

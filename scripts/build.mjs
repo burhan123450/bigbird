@@ -124,6 +124,13 @@ function renderWebpSource(imageObj) {
   return `<source srcset="${escapeAttr(imageObj.webp)}" type="image/webp">`;
 }
 
+function isAffiliateUrl(url) {
+  if (!url) return false;
+  return /amazon\.com|amzn\.to|awin1\.com|sjv\.io|anrdoezrs\.net|tkqlhce\.com|avantlink\.com|rakuten/i.test(
+    url
+  );
+}
+
 function renderAffiliateCta(product, variant = "rail") {
   const isSample =
     product.dataMode === "sample" ||
@@ -134,15 +141,22 @@ function renderAffiliateCta(product, variant = "rail") {
   if (isSample) {
     return `<a class="${cls}" href="/affiliate-disclosure/#sample-data-note" data-sample-cta="true">Preview CTA &mdash; Replace With Amazon Link</a>`;
   }
-  const label = product.ctaLabel || "Check Current Price on Amazon";
-  return `<a class="${cls}" href="${escapeAttr(product.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer">${escapeHtml(label)} &rarr;</a>`;
+  if (isAffiliateUrl(product.affiliateUrl)) {
+    const label = product.ctaLabel || "Check Current Price on Amazon";
+    return `<a class="${cls}" href="${escapeAttr(product.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer">${escapeHtml(label)} &rarr;</a>`;
+  }
+  const label = product.ctaLabel || "View Official Manufacturer Page";
+  return `<a class="${cls}" href="${escapeAttr(product.affiliateUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)} &rarr;</a>`;
 }
 
 function affiliateNote(product) {
   if (product.dataMode === "sample") {
     return "Template placeholder: replace affiliateUrl in src/data/products.json with your official Amazon Associates link before launch. No live price or availability is shown.";
   }
-  return "As an Amazon Associate I earn from qualifying purchases. Prices and availability change frequently on Amazon.";
+  if (isAffiliateUrl(product.affiliateUrl)) {
+    return "As an Amazon Associate I earn from qualifying purchases. Prices and availability change frequently on Amazon.";
+  }
+  return "Direct editorial link to the manufacturer's official website for live specifications and photos. No static prices are listed.";
 }
 
 function jsonLdScripts(schemaObjects) {
@@ -1019,8 +1033,8 @@ function build() {
             <div class="container">
               <div class="section-header">
                 <div class="section-header__copy">
-                  <span class="kicker">See the Layout</span>
-                  <h2 id="guide-related-heading">Related sample entries</h2>
+                  <span class="kicker">Keep Reading</span>
+                  <h2 id="guide-related-heading">Related product briefs</h2>
                 </div>
               </div>
               <div class="grid grid--3">

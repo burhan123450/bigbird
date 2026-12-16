@@ -1,230 +1,448 @@
 [
   {
-    "id": "sample-gooseneck-kettle",
-    "slug": "fieldline-gooseneck-kettle-sample",
-    "name": "Fieldline Electric Gooseneck Kettle (Sample)",
-    "brand": "Demo Brand — Sample Data",
+    "id": "fellow-stagg-ekg",
+    "slug": "fellow-stagg-ekg-electric-kettle",
+    "name": "Fellow Stagg EKG Electric Pour-Over Kettle",
+    "brand": "Fellow",
     "category": "home-kitchen",
-    "dataMode": "sample",
-    "indexable": false,
+    "dataMode": "research-based",
+    "indexable": true,
     "featured": true,
-    "datePublished": "2026-12-10",
+    "datePublished": "2026-12-16",
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
-    "comparisonSlug": "kettle-vs-ceramic-dripper-sample",
-    "relatedIds": ["sample-ceramic-dripper", "sample-glass-jars", "sample-waxed-daypack"],
+    "comparisonSlug": "fellow-stagg-ekg-vs-cosori-gooseneck",
+    "relatedIds": ["cosori-gooseneck-kettle", "chemex-classic-6cup", "hario-v60-ceramic-02"],
     "image": {
-      "webp": "/assets/images/products/sample-kettle.webp",
-      "fallback": "/assets/images/products/sample-kettle.jpg",
+      "webp": "/assets/images/products/fellow-stagg-ekg.webp",
+      "fallback": "/assets/images/products/fellow-stagg-ekg.jpg",
       "width": 1200,
       "height": 900,
-      "alt": "Unbranded matte charcoal-black electric gooseneck kettle with a walnut wood handle beside a ceramic mug on warm travertine stone",
-      "caption": "Sample editorial visual — illustrative unbranded concept image for template demonstration only. Replace with authorized product photography before launch."
+      "alt": "Editorial architectural specimen plate of the Fellow Stagg EKG electric gooseneck pour-over kettle",
+      "caption": "Editorial specimen illustration created for BigBird Reviews. Visit Fellow's official product page for manufacturer photography and live finish options."
     },
-    "shortDescription": "Fictional demonstration entry showing how a Kitchen appliance review layout handles pour-control trade-offs, specs, and clear disclosures without fake ratings or prices.",
-    "bestFor": "Calm template example of a countertop appliance review",
-    "avoidSummary": "You are looking for a real commercial kettle recommendation right now",
-    "keywords": ["kettle", "gooseneck", "coffee bar", "kitchen", "pour over", "countertop"],
-    "pinterestHook": "Pour-Over Kettle Essentials: What Actually Matters",
-    "affiliateUrl": "#sample",
-    "ctaLabel": "Check Current Price on Amazon",
+    "shortDescription": "A precision variable-temperature 0.9 L gooseneck kettle designed specifically for slow, controlled pour-over coffee and tea brewing.",
+    "bestFor": "Dedicated pour-over coffee drinkers who want degree-by-degree temperature control and minimalist countertop design",
+    "avoidSummary": "You frequently boil large pots of water for pasta or tea for 4+ people at once",
+    "keywords": ["Fellow Stagg EKG", "electric gooseneck kettle", "pour-over kettle", "coffee bar", "variable temperature kettle"],
+    "pinterestHook": "Fellow Stagg EKG: Specs & Trade-Offs Before You Buy",
+    "affiliateUrl": "https://fellowproducts.com/",
+    "ctaLabel": "View Official Fellow Page",
     "keySpecs": [
-      { "label": "Entry status", "value": "Fictional sample data (not a real product)" },
-      { "label": "Illustration capacity", "value": "0.9 L (example spec slot)" },
-      { "label": "Body material", "value": "Matte-coated stainless steel (example)" },
-      { "label": "Handle style", "value": "Contoured walnut-tone grip (example)" },
-      { "label": "Spout geometry", "value": "Narrow gooseneck for controlled pour (example)" },
-      { "label": "Base footprint", "value": "Compact square power base (example)" }
+      { "label": "Boiling capacity", "value": "0.9 L / 30 oz (max fill line)" },
+      { "label": "Power (US/Canada)", "value": "1000–1200W (110–120V)" },
+      { "label": "Temperature range", "value": "104°F–212°F (40°C–100°C) on Pro; 135°F–212°F on classic EKG" },
+      { "label": "Spout style", "value": "Narrow precision gooseneck" },
+      { "label": "Warranty", "value": "2-year warranty (US/Canada via authorized retailers)" },
+      { "label": "Evaluation method", "value": "Research-based brief from official Fellow specifications" }
     ],
     "pros": [
-      "Clean two-column pros/cons balance with zero fake star scores.",
-      "Highlights build material, spout control, and counter footprint.",
-      "Links straight to the paired Home & Kitchen comparison matrix."
+      "Degree-by-degree variable temperature control covers delicate green tea through light-roast pour-over.",
+      "Compact 0.9 L gooseneck silhouette sits cleanly on small coffee bars without visual clutter.",
+      "Backed by Fellow's 2-year warranty when bought from Fellow or an authorized US retailer."
     ],
     "cons": [
-      "Sample entry only — specifications are illustrative placeholders, not lab measurements.",
-      "Must be replaced with a verified real product and authorized photo before going live.",
-      "Outbound button intentionally points to the disclosure notice rather than a live affiliate tag."
+      "0.9 L boiling capacity is tailored for 1–3 mugs, not large family kettles or cooking water.",
+      "Higher tier investment than simple preset gooseneck kettles like the Cosori CO108-NK.",
+      "Verify exact edition (classic EKG vs. Stagg EKG Pro) before ordering, as features and temperature floors differ."
     ],
     "whoShouldBuy": [
-      "Site owners inspecting how BigBird Reviews formats kitchen product briefs.",
-      "Editors checking mobile readability, sticky table-of-contents links, and disclosures."
+      "Daily pour-over brewers (Chemex, V60, Kalita) who dial in exact water temperatures.",
+      "Buyers building a clean, low-clutter countertop coffee station who prefer a tactile dial over multiple preset buttons."
     ],
     "whoShouldAvoid": [
-      "Shoppers looking for an actual commercial product recommendation — replace sample entries before publishing.",
-      "Anyone expecting static Amazon pricing or fake customer quotes on this site."
+      "Households needing 1.5 L+ boiling capacity for French press carafes, oatmeal, or cooking.",
+      "Budget-focused tea drinkers who only need 4–5 standard temperature presets."
     ],
-    "bottomLine": "This fictional sample entry shows the exact structure your live product reviews will follow: clear evaluation status at the top, balanced strengths and trade-offs, clean specifications, and zero fabricated claims.",
+    "bottomLine": "Based on Fellow's official specifications, the Stagg EKG lineup focuses squarely on controlled pour-over brewing and understated countertop aesthetics. If you only need reliable 5-preset boiling at a lower price point, compare it directly against the Cosori CO108-NK before deciding.",
     "reviewContent": [
       {
         "id": "overview",
-        "heading": "Editorial overview (sample layout)",
+        "heading": "What sets the Stagg EKG lineup apart",
         "paragraphs": [
-          "On a live BigBird Reviews article, this section explains in plain English what problem the product solves, why it made the shortlist, and what everyday details separate it from flashier alternatives. Keep paragraphs short, factual, and free of filler clichés.",
-          "Notice that no fabricated personal testing stories or invented temperature measurements appear here. When you physically evaluate a real kettle, update dataMode in src/data/products.json to \"hands-on\" and include real observations; when summarizing verified maker specs, use \"research-based\"."
+          "Rather than trying to be an all-purpose 1.7-liter utility kettle, Fellow built the Stagg EKG around a single daily habit: pouring a calm, steady stream of water over coffee grounds or loose-leaf tea. Its 0.9-liter (30 oz) maximum fill line keeps the vessel balanced when full and compact on narrow counters.",
+          "Before ordering, note that Fellow sells both the classic Stagg EKG (135°F–212°F range) and the newer Stagg EKG Pro / Pro Studio editions (expanding down to 104°F–212°F with additional menu controls). Confirming the exact edition on the listing avoids paying for features you do not need."
         ]
       },
       {
-        "id": "daily-fit",
-        "heading": "Countertop ergonomics & care",
+        "id": "power-and-warranty",
+        "heading": "Power, care & warranty notes",
         "paragraphs": [
-          "For real kitchen appliances, document lid fit, spout balance when half-full versus full, cord length, descaling guidance, and warranty length straight from the manufacturer manual.",
-          "Keeping this section focused on practical ownership prevents hype and helps readers picture the product inside their own kitchen before clicking through to Amazon."
-        ]
-      },
-      {
-        "id": "alternatives",
-        "heading": "Alternatives & replacement checklist",
-        "paragraphs": [
-          "Before changing this entry's indexable flag to true, swap the placeholder name, brand, specifications, review prose, photo, and affiliateUrl inside src/data/products.json, then run npm run check to rebuild and validate every internal link."
+          "US models operate on standard 110–120V outlets at 1000–1200W. As with any electric kettle used on tap water, regular descaling is essential in hard-water areas to protect heating consistency.",
+          "Fellow provides a 2-year warranty in the United States and Canada when purchased through Fellow directly or an authorized retailer — a useful safeguard to verify on third-party marketplace listings."
         ]
       }
     ]
   },
   {
-    "id": "sample-ceramic-dripper",
-    "slug": "hearthstone-ceramic-pourover-sample",
-    "name": "Hearthstone Ceramic Pour-Over Set (Sample)",
-    "brand": "Demo Brand — Sample Data",
+    "id": "cosori-gooseneck-kettle",
+    "slug": "cosori-electric-gooseneck-kettle-co108",
+    "name": "Cosori Electric Gooseneck Kettle (CO108-NK)",
+    "brand": "Cosori",
     "category": "home-kitchen",
-    "dataMode": "sample",
-    "indexable": false,
+    "dataMode": "research-based",
+    "indexable": true,
     "featured": false,
-    "datePublished": "2026-12-09",
-    "lastUpdated": "2026-12-15",
+    "datePublished": "2026-12-16",
+    "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
-    "comparisonSlug": "kettle-vs-ceramic-dripper-sample",
-    "relatedIds": ["sample-gooseneck-kettle", "sample-glass-jars"],
+    "comparisonSlug": "fellow-stagg-ekg-vs-cosori-gooseneck",
+    "relatedIds": ["fellow-stagg-ekg", "hario-v60-ceramic-02", "chemex-classic-6cup"],
     "image": {
-      "webp": "/assets/images/products/sample-dripper.webp",
-      "fallback": "/assets/images/products/sample-dripper.jpg",
+      "webp": "/assets/images/products/cosori-gooseneck-kettle.webp",
+      "fallback": "/assets/images/products/cosori-gooseneck-kettle.jpg",
       "width": 1200,
       "height": 900,
-      "alt": "Minimalist editorial specimen plate of a matte stoneware pour-over coffee dripper resting on a fluted glass carafe",
-      "caption": "Sample editorial plate illustration created locally for template demonstration. No real commercial product is depicted."
+      "alt": "Editorial architectural specimen plate of the Cosori CO108-NK electric gooseneck kettle with 5 preset base",
+      "caption": "Editorial specimen illustration created for BigBird Reviews. Visit Cosori's official website for manufacturer photography and live specifications."
     },
-    "shortDescription": "Fictional sample brief illustrating a non-electric manual coffee maker paired against our gooseneck kettle entry in the comparison matrix.",
-    "bestFor": "Comparing low-tech filter coffee gear beside electric appliances",
-    "avoidSummary": "Live shopping — this is a fictional template demonstration item",
-    "keywords": ["coffee", "pour over", "ceramic", "dripper", "carafe", "kitchen"],
-    "pinterestHook": "Manual Pour-Over Gear: Pros & Care Trade-Offs",
-    "affiliateUrl": "#sample",
-    "ctaLabel": "Check Current Price on Amazon",
+    "shortDescription": "A 0.8 L 1200W stainless-steel gooseneck kettle with 5 one-touch tea and coffee temperature presets, 60-minute hold mode, and a plastic-free water path.",
+    "bestFor": "Tea and pour-over drinkers who want simple one-touch presets and 304 stainless steel contact surfaces",
+    "avoidSummary": "You want 1-degree custom temperature increments instead of 5 fixed presets",
+    "keywords": ["Cosori gooseneck kettle", "CO108-NK", "electric tea kettle", "pour-over kettle", "stainless steel kettle"],
+    "pinterestHook": "Cosori Gooseneck Kettle: 5 Presets & Plastic-Free Path",
+    "affiliateUrl": "https://cosori.com/",
+    "ctaLabel": "View Official Cosori Page",
     "keySpecs": [
-      { "label": "Entry status", "value": "Fictional sample data (not a real product)" },
-      { "label": "Illustration capacity", "value": "500 ml carafe (example spec slot)" },
-      { "label": "Body material", "value": "Glazed stoneware & glass (example)" },
-      { "label": "Power requirement", "value": "None — manual brewing (example)" },
-      { "label": "Filter format", "value": "Standard cone paper filters (example)" },
-      { "label": "Dishwasher care", "value": "Top-rack safe note goes here (example)" }
+      { "label": "Model number", "value": "CO108-NK" },
+      { "label": "Capacity", "value": "0.8 L / 0.85 qt (~27 fl oz, 1–4 cups)" },
+      { "label": "Power (US)", "value": "1200W, AC 120V, 60Hz" },
+      { "label": "Water-contact material", "value": "Food-grade 304 stainless steel (body, inner lid, spout)" },
+      { "label": "Temperature presets", "value": "5 presets: 170°F, 180°F, 195°F, 205°F, 212°F" },
+      { "label": "Hold & safety", "value": "60-minute Hold Temp + automatic boil-dry protection" },
+      { "label": "Dimensions & weight", "value": "11.6 × 9 × 7.7 in · 2.52 lb total (kettle 1.47 lb)" },
+      { "label": "Warranty", "value": "2-year limited manufacturer warranty" }
     ],
     "pros": [
-      "No motors or electronics to fail over years of daily use.",
-      "Demonstrates fair comparison rows against electric kettles.",
-      "Flags ongoing consumable costs like standard paper filters."
+      "Five clear one-touch presets (170°F, 180°F, 195°F, 205°F, 212°F) remove guesswork for green tea, oolong, and coffee.",
+      "Food-grade 304 stainless steel across the body, inner lid, and spout keeps hot water away from plastic.",
+      "Includes 60-minute Hold Temp mode, boil-dry shutoff, and a 2-year limited warranty."
     ],
     "cons": [
-      "Fictional placeholder entry — no real product testing or durability data is claimed.",
-      "Requires an existing kettle or hot-water source in real-world setups.",
-      "Must be replaced with verified details before setting indexable: true."
+      "Fixed 5-step presets rather than custom 1-degree dial selection.",
+      "0.8 L (~27 oz) capacity is slightly smaller than 0.9 L–1.0 L kettles.",
+      "Button-panel base has a slightly more utilitarian look than dial-only boutique kettles."
     ],
     "whoShouldBuy": [
-      "Design reviewers testing how manual coffee gear renders alongside electric appliances.",
-      "Editors evaluating how consumable notes and care guidelines fit cleanly on the page."
+      "Everyday tea and coffee drinkers who want fast 1200W heating with one-press temperature presets.",
+      "Buyers specifically looking for a plastic-free 304 stainless-steel water path."
     ],
     "whoShouldAvoid": [
-      "Readers shopping for a real pour-over dripper today.",
-      "Anyone looking for price comparisons or fake user reviews."
+      "Specialty coffee hobbyists who adjust recipes by single degrees (e.g., 201°F vs. 205°F).",
+      "Large households routinely brewing more than 27 oz of hot water at a time."
     ],
-    "bottomLine": "This sample entry demonstrates a clean, honest structure for durable everyday kitchen tools — including calling out ongoing filter costs and required companion gear right up front.",
+    "bottomLine": "Cosori's CO108-NK covers the practical essentials — 1200W US power, 304 stainless-steel water contact, five sensible presets, 60-minute hold, and a 2-year warranty — without forcing you to pay for luxury minimalist styling.",
     "reviewContent": [
       {
         "id": "overview",
-        "heading": "Why manual gear belongs in a separate slot",
+        "heading": "Practical presets over dial complexity",
         "paragraphs": [
-          "On a real publication, manual brewing setups stand out because there are no motors, thermal fuses, or apps to fail. Calling out simplicity as a genuine criterion helps readers decide whether they need a full electric kit or a calm ceramic dripper.",
-          "Remember to verify real dimensions, filter availability in the United States, and dishwasher-safe instructions directly from the maker before publishing."
+          "For many morning routines, pressing a single labeled preset — 170°F for white tea, 180°F for green tea, 195°F for oolong, 205°F for coffee, or 212°F for a full boil — is faster than twisting a dial. Combined with a 60-minute Hold Temp function and boil-dry protection, the CO108-NK focuses on straightforward daily convenience.",
+          "Its 1.47-pound empty kettle weight and 0.8-liter capacity keep wrist strain low while pouring, though it is firmly a 1-to-3-cup brewer rather than a large family kettle."
         ]
       },
       {
-        "id": "ownership-notes",
-        "heading": "Cleaning & consumable reminders",
+        "id": "materials",
+        "heading": "Materials & counter footprint",
         "paragraphs": [
-          "Good editorial writing notes hidden recurring purchases: paper filters, descaling packets, replacement gaskets, or fragile glass carafes. Mentioning those plainly builds far more trust than hype."
+          "Cosori specifies food-grade 304 stainless steel for the kettle interior, inner lid, and gooseneck spout so hot water does not touch plastic components. At 11.6 × 9 × 7.7 inches overall, verify your under-cabinet clearance before placing it beneath low kitchen shelves."
         ]
       }
     ]
   },
   {
-    "id": "sample-glass-jars",
-    "slug": "pantryline-glass-storage-jars-sample",
-    "name": "Pantryline Glass Storage Jar Set (Sample)",
-    "brand": "Demo Brand — Sample Data",
+    "id": "chemex-classic-6cup",
+    "slug": "chemex-classic-6-cup-coffeemaker",
+    "name": "Chemex Classic 6-Cup Pour-Over Coffeemaker (CM-6A)",
+    "brand": "Chemex",
     "category": "home-kitchen",
-    "dataMode": "sample",
-    "indexable": false,
+    "dataMode": "research-based",
+    "indexable": true,
     "featured": false,
-    "datePublished": "2026-12-08",
-    "lastUpdated": "2026-12-14",
+    "datePublished": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "authorId": "editorial-desk",
+    "comparisonSlug": "chemex-6cup-vs-hario-v60-02",
+    "relatedIds": ["hario-v60-ceramic-02", "fellow-stagg-ekg", "cosori-gooseneck-kettle"],
+    "image": {
+      "webp": "/assets/images/products/chemex-classic-6cup.webp",
+      "fallback": "/assets/images/products/chemex-classic-6cup.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Editorial architectural specimen plate of the Chemex Classic 6-Cup borosilicate glass pour-over coffeemaker with wood collar",
+      "caption": "Editorial specimen illustration created for BigBird Reviews. Visit Chemex's official website for manufacturer photography."
+    },
+    "shortDescription": "A 30 oz non-porous borosilicate glass hourglass brewer with removable wood collar that serves both as brewer and table carafe.",
+    "bestFor": "Brewing 2–3 standard mugs at once with zero electronics and a clean glass carafe you can serve straight at the table",
+    "avoidSummary": "You dislike buying proprietary paper filters or prefer drop-resistant stainless travel gear",
+    "keywords": ["Chemex 6-cup", "CM-6A", "pour-over coffee maker", "borosilicate glass carafe", "manual coffee brewer"],
+    "pinterestHook": "Chemex Classic 6-Cup: Capacity, Filters & Care Guide",
+    "affiliateUrl": "https://www.chemexcoffeemaker.com/",
+    "ctaLabel": "View Official Chemex Page",
+    "keySpecs": [
+      { "label": "Model number", "value": "CM-6A" },
+      { "label": "Capacity", "value": "30 oz / 6 Chemex cups (5 oz per cup, ~887 ml)" },
+      { "label": "Dimensions", "value": "8.5 in height × 5.125 in diameter" },
+      { "label": "Materials", "value": "Non-porous lab-grade borosilicate glass, wood collar, rawhide tie" },
+      { "label": "Compatible filters", "value": "Chemex Bonded Filters (FP-1, FC-100, FS-100, FSU-100)" },
+      { "label": "Dishwasher care", "value": "Dishwasher safe ONLY after removing wood collar and leather tie" }
+    ],
+    "pros": [
+      "One-piece borosilicate glass vessel acts as both pour-over brewer and serving carafe — zero electronics to fail.",
+      "Non-porous glass will not absorb coffee oils or impart off-flavors between brews.",
+      "30 oz capacity realistically serves two generous 12–14 oz morning mugs comfortably."
+    ],
+    "cons": [
+      "Requires thicker proprietary Chemex Bonded filters (FP-1, FC-100, FS-100, FSU-100) rather than generic grocery filters.",
+      "Wood collar and rawhide tie must be untied and removed before putting the glass carafe in a dishwasher.",
+      "Thin hourglass glass requires careful sink handling and a bottle brush for deep cleaning."
+    ],
+    "whoShouldBuy": [
+      "Couples or households brewing 20–30 oz of clean filter coffee at once and serving directly from the carafe.",
+      "Buyers who value zero-plastic brewing and an iconic glass design that stays on display."
+    ],
+    "whoShouldAvoid": [
+      "Single-cup drinkers who want a small ceramic cone that sits directly atop one mug (see Hario V60 02).",
+      "Anyone wanting a completely hands-off dishwasher routine without untying a wooden collar."
+    ],
+    "bottomLine": "The Chemex CM-6A remains a benchmark manual brewer because it eliminates motors, gaskets, and plastic from the coffee path — as long as you factor in Chemex Bonded filters and the two-minute collar removal before dishwashing.",
+    "reviewContent": [
+      {
+        "id": "capacity-reality",
+        "heading": "Understanding the '6-Cup' capacity label",
+        "paragraphs": [
+          "Like many traditional coffee makers, Chemex defines one 'cup' as 5 fluid ounces, putting the CM-6A at 30 fluid ounces (~887 ml) total. In modern US mug sizes (10–14 oz), that translates to two generous mugs or three modest cups.",
+          "At 8.5 inches tall and 5.125 inches wide, it fits comfortably on most counters and shelves, though you will want a dedicated gooseneck kettle for controlled pouring."
+        ]
+      },
+      {
+        "id": "filters-and-cleaning",
+        "heading": "Filters & dishwasher care",
+        "paragraphs": [
+          "The CM-6A pairs with Chemex Bonded Filters (FP-1, FC-100, FS-100, or unbleached FSU-100), which are notably thicker than standard paper cones. Keeping a box on hand is the main ongoing consumable cost.",
+          "Per Chemex's official care instructions, the borosilicate carafe is dishwasher safe only once you untie the rawhide lace and remove the polished wood collar."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hario-v60-ceramic-02",
+    "slug": "hario-v60-ceramic-coffee-dripper-02",
+    "name": "Hario V60 Ceramic Coffee Dripper (Size 02, VDC-02)",
+    "brand": "Hario",
+    "category": "home-kitchen",
+    "dataMode": "research-based",
+    "indexable": true,
+    "featured": false,
+    "datePublished": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "authorId": "editorial-desk",
+    "comparisonSlug": "chemex-6cup-vs-hario-v60-02",
+    "relatedIds": ["chemex-classic-6cup", "fellow-stagg-ekg", "cosori-gooseneck-kettle"],
+    "image": {
+      "webp": "/assets/images/products/hario-v60-ceramic-02.webp",
+      "fallback": "/assets/images/products/hario-v60-ceramic-02.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Editorial architectural specimen plate of the Hario V60 Size 02 Japanese ceramic pour-over coffee dripper",
+      "caption": "Editorial specimen illustration created for BigBird Reviews. Visit Hario USA's official website for manufacturer photography."
+    },
+    "shortDescription": "A classic Japanese Arita-yaki porcelain 60-degree pour-over cone sized for 1–4 cups, dishwasher safe, and compact enough to brew directly over a single mug.",
+    "bestFor": "Single-mug to 2-mug pour-over brewers who want easy dishwasher cleanup and compact cupboard storage",
+    "avoidSummary": "You need a built-in serving carafe included in the same purchase",
+    "keywords": ["Hario V60", "VDC-02", "ceramic coffee dripper", "pour-over cone", "Japanese ceramic dripper"],
+    "pinterestHook": "Hario V60 Ceramic 02: Compact Pour-Over Basics",
+    "affiliateUrl": "https://www.hario-usa.com/",
+    "ctaLabel": "View Official Hario USA Page",
+    "keySpecs": [
+      { "label": "Model series", "value": "VDC-02 (e.g., VDC-02W White, VDC-02MB Matte Black)" },
+      { "label": "Capacity", "value": "1–4 cups (Size 02)" },
+      { "label": "Material", "value": "Arita-yaki Japanese ceramic / porcelain" },
+      { "label": "Dimensions", "value": "140 × 120 × 102 mm (~5.5 × 4.7 × 4 in)" },
+      { "label": "Dishwasher safe", "value": "Yes" },
+      { "label": "Country of origin", "value": "Made in Japan" }
+    ],
+    "pros": [
+      "Compact 4-inch-tall cone brews straight onto your favorite mug or any standard server.",
+      "Fully dishwasher safe with no wooden collars, gaskets, or removable parts to manage.",
+      "Made in Japan from traditional Arita-yaki ceramic with interior spiral ribs designed for airflow."
+    ],
+    "cons": [
+      "Dripper only — does not include a glass carafe (you brew into your own mug or buy a separate server).",
+      "Ceramic requires a quick hot-water pre-rinse so the cone does not cool down your brew water.",
+      "Requires Hario Size 02 cone paper filters and benefits from a gooseneck kettle for steady pouring."
+    ],
+    "whoShouldBuy": [
+      "Solo coffee drinkers who brew one mug at a time and want effortless rinsing or dishwasher cleanup.",
+      "Small-kitchen households short on counter space who prefer storing a small ceramic cone in a cabinet."
+    ],
+    "whoShouldAvoid": [
+      "People who want an all-in-one glass table carafe included (see Chemex Classic 6-Cup).",
+      "Travelers who need an unbreakable plastic or metal dripper for packing."
+    ],
+    "bottomLine": "The Hario V60 Ceramic 02 is one of the simplest, most space-efficient ways to make pour-over coffee at home: Made in Japan, dishwasher safe, and zero electronics — just pair it with Size 02 filters and your own mug or carafe.",
+    "reviewContent": [
+      {
+        "id": "overview",
+        "heading": "Why Size 02 is the practical everyday pick",
+        "paragraphs": [
+          "Hario makes the V60 in three sizes (01, 02, and 03), and Size 02 (rated for 1–4 cups) is the versatile middle ground — comfortable for a single 10 oz mug on weekday mornings yet roomy enough for a small carafe when guests visit.",
+          "Its dimensions (5.5 × 4.7 × 4 inches) mean it tucks neatly into a mug cabinet instead of claiming permanent countertop real estate."
+        ]
+      },
+      {
+        "id": "ceramic-notes",
+        "heading": "Ceramic handling & filter fit",
+        "paragraphs": [
+          "Crafted from Japanese Arita-yaki ceramic, the VDC-02 holds heat well once pre-warmed with a splash of hot water while rinsing your Size 02 paper filter. Unlike glass carafes with wood collars, the entire piece goes straight into the dishwasher after use."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oxo-pop-5piece",
+    "slug": "oxo-good-grips-pop-container-5-piece-set",
+    "name": "OXO Good Grips 5-Piece POP Container Set",
+    "brand": "OXO",
+    "category": "home-kitchen",
+    "dataMode": "research-based",
+    "indexable": true,
+    "featured": false,
+    "datePublished": "2026-12-16",
+    "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": null,
-    "relatedIds": ["sample-ceramic-dripper", "sample-gooseneck-kettle"],
+    "relatedIds": ["stasher-starter-4pack", "chemex-classic-6cup", "fellow-stagg-ekg"],
     "image": {
-      "webp": "/assets/images/products/sample-jars.webp",
-      "fallback": "/assets/images/products/sample-jars.jpg",
+      "webp": "/assets/images/products/oxo-pop-5piece.webp",
+      "fallback": "/assets/images/products/oxo-pop-5piece.jpg",
       "width": 1200,
       "height": 900,
-      "alt": "Minimalist editorial specimen plate of three stackable borosilicate glass pantry storage jars with fitted lids",
-      "caption": "Sample editorial plate illustration created locally for template demonstration. No real kitchenware brand is depicted."
+      "alt": "Editorial architectural specimen plate of the OXO Good Grips 5-Piece modular POP pantry containers",
+      "caption": "Editorial specimen illustration created for BigBird Reviews. Visit OXO's official website for manufacturer photography and exact accessory compatibility."
     },
-    "shortDescription": "Fictional Home & Kitchen organization template showing how to cover lid seals, stackable shelf fit, glass weight, and dishwashing limits honestly.",
-    "bestFor": "Previewing pantry organization and dry-goods storage reviews",
-    "avoidSummary": "Actual kitchen storage measurements — placeholder specs only",
-    "keywords": ["pantry organization", "glass jars", "kitchen storage", "airtight containers", "home"],
-    "pinterestHook": "Pantry Glass Jars: Seal & Shelf-Fit Checklist",
-    "affiliateUrl": "#sample",
-    "ctaLabel": "Check Current Price on Amazon",
+    "shortDescription": "A modular, stackable 5-piece BPA-free dry-goods pantry set featuring one-press airtight silicone-gasket lids and dishwasher-safe construction.",
+    "bestFor": "Organizing dry pantry staples (flour, sugar, coffee beans, oats, snacks) on shelves where vertical stacking matters",
+    "avoidSummary": "You strictly prefer glass over plastic canisters or need containers for hot liquids",
+    "keywords": ["OXO POP containers", "pantry organization", "airtight food storage", "kitchen containers", "BPA-free canisters"],
+    "pinterestHook": "OXO POP 5-Piece Set: Sizes & Pantry Fit Guide",
+    "affiliateUrl": "https://www.oxo.com/",
+    "ctaLabel": "View Official OXO Page",
     "keySpecs": [
-      { "label": "Entry status", "value": "Fictional sample data (not a real set)" },
-      { "label": "Container material", "value": "Clear borosilicate glass (example)" },
-      { "label": "Lid style", "value": "Wood lid with silicone gasket (example)" },
-      { "label": "Set layout", "value": "3 graduated dry-goods heights (example)" },
-      { "label": "Care note", "value": "Hand-wash lids; glass jars note (example)" },
-      { "label": "Shelf fit", "value": "Measure exact cabinet depth first (example)" }
+      { "label": "Set contents", "value": "1× 2.2/2.3 qt (2.1 L), 1× 1.7 qt (1.6 L), 2× 1.1 qt (1.0 L), 1× 0.4 qt (0.4 L)" },
+      { "label": "Seal mechanism", "value": "One-press push-button airtight silicone gasket lid" },
+      { "label": "Material", "value": "Durable BPA-free plastic" },
+      { "label": "Dishwasher safe", "value": "Yes (current-generation containers and lids)" },
+      { "label": "Design details", "value": "Stackable modular footprints, fill lines, rounded pouring corners" },
+      { "label": "Best use", "value": "Dry goods (grains, coffee, pasta, baking staples, snacks)" }
     ],
     "pros": [
-      "Addresses Pinterest's top pantry-organization criteria cleanly.",
-      "Separates lid care from jar care so buyers avoid warped wood.",
-      "Zero hype words, zero fabricated airtightness lab scores."
+      "Push-button lid seals airtight with one hand and doubles as a grab handle when popped up.",
+      "Current-generation OXO POP containers and lids are fully dishwasher safe and BPA-free.",
+      "Modular sizes stack cleanly and feature rounded corners plus fill lines for tidy pouring."
     ],
     "cons": [
-      "Sample placeholder only — dimensions and seal life are not real tests.",
-      "Glass weighs more than plastic canisters and can chip if dropped.",
-      "Replace with verified brand dimensions and authorized photography before indexing."
+      "Made of clear plastic rather than glass — can scratch over years if scrubbed with abrasive pads.",
+      "Starter 5-piece set covers medium staples; a full 5 lb bag of flour typically requires OXO's larger 4.4 qt container.",
+      "Avoid carrying full containers solely by the lid button, as heavy dry goods can pull the lid loose."
     ],
     "whoShouldBuy": [
-      "Site owners previewing Home & Kitchen organization briefs tailored for Pinterest readers.",
-      "Editors setting up consistent canister criteria across pantry guides."
+      "Anyone upgrading cluttered cardboard boxes and half-clipped bags into a uniform, stackable pantry.",
+      "Households wanting lightweight, shatter-resistant airtight canisters that clean easily in the dishwasher."
     ],
     "whoShouldAvoid": [
-      "Shoppers measuring real cabinets today — use verified maker dimensions first.",
-      "Households preferring shatter-resistant lightweight plastic bins."
+      "Buyers committed strictly to glass or stainless-steel food storage.",
+      "Anyone storing soups, sauces, or hot foods (POP containers are designed for dry pantry goods)."
     ],
-    "bottomLine": "Kitchen organization reviews win readers on practical details: real shelf height clearance, whether replacement silicone gaskets exist, and honest lid-washing rules.",
+    "bottomLine": "OXO's 5-Piece POP Starter Set earns its staple status through practical engineering: one-press airtight seals, current-gen dishwasher safety, and clean vertical stacking. Just measure your shelf height and check whether you need a larger 4.4 qt bin for bulk flour.",
     "reviewContent": [
       {
-        "id": "overview",
-        "heading": "What makes pantry storage genuinely useful",
+        "id": "sizing",
+        "heading": "What actually fits inside the 5-piece mix",
         "paragraphs": [
-          "Photos of matching glass jars always look calm online, yet everyday satisfaction depends on mouth width (can a measuring cup fit inside?), stackability, and lid seals that stay snug after months of refills.",
-          "On live BigBird Reviews pages, list exact manufacturer widths and heights in inches for US shelves alongside care instructions."
+          "The 5-piece set gives a balanced starting lineup: one 2.2/2.3 qt (2.1 L) tall bin suited for cereal, pasta, or rice; one 1.7 qt (1.6 L) bin for coffee beans or granulated sugar; two 1.1 qt (1.0 L) bins for brown sugar, nuts, or oats; and one compact 0.4 qt (0.4 L) container for baking powder, tea bags, or spices.",
+          "Because OXO uses standardized lid letters/footprints across the POP line, additional single containers you buy later stack cleanly atop this starter set."
         ]
       },
       {
-        "id": "care-notes",
-        "heading": "Glass vs. lid maintenance",
+        "id": "care",
+        "heading": "Dishwasher & daily handling tips",
         "paragraphs": [
-          "Wooden or bamboo lids almost always require quick hand-washing and thorough drying even when the glass bodies are labeled dishwasher safe. Stating that up front saves readers from ruined lids."
+          "Older first-generation POP lids were hand-wash only, whereas current-generation OXO POP containers and lids are explicitly rated dishwasher safe. Confirm you are ordering the updated dishwasher-safe generation, and always lift heavy filled canisters from the body rather than the lid."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stasher-starter-4pack",
+    "slug": "stasher-reusable-silicone-starter-kit-4-pack",
+    "name": "Stasher Reusable Silicone Starter Kit (4-Pack)",
+    "brand": "Stasher",
+    "category": "home-kitchen",
+    "dataMode": "research-based",
+    "indexable": true,
+    "featured": false,
+    "datePublished": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "authorId": "editorial-desk",
+    "comparisonSlug": null,
+    "relatedIds": ["oxo-pop-5piece", "sample-waxed-daypack", "sample-packing-cubes"],
+    "image": {
+      "webp": "/assets/images/products/stasher-starter-4pack.webp",
+      "fallback": "/assets/images/products/stasher-starter-4pack.jpg",
+      "width": 1200,
+      "height": 900,
+      "alt": "Editorial architectural specimen plate of the Stasher 4-Pack reusable platinum silicone bags and bowls",
+      "caption": "Editorial specimen illustration created for BigBird Reviews. Visit Stasher's official website for manufacturer photography and colorways."
+    },
+    "shortDescription": "A 4-piece food-grade platinum silicone storage kit with leak-free Pinch-Loc seals that transitions from freezer to microwave, dishwasher, and oven up to 425°F.",
+    "bestFor": "Replacing disposable plastic zip bags for lunches, marinating, freezer prep, and travel snacks",
+    "avoidSummary": "You want rigid stackable boxes or dislike air-drying reusable pouches",
+    "keywords": ["Stasher bags", "reusable silicone bags", "platinum silicone", "zero waste kitchen", "food storage"],
+    "pinterestHook": "Stasher Silicone Starter Kit: Oven, Freezer & Care Rules",
+    "affiliateUrl": "https://www.stasherbag.com/",
+    "ctaLabel": "View Official Stasher Page",
+    "keySpecs": [
+      { "label": "Standard 4-pack contents", "value": "1× 2-Cup Bowl, 1× 4-Cup Bowl, 1× Snack Bag, 1× Sandwich Bag (varies by bundle)" },
+      { "label": "Material", "value": "100% pure food-grade platinum silicone" },
+      { "label": "Free from", "value": "BPA, BPS, lead, latex, and phthalates" },
+      { "label": "Seal style", "value": "Patented Pinch-Loc® airtight seal" },
+      { "label": "Temperature rating", "value": "Freezer, microwave, dishwasher & oven safe up to 425°F (218°C)" },
+      { "label": "Care warning", "value": "Do not turn completely inside out (protects seam longevity)" }
+    ],
+    "pros": [
+      "100% food-grade platinum silicone handles freezer, microwave, dishwasher, and oven heat up to 425°F.",
+      "Free of BPA, BPS, lead, latex, and phthalates, with a patented Pinch-Loc® seal.",
+      "Surface accepts non-toxic dry-erase or chalk markers for freezer dates and meal-prep labels."
+    ],
+    "cons": [
+      "Stasher advises against turning bags fully inside out, so thorough air-drying takes a drying rack or propped opening.",
+      "Silicone can pick up strong food odors (garlic, curry) or tomato stains, requiring sunlight or baking/vinegar refreshes.",
+      "4-pack kit configurations vary slightly across retailers — verify exact included sizes before ordering."
+    ],
+    "whoShouldBuy": [
+      "Households cutting down on single-use plastic zip bags for snacks, sandwiches, marinades, and freezer storage.",
+      "Travelers who also like durable, washable silicone pouches for snacks or leak-prone small items."
+    ],
+    "whoShouldAvoid": [
+      "Anyone wanting ultra-fast towel-dry containers that stack rigidly like glass meal-prep boxes.",
+      "Buyers who frequently store oily tomato sauces and do not want occasional odor/stain upkeep."
+    ],
+    "bottomLine": "Stasher's platinum silicone bags earn their following because one pouch safely moves from freezer to microwave, oven (425°F), and dishwasher. Follow Stasher's simple seam-care rule — never flip them inside out — to keep the Pinch-Loc® seal intact long term.",
+    "reviewContent": [
+      {
+        "id": "overview",
+        "heading": "Why platinum silicone beats cheap reusable plastic",
+        "paragraphs": [
+          "Many inexpensive reusable zip bags are made from PEVA, which cannot go in a dishwasher or microwave and tends to split at the zipper track. Stasher uses 100% food-grade platinum silicone rated up to 425°F (218°C), allowing dishwasher cleaning, freezer storage, microwaving (unsealed), and even oven reheating.",
+          "Standard 4-pack starter kits typically bundle a 2-Cup Bowl, 4-Cup Bowl, Snack Bag, and Sandwich Bag — though some retailers sell alternate 4-packs with a Stand-Up Mid bag, so always check the exact kit breakdown."
+        ]
+      },
+      {
+        "id": "care-and-odors",
+        "heading": "Honest care, drying & odor removal",
+        "paragraphs": [
+          "Stasher's official care guide highlights two habits worth knowing upfront: wash on the top or bottom dishwasher rack without flipping the pouch completely inside out (which stresses the sealed edges), and use direct sunlight for stubborn stains or a 50/50 hot-water-and-vinegar soak (or 10–15 minutes at 350°F on an oven-safe tray) to clear lingering food smells."
         ]
       }
     ]
@@ -242,63 +460,49 @@
     "lastUpdated": "2026-12-13",
     "authorId": "editorial-desk",
     "comparisonSlug": null,
-    "relatedIds": ["sample-packing-cubes", "sample-gooseneck-kettle"],
+    "relatedIds": ["sample-packing-cubes", "stasher-starter-4pack"],
     "image": {
       "webp": "/assets/images/products/sample-daypack.webp",
       "fallback": "/assets/images/products/sample-daypack.jpg",
       "width": 1200,
       "height": 900,
       "alt": "Unbranded structured commuter daypack in waxed olive-slate canvas with walnut leather zipper pulls on a warm travertine plinth",
-      "caption": "Sample editorial visual — illustrative unbranded concept image for template demonstration only. Replace with authorized product photography before launch."
+      "caption": "Sample editorial visual — temporary Everyday & Travel template demo until Batch 2 real travel products are published."
     },
-    "shortDescription": "Fictional Everyday & Travel sample brief highlighting how carry volume, laptop fit, strap ergonomics, and weather-resistance notes are presented.",
-    "bestFor": "Inspecting commuter backpack and personal-item carry briefs",
+    "shortDescription": "Temporary Everyday & Travel sample brief (to be replaced in Batch 2 with real verified commuter backpacks and travel organizers).",
+    "bestFor": "Temporary placeholder while Everyday & Travel Batch 2 is prepared",
     "avoidSummary": "Live pack purchasing — fictional template demonstration data",
-    "keywords": ["backpack", "daypack", "travel", "commuter", "waxed canvas", "carry-on"],
+    "keywords": ["backpack", "daypack", "travel", "commuter", "carry-on"],
     "pinterestHook": "Commuter Daypack Guide: Specs Before You Pack",
     "affiliateUrl": "#sample",
     "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Entry status", "value": "Fictional sample data (not a real bag)" },
+      { "label": "Entry status", "value": "Fictional sample data (Batch 2 replacement pending)" },
       { "label": "Illustration volume", "value": "20 L commuter size (example spec slot)" },
       { "label": "Shell fabric", "value": "Waxed cotton canvas (example)" },
-      { "label": "Zipper pulls & trim", "value": "Full-grain leather tabs (example)" },
-      { "label": "Water resistance", "value": "Light rain note vs. waterproof (example)" },
       { "label": "Care note", "value": "Spot clean; never machine wash waxed canvas" }
     ],
     "pros": [
       "Clearly separates light-rain resistance from full waterproofing.",
-      "Highlights zipper hardware, pocket access, and care requirements.",
-      "Pairs directly with the Everyday Carry Daypack buying guide."
+      "Highlights zipper hardware, pocket access, and care requirements."
     ],
     "cons": [
-      "Fictional sample item — no actual weight, seam-load, or rain testing conducted.",
-      "Waxed canvas generally needs spot cleaning rather than machine washing.",
-      "Replace with verified product specs and live Amazon link prior to launch."
+      "Temporary sample item — will be replaced in Batch 2 with real verified Everyday & Travel products.",
+      "Set to noindex and excluded from sitemap.xml and live Pinterest CSV."
     ],
     "whoShouldBuy": [
-      "Anyone reviewing the Everyday & Travel flow from homepage to guide to review.",
-      "Editors planning consistent luggage and daypack specification rows."
+      "Site editors previewing the Everyday & Travel template prior to Batch 2."
     ],
     "whoShouldAvoid": [
-      "Travelers shopping for a real carry-on or commuter bag right now.",
-      "Anyone expecting live stock or color availability."
+      "Shoppers looking for a real bag recommendation today."
     ],
-    "bottomLine": "When real bags populate this department, keep measurements precise (external dimensions, empty weight, laptop sleeve clearance) and clearly separate light-rain resistance from seam-taped waterproofing.",
+    "bottomLine": "This sample entry stays safely set to noindex until Batch 2 replaces it with verified Everyday & Travel briefs (Bellroy, Osprey, Peak Design, Hydro Flask).",
     "reviewContent": [
       {
         "id": "overview",
-        "heading": "Why bag reviews need exact dimensions",
+        "heading": "Batch 2 update notice",
         "paragraphs": [
-          "Capacity numbers in liters tell only half the story. For real commuter and travel packs, include airline personal-item sizing notes, true padded laptop compartment width, and whether water-bottle pockets take space away from the main cavity.",
-          "Honest everyday-carry writing also notes break-in behavior — waxed canvas develops creases and picks up lint differently than slick nylon."
-        ]
-      },
-      {
-        "id": "weather",
-        "heading": "Weather & maintenance trade-offs",
-        "paragraphs": [
-          "Never call a waxed or coated fabric \"waterproof\" unless the manufacturer certifies taped seams and waterproof zippers. Calling out light-rain performance accurately prevents disappointed readers."
+          "Home & Kitchen (Batch 1) has transitioned to six verified research-based product briefs. Everyday & Travel (Batch 2) will replace this sample card next."
         ]
       }
     ]
@@ -316,63 +520,48 @@
     "lastUpdated": "2026-12-12",
     "authorId": "editorial-desk",
     "comparisonSlug": null,
-    "relatedIds": ["sample-waxed-daypack", "sample-glass-jars"],
+    "relatedIds": ["sample-waxed-daypack", "oxo-pop-5piece"],
     "image": {
       "webp": "/assets/images/products/sample-cubes.webp",
       "fallback": "/assets/images/products/sample-cubes.jpg",
       "width": 1200,
       "height": 900,
       "alt": "Minimalist editorial specimen plate of three nested rectangular travel packing cubes with zipper seams",
-      "caption": "Sample editorial plate illustration created locally for template demonstration. No real travel brand is depicted."
+      "caption": "Sample editorial plate illustration — temporary Everyday & Travel demo until Batch 2."
     },
-    "shortDescription": "Fictional travel organizer template showing how to cover fabric denier, zipper stress, compression reality, and suitcase dimensions plainly.",
-    "bestFor": "Previewing carry-on packing cube and organizer guides",
+    "shortDescription": "Temporary Everyday & Travel sample brief (to be replaced in Batch 2 with real verified packing cubes).",
+    "bestFor": "Temporary placeholder while Everyday & Travel Batch 2 is prepared",
     "avoidSummary": "Live trip packing — fictional template demonstration item",
-    "keywords": ["packing cubes", "carry-on packing", "travel organizer", "suitcase", "weekend trip"],
+    "keywords": ["packing cubes", "carry-on packing", "travel organizer", "suitcase"],
     "pinterestHook": "Packing Cubes: Do Compression Zippers Help?",
     "affiliateUrl": "#sample",
     "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Entry status", "value": "Fictional sample data (not a real set)" },
+      { "label": "Entry status", "value": "Fictional sample data (Batch 2 replacement pending)" },
       { "label": "Piece count", "value": "3 graduated cubes (example spec slot)" },
-      { "label": "Shell fabric", "value": "Lightweight ripstop nylon (example)" },
-      { "label": "Zipper style", "value": "Double-zipper perimeter seam (example)" },
-      { "label": "Wash care", "value": "Gentle cold wash or spot clean (example)" },
-      { "label": "Best fit", "value": "Carry-on spinner or 25–35 L bag (example)" }
+      { "label": "Shell fabric", "value": "Lightweight ripstop nylon (example)" }
     ],
     "pros": [
       "Separates realistic outfit organization from magic space claims.",
-      "Highlights zipper durability as the #1 failure point on organizers.",
-      "Strong cross-link partner for commuter and carry-on daypack guides."
+      "Highlights zipper durability as the #1 failure point on organizers."
     ],
     "cons": [
-      "Sample placeholder only — zero real suitcase trials or zipper cycle tests.",
-      "Compression zippers never reduce garment weight and can wrinkle linens.",
-      "Replace with verified brand details and authorized photography before publishing."
+      "Temporary sample item — will be replaced in Batch 2 with Peak Design and Bagail verified briefs.",
+      "Set to noindex and excluded from sitemap.xml and live Pinterest CSV."
     ],
     "whoShouldBuy": [
-      "Site owners evaluating how small travel accessories sit beside daypacks.",
-      "Editors setting up honest luggage-organization review templates."
+      "Site editors previewing the Everyday & Travel template prior to Batch 2."
     ],
     "whoShouldAvoid": [
-      "Travelers looking for a verified real packing-cube set today.",
-      "Anyone expecting exaggerated 'fits 3x more clothes' claims."
+      "Travelers looking for a verified real packing-cube set today."
     ],
-    "bottomLine": "Packing cubes are simple organization tools, not physics hacks. Real reviews should focus on rectangular footprint efficiency, zipper smoothness around corners, and truthful fabric weight.",
+    "bottomLine": "This sample entry stays safely set to noindex until Batch 2 replaces it with verified Everyday & Travel briefs.",
     "reviewContent": [
       {
         "id": "overview",
-        "heading": "Compression honesty & zipper quality",
+        "heading": "Batch 2 update notice",
         "paragraphs": [
-          "The most common complaint across travel organizers is burst zippers caused by stuffing cubes beyond seam tolerance. On live pages, note whether a maker names its zipper supplier and shares exact empty dimensions.",
-          "Remember that compression cubes only trim trapped air from soft knits and jackets; total luggage weight stays identical at the airport scale."
-        ]
-      },
-      {
-        "id": "layout",
-        "heading": "Matching cubes to your actual bag",
-        "paragraphs": [
-          "Measure the interior rectangle of your carry-on or travel backpack before choosing a multi-piece bundle. Three well-sized cubes generally outperform bulky novelty six-packs filled with awkward tiny pouches."
+          "This temporary template entry will be replaced in Batch 2 with verified Peak Design and Bagail packing cube briefs and a head-to-head comparison."
         ]
       }
     ]
