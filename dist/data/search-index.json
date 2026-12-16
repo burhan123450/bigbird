@@ -79,23 +79,63 @@
   },
   {
     "type": "Review Brief",
-    "title": "Wayfarer Waxed Canvas Daypack (Sample)",
-    "description": "Temporary Everyday & Travel sample brief (to be replaced in Batch 2 with real verified commuter backpacks and travel organizers).",
-    "url": "/reviews/wayfarer-waxed-daypack-sample/",
+    "title": "Bellroy Transit Workpack (20L)",
+    "description": "A structured 20 L recycled-fabric commuter backpack with a dedicated 16-inch laptop compartment, sleek office-ready silhouette, and Bellroy's 6-year warranty.",
+    "url": "/reviews/bellroy-transit-workpack-20l/",
     "category": "Everyday & Travel",
-    "brand": "Demo Brand — Sample Data",
-    "keywords": "backpack daypack travel commuter carry-on",
-    "isSample": true
+    "brand": "Bellroy",
+    "keywords": "Bellroy Transit Workpack 20L backpack commuter backpack 16 inch laptop backpack personal item bag",
+    "isSample": false
   },
   {
     "type": "Review Brief",
-    "title": "Transitfold Packing Cube Set (Sample)",
-    "description": "Temporary Everyday & Travel sample brief (to be replaced in Batch 2 with real verified packing cubes).",
-    "url": "/reviews/transitfold-packing-cubes-sample/",
+    "title": "Osprey Daylite Plus (20L) Daypack",
+    "description": "A featherweight 1.29 lb 20 L recycled-polyester daypack with PFAS-free DWR, 14-inch laptop/hydration sleeve, and Osprey's lifetime All Mighty Guarantee.",
+    "url": "/reviews/osprey-daylite-plus-20l-daypack/",
     "category": "Everyday & Travel",
-    "brand": "Demo Brand — Sample Data",
-    "keywords": "packing cubes carry-on packing travel organizer suitcase",
-    "isSample": true
+    "brand": "Osprey",
+    "keywords": "Osprey Daylite Plus 20L daypack lightweight travel backpack personal item backpack All Mighty Guarantee",
+    "isSample": false
+  },
+  {
+    "type": "Review Brief",
+    "title": "Peak Design Packing Cubes (Small & Medium)",
+    "description": "Modular, compressible travel packing cubes made from 100% recycled self-healing 70D ripstop nylon with tear-away UltraZips, a clean/dirty divider, and a Lifetime Guarantee.",
+    "url": "/reviews/peak-design-packing-cubes/",
+    "category": "Everyday & Travel",
+    "brand": "Peak Design",
+    "keywords": "Peak Design packing cubes compression packing cubes carry-on organization clean dirty packing cube one bag travel",
+    "isSample": false
+  },
+  {
+    "type": "Review Brief",
+    "title": "Bagail Compression Packing Cubes (6-Piece Set)",
+    "description": "An all-in-one 6-piece water-resistant nylon compression packing cube set featuring breathable half-mesh panels, dual-way SBS zippers, and a matching shoe or utility pouch.",
+    "url": "/reviews/bagail-compression-packing-cubes-6-set/",
+    "category": "Everyday & Travel",
+    "brand": "Bagail",
+    "keywords": "Bagail packing cubes compression packing cubes 6 set suitcase organizers travel cubes carry-on packing",
+    "isSample": false
+  },
+  {
+    "type": "Review Brief",
+    "title": "Bellroy Tech Kit Organizer Pouch",
+    "description": "A slim 180-degree clamshell desk and travel tech organizer made from recycled water-resistant fabric with a magnetic power-bank slip pocket and elastic cable loops.",
+    "url": "/reviews/bellroy-tech-kit-organizer/",
+    "category": "Everyday & Travel",
+    "brand": "Bellroy",
+    "keywords": "Bellroy Tech Kit cable organizer tech pouch travel charger bag everyday carry organizer",
+    "isSample": false
+  },
+  {
+    "type": "Review Brief",
+    "title": "Hydro Flask 32 oz Wide Mouth Insulated Bottle",
+    "description": "A dishwasher-safe 32 oz 18/8 stainless-steel vacuum-insulated bottle with a leakproof Flex Cap, TempShield insulation, and Hydro Flask's Limited Lifetime Warranty.",
+    "url": "/reviews/hydro-flask-32-oz-wide-mouth-bottle/",
+    "category": "Everyday & Travel",
+    "brand": "Hydro Flask",
+    "keywords": "Hydro Flask 32 oz Wide Mouth water bottle insulated stainless bottle travel water bottle dishwasher safe bottle",
+    "isSample": false
   },
   {
     "type": "Comparison",
@@ -112,6 +152,24 @@
     "description": "Two timeless manual pour-over brewers with zero electronics — comparing batch capacity, filter style, dishwasher convenience, and countertop footprint.",
     "url": "/compare/chemex-6cup-vs-hario-v60-02/",
     "category": "Home & Kitchen",
+    "keywords": "compare versus side by side",
+    "isSample": false
+  },
+  {
+    "type": "Comparison",
+    "title": "Bellroy Transit Workpack 20L vs. Osprey Daylite Plus 20L: Structured Commute vs. Ultralight Trail",
+    "description": "Two popular 20-liter backpacks built for very different daily priorities: dedicated 16-inch office structure versus 1.29-pound ultralight versatility backed by a lifetime warranty.",
+    "url": "/compare/bellroy-transit-workpack-vs-osprey-daylite-plus/",
+    "category": "Everyday & Travel",
+    "keywords": "compare versus side by side",
+    "isSample": false
+  },
+  {
+    "type": "Comparison",
+    "title": "Peak Design Packing Cubes vs. Bagail 6-Piece Compression Set: Built-for-Life vs. All-in-One Bundle",
+    "description": "Comparing two very different approaches to carry-on organization: modular self-healing cubes with a built-in clean/dirty divider versus a budget-friendly 6-piece mesh-top suitcase kit.",
+    "url": "/compare/peak-design-vs-bagail-packing-cubes/",
+    "category": "Everyday & Travel",
     "keywords": "compare versus side by side",
     "isSample": false
   },
