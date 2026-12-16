@@ -11,7 +11,7 @@
   "language": "en",
   "market": "United States",
   "contactEmail": "hello@bigbirdcuration.com",
-  "emailIsPlaceholder": true,
+  "emailIsPlaceholder": false,
   "amazonAssociates": {
     "disclosureShort": "Reader-supported. When you buy through Amazon links on our site, we may earn an affiliate commission at no extra cost to you.",
     "disclosureRequiredVerbatim": "As an Amazon Associate I earn from qualifying purchases.",

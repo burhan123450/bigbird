@@ -500,8 +500,13 @@ function build() {
   const nonFeaturedProducts = featured
     ? sortedProducts.filter((p) => p.id !== featured.id)
     : sortedProducts;
+  const highlighted = nonFeaturedProducts.filter((p) => p.homeHighlight);
   const homeBriefs =
-    nonFeaturedProducts.length >= 4 ? nonFeaturedProducts.slice(0, 4) : sortedProducts.slice(0, 6);
+    highlighted.length >= 3
+      ? highlighted.slice(0, 4)
+      : nonFeaturedProducts.length >= 4
+      ? nonFeaturedProducts.slice(0, 4)
+      : sortedProducts.slice(0, 6);
   const homeBriefsGridClass = homeBriefs.length === 4 ? "grid grid--4" : "grid grid--3";
 
   const categoryGridClass =
