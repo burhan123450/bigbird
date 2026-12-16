@@ -12,7 +12,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": "fellow-stagg-ekg-vs-cosori-gooseneck",
-    "relatedIds": ["cosori-gooseneck-kettle", "chemex-classic-6cup", "hario-v60-ceramic-02"],
+    "relatedIds": [
+      "cosori-gooseneck-kettle",
+      "chemex-classic-6cup",
+      "hario-v60-ceramic-02"
+    ],
     "image": {
       "webp": "/assets/images/products/fellow-stagg-ekg.webp",
       "fallback": "/assets/images/products/fellow-stagg-ekg.jpg",
@@ -24,17 +28,41 @@
     "shortDescription": "A precision variable-temperature 0.9 L gooseneck kettle designed specifically for slow, controlled pour-over coffee and tea brewing.",
     "bestFor": "Dedicated pour-over coffee drinkers who want degree-by-degree temperature control and minimalist countertop design",
     "avoidSummary": "You frequently boil large pots of water for pasta or tea for 4+ people at once",
-    "keywords": ["Fellow Stagg EKG", "electric gooseneck kettle", "pour-over kettle", "coffee bar", "variable temperature kettle"],
+    "keywords": [
+      "Fellow Stagg EKG",
+      "electric gooseneck kettle",
+      "pour-over kettle",
+      "coffee bar",
+      "variable temperature kettle"
+    ],
     "pinterestHook": "Fellow Stagg EKG: Specs & Trade-Offs Before You Buy",
-    "affiliateUrl": "https://fellowproducts.com/",
-    "ctaLabel": "View Official Fellow Page",
+    "affiliateUrl": "https://link.amazon/B068uMUys",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Boiling capacity", "value": "0.9 L / 30 oz (max fill line)" },
-      { "label": "Power (US/Canada)", "value": "1000–1200W (110–120V)" },
-      { "label": "Temperature range", "value": "104°F–212°F (40°C–100°C) on Pro; 135°F–212°F on classic EKG" },
-      { "label": "Spout style", "value": "Narrow precision gooseneck" },
-      { "label": "Warranty", "value": "2-year warranty (US/Canada via authorized retailers)" },
-      { "label": "Evaluation method", "value": "Research-based brief from official Fellow specifications" }
+      {
+        "label": "Boiling capacity",
+        "value": "0.9 L / 30 oz (max fill line)"
+      },
+      {
+        "label": "Power (US/Canada)",
+        "value": "1000–1200W (110–120V)"
+      },
+      {
+        "label": "Temperature range",
+        "value": "104°F–212°F (40°C–100°C) on Pro; 135°F–212°F on classic EKG"
+      },
+      {
+        "label": "Spout style",
+        "value": "Narrow precision gooseneck"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year warranty (US/Canada via authorized retailers)"
+      },
+      {
+        "label": "Evaluation method",
+        "value": "Research-based brief from official Fellow specifications"
+      }
     ],
     "pros": [
       "Degree-by-degree variable temperature control covers delicate green tea through light-roast pour-over.",
@@ -87,7 +115,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": "fellow-stagg-ekg-vs-cosori-gooseneck",
-    "relatedIds": ["fellow-stagg-ekg", "hario-v60-ceramic-02", "chemex-classic-6cup"],
+    "relatedIds": [
+      "fellow-stagg-ekg",
+      "hario-v60-ceramic-02",
+      "chemex-classic-6cup"
+    ],
     "image": {
       "webp": "/assets/images/products/cosori-gooseneck-kettle.webp",
       "fallback": "/assets/images/products/cosori-gooseneck-kettle.jpg",
@@ -99,19 +131,49 @@
     "shortDescription": "A 0.8 L 1200W stainless-steel gooseneck kettle with 5 one-touch tea and coffee temperature presets, 60-minute hold mode, and a plastic-free water path.",
     "bestFor": "Tea and pour-over drinkers who want simple one-touch presets and 304 stainless steel contact surfaces",
     "avoidSummary": "You want 1-degree custom temperature increments instead of 5 fixed presets",
-    "keywords": ["Cosori gooseneck kettle", "CO108-NK", "electric tea kettle", "pour-over kettle", "stainless steel kettle"],
+    "keywords": [
+      "Cosori gooseneck kettle",
+      "CO108-NK",
+      "electric tea kettle",
+      "pour-over kettle",
+      "stainless steel kettle"
+    ],
     "pinterestHook": "Cosori Gooseneck Kettle: 5 Presets & Plastic-Free Path",
-    "affiliateUrl": "https://cosori.com/",
-    "ctaLabel": "View Official Cosori Page",
+    "affiliateUrl": "https://link.amazon/B0iUVE2bi",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Model number", "value": "CO108-NK" },
-      { "label": "Capacity", "value": "0.8 L / 0.85 qt (~27 fl oz, 1–4 cups)" },
-      { "label": "Power (US)", "value": "1200W, AC 120V, 60Hz" },
-      { "label": "Water-contact material", "value": "Food-grade 304 stainless steel (body, inner lid, spout)" },
-      { "label": "Temperature presets", "value": "5 presets: 170°F, 180°F, 195°F, 205°F, 212°F" },
-      { "label": "Hold & safety", "value": "60-minute Hold Temp + automatic boil-dry protection" },
-      { "label": "Dimensions & weight", "value": "11.6 × 9 × 7.7 in · 2.52 lb total (kettle 1.47 lb)" },
-      { "label": "Warranty", "value": "2-year limited manufacturer warranty" }
+      {
+        "label": "Model number",
+        "value": "CO108-NK"
+      },
+      {
+        "label": "Capacity",
+        "value": "0.8 L / 0.85 qt (~27 fl oz, 1–4 cups)"
+      },
+      {
+        "label": "Power (US)",
+        "value": "1200W, AC 120V, 60Hz"
+      },
+      {
+        "label": "Water-contact material",
+        "value": "Food-grade 304 stainless steel (body, inner lid, spout)"
+      },
+      {
+        "label": "Temperature presets",
+        "value": "5 presets: 170°F, 180°F, 195°F, 205°F, 212°F"
+      },
+      {
+        "label": "Hold & safety",
+        "value": "60-minute Hold Temp + automatic boil-dry protection"
+      },
+      {
+        "label": "Dimensions & weight",
+        "value": "11.6 × 9 × 7.7 in · 2.52 lb total (kettle 1.47 lb)"
+      },
+      {
+        "label": "Warranty",
+        "value": "2-year limited manufacturer warranty"
+      }
     ],
     "pros": [
       "Five clear one-touch presets (170°F, 180°F, 195°F, 205°F, 212°F) remove guesswork for green tea, oolong, and coffee.",
@@ -164,7 +226,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": "chemex-6cup-vs-hario-v60-02",
-    "relatedIds": ["hario-v60-ceramic-02", "fellow-stagg-ekg", "cosori-gooseneck-kettle"],
+    "relatedIds": [
+      "hario-v60-ceramic-02",
+      "fellow-stagg-ekg",
+      "cosori-gooseneck-kettle"
+    ],
     "image": {
       "webp": "/assets/images/products/chemex-classic-6cup.webp",
       "fallback": "/assets/images/products/chemex-classic-6cup.jpg",
@@ -176,17 +242,41 @@
     "shortDescription": "A 30 oz non-porous borosilicate glass hourglass brewer with removable wood collar that serves both as brewer and table carafe.",
     "bestFor": "Brewing 2–3 standard mugs at once with zero electronics and a clean glass carafe you can serve straight at the table",
     "avoidSummary": "You dislike buying proprietary paper filters or prefer drop-resistant stainless travel gear",
-    "keywords": ["Chemex 6-cup", "CM-6A", "pour-over coffee maker", "borosilicate glass carafe", "manual coffee brewer"],
+    "keywords": [
+      "Chemex 6-cup",
+      "CM-6A",
+      "pour-over coffee maker",
+      "borosilicate glass carafe",
+      "manual coffee brewer"
+    ],
     "pinterestHook": "Chemex Classic 6-Cup: Capacity, Filters & Care Guide",
-    "affiliateUrl": "https://www.chemexcoffeemaker.com/",
-    "ctaLabel": "View Official Chemex Page",
+    "affiliateUrl": "https://link.amazon/B08SizEG8",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Model number", "value": "CM-6A" },
-      { "label": "Capacity", "value": "30 oz / 6 Chemex cups (5 oz per cup, ~887 ml)" },
-      { "label": "Dimensions", "value": "8.5 in height × 5.125 in diameter" },
-      { "label": "Materials", "value": "Non-porous lab-grade borosilicate glass, wood collar, rawhide tie" },
-      { "label": "Compatible filters", "value": "Chemex Bonded Filters (FP-1, FC-100, FS-100, FSU-100)" },
-      { "label": "Dishwasher care", "value": "Dishwasher safe ONLY after removing wood collar and leather tie" }
+      {
+        "label": "Model number",
+        "value": "CM-6A"
+      },
+      {
+        "label": "Capacity",
+        "value": "30 oz / 6 Chemex cups (5 oz per cup, ~887 ml)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "8.5 in height × 5.125 in diameter"
+      },
+      {
+        "label": "Materials",
+        "value": "Non-porous lab-grade borosilicate glass, wood collar, rawhide tie"
+      },
+      {
+        "label": "Compatible filters",
+        "value": "Chemex Bonded Filters (FP-1, FC-100, FS-100, FSU-100)"
+      },
+      {
+        "label": "Dishwasher care",
+        "value": "Dishwasher safe ONLY after removing wood collar and leather tie"
+      }
     ],
     "pros": [
       "One-piece borosilicate glass vessel acts as both pour-over brewer and serving carafe — zero electronics to fail.",
@@ -239,7 +329,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": "chemex-6cup-vs-hario-v60-02",
-    "relatedIds": ["chemex-classic-6cup", "fellow-stagg-ekg", "cosori-gooseneck-kettle"],
+    "relatedIds": [
+      "chemex-classic-6cup",
+      "fellow-stagg-ekg",
+      "cosori-gooseneck-kettle"
+    ],
     "image": {
       "webp": "/assets/images/products/hario-v60-ceramic-02.webp",
       "fallback": "/assets/images/products/hario-v60-ceramic-02.jpg",
@@ -251,17 +345,41 @@
     "shortDescription": "A classic Japanese Arita-yaki porcelain 60-degree pour-over cone sized for 1–4 cups, dishwasher safe, and compact enough to brew directly over a single mug.",
     "bestFor": "Single-mug to 2-mug pour-over brewers who want easy dishwasher cleanup and compact cupboard storage",
     "avoidSummary": "You need a built-in serving carafe included in the same purchase",
-    "keywords": ["Hario V60", "VDC-02", "ceramic coffee dripper", "pour-over cone", "Japanese ceramic dripper"],
+    "keywords": [
+      "Hario V60",
+      "VDC-02",
+      "ceramic coffee dripper",
+      "pour-over cone",
+      "Japanese ceramic dripper"
+    ],
     "pinterestHook": "Hario V60 Ceramic 02: Compact Pour-Over Basics",
-    "affiliateUrl": "https://www.hario-usa.com/",
-    "ctaLabel": "View Official Hario USA Page",
+    "affiliateUrl": "https://link.amazon/B0feQROdU",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Model series", "value": "VDC-02 (e.g., VDC-02W White, VDC-02MB Matte Black)" },
-      { "label": "Capacity", "value": "1–4 cups (Size 02)" },
-      { "label": "Material", "value": "Arita-yaki Japanese ceramic / porcelain" },
-      { "label": "Dimensions", "value": "140 × 120 × 102 mm (~5.5 × 4.7 × 4 in)" },
-      { "label": "Dishwasher safe", "value": "Yes" },
-      { "label": "Country of origin", "value": "Made in Japan" }
+      {
+        "label": "Model series",
+        "value": "VDC-02 (e.g., VDC-02W White, VDC-02MB Matte Black)"
+      },
+      {
+        "label": "Capacity",
+        "value": "1–4 cups (Size 02)"
+      },
+      {
+        "label": "Material",
+        "value": "Arita-yaki Japanese ceramic / porcelain"
+      },
+      {
+        "label": "Dimensions",
+        "value": "140 × 120 × 102 mm (~5.5 × 4.7 × 4 in)"
+      },
+      {
+        "label": "Dishwasher safe",
+        "value": "Yes"
+      },
+      {
+        "label": "Country of origin",
+        "value": "Made in Japan"
+      }
     ],
     "pros": [
       "Compact 4-inch-tall cone brews straight onto your favorite mug or any standard server.",
@@ -314,7 +432,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": null,
-    "relatedIds": ["stasher-starter-4pack", "chemex-classic-6cup", "fellow-stagg-ekg"],
+    "relatedIds": [
+      "stasher-starter-4pack",
+      "chemex-classic-6cup",
+      "fellow-stagg-ekg"
+    ],
     "image": {
       "webp": "/assets/images/products/oxo-pop-5piece.webp",
       "fallback": "/assets/images/products/oxo-pop-5piece.jpg",
@@ -326,17 +448,41 @@
     "shortDescription": "A modular, stackable 5-piece BPA-free dry-goods pantry set featuring one-press airtight silicone-gasket lids and dishwasher-safe construction.",
     "bestFor": "Organizing dry pantry staples (flour, sugar, coffee beans, oats, snacks) on shelves where vertical stacking matters",
     "avoidSummary": "You strictly prefer glass over plastic canisters or need containers for hot liquids",
-    "keywords": ["OXO POP containers", "pantry organization", "airtight food storage", "kitchen containers", "BPA-free canisters"],
+    "keywords": [
+      "OXO POP containers",
+      "pantry organization",
+      "airtight food storage",
+      "kitchen containers",
+      "BPA-free canisters"
+    ],
     "pinterestHook": "OXO POP 5-Piece Set: Sizes & Pantry Fit Guide",
-    "affiliateUrl": "https://www.oxo.com/",
-    "ctaLabel": "View Official OXO Page",
+    "affiliateUrl": "https://link.amazon/B0a0LW6Sq",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Set contents", "value": "1× 2.2/2.3 qt (2.1 L), 1× 1.7 qt (1.6 L), 2× 1.1 qt (1.0 L), 1× 0.4 qt (0.4 L)" },
-      { "label": "Seal mechanism", "value": "One-press push-button airtight silicone gasket lid" },
-      { "label": "Material", "value": "Durable BPA-free plastic" },
-      { "label": "Dishwasher safe", "value": "Yes (current-generation containers and lids)" },
-      { "label": "Design details", "value": "Stackable modular footprints, fill lines, rounded pouring corners" },
-      { "label": "Best use", "value": "Dry goods (grains, coffee, pasta, baking staples, snacks)" }
+      {
+        "label": "Set contents",
+        "value": "1× 2.2/2.3 qt (2.1 L), 1× 1.7 qt (1.6 L), 2× 1.1 qt (1.0 L), 1× 0.4 qt (0.4 L)"
+      },
+      {
+        "label": "Seal mechanism",
+        "value": "One-press push-button airtight silicone gasket lid"
+      },
+      {
+        "label": "Material",
+        "value": "Durable BPA-free plastic"
+      },
+      {
+        "label": "Dishwasher safe",
+        "value": "Yes (current-generation containers and lids)"
+      },
+      {
+        "label": "Design details",
+        "value": "Stackable modular footprints, fill lines, rounded pouring corners"
+      },
+      {
+        "label": "Best use",
+        "value": "Dry goods (grains, coffee, pasta, baking staples, snacks)"
+      }
     ],
     "pros": [
       "Push-button lid seals airtight with one hand and doubles as a grab handle when popped up.",
@@ -388,7 +534,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": null,
-    "relatedIds": ["oxo-pop-5piece", "bellroy-transit-workpack-20l", "hydro-flask-wide-mouth-32oz"],
+    "relatedIds": [
+      "oxo-pop-5piece",
+      "bellroy-transit-workpack-20l",
+      "hydro-flask-wide-mouth-32oz"
+    ],
     "image": {
       "webp": "/assets/images/products/stasher-starter-4pack.webp",
       "fallback": "/assets/images/products/stasher-starter-4pack.jpg",
@@ -400,17 +550,41 @@
     "shortDescription": "A 4-piece food-grade platinum silicone storage kit with leak-free Pinch-Loc seals that transitions from freezer to microwave, dishwasher, and oven up to 425°F.",
     "bestFor": "Replacing disposable plastic zip bags for lunches, marinating, freezer prep, and travel snacks",
     "avoidSummary": "You want rigid stackable boxes or dislike air-drying reusable pouches",
-    "keywords": ["Stasher bags", "reusable silicone bags", "platinum silicone", "zero waste kitchen", "food storage"],
+    "keywords": [
+      "Stasher bags",
+      "reusable silicone bags",
+      "platinum silicone",
+      "zero waste kitchen",
+      "food storage"
+    ],
     "pinterestHook": "Stasher Silicone Starter Kit: Oven, Freezer & Care Rules",
-    "affiliateUrl": "https://www.stasherbag.com/",
-    "ctaLabel": "View Official Stasher Page",
+    "affiliateUrl": "https://link.amazon/B0cCm6fOf",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Standard 4-pack contents", "value": "1× 2-Cup Bowl, 1× 4-Cup Bowl, 1× Snack Bag, 1× Sandwich Bag (varies by bundle)" },
-      { "label": "Material", "value": "100% pure food-grade platinum silicone" },
-      { "label": "Free from", "value": "BPA, BPS, lead, latex, and phthalates" },
-      { "label": "Seal style", "value": "Patented Pinch-Loc® airtight seal" },
-      { "label": "Temperature rating", "value": "Freezer, microwave, dishwasher & oven safe up to 425°F (218°C)" },
-      { "label": "Care warning", "value": "Do not turn completely inside out (protects seam longevity)" }
+      {
+        "label": "Standard 4-pack contents",
+        "value": "1× 2-Cup Bowl, 1× 4-Cup Bowl, 1× Snack Bag, 1× Sandwich Bag (varies by bundle)"
+      },
+      {
+        "label": "Material",
+        "value": "100% pure food-grade platinum silicone"
+      },
+      {
+        "label": "Free from",
+        "value": "BPA, BPS, lead, latex, and phthalates"
+      },
+      {
+        "label": "Seal style",
+        "value": "Patented Pinch-Loc® airtight seal"
+      },
+      {
+        "label": "Temperature rating",
+        "value": "Freezer, microwave, dishwasher & oven safe up to 425°F (218°C)"
+      },
+      {
+        "label": "Care warning",
+        "value": "Do not turn completely inside out (protects seam longevity)"
+      }
     ],
     "pros": [
       "100% food-grade platinum silicone handles freezer, microwave, dishwasher, and oven heat up to 425°F.",
@@ -463,7 +637,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": "bellroy-transit-workpack-vs-osprey-daylite-plus",
-    "relatedIds": ["osprey-daylite-plus-20l", "bellroy-tech-kit", "peak-design-packing-cubes"],
+    "relatedIds": [
+      "osprey-daylite-plus-20l",
+      "bellroy-tech-kit",
+      "peak-design-packing-cubes"
+    ],
     "image": {
       "webp": "/assets/images/products/bellroy-transit-workpack-20l.webp",
       "fallback": "/assets/images/products/bellroy-transit-workpack-20l.jpg",
@@ -475,17 +653,41 @@
     "shortDescription": "A structured 20 L recycled-fabric commuter backpack with a dedicated 16-inch laptop compartment, sleek office-ready silhouette, and Bellroy's 6-year warranty.",
     "bestFor": "Office commuters and personal-item flyers carrying a 15-to-16-inch laptop who want a structured, understated bag",
     "avoidSummary": "You want an ultralight hiking-ready daypack under 1.5 lbs (see Osprey Daylite Plus)",
-    "keywords": ["Bellroy Transit Workpack", "20L backpack", "commuter backpack", "16 inch laptop backpack", "personal item bag"],
+    "keywords": [
+      "Bellroy Transit Workpack",
+      "20L backpack",
+      "commuter backpack",
+      "16 inch laptop backpack",
+      "personal item bag"
+    ],
     "pinterestHook": "Bellroy Transit Workpack 20L: Specs & Carry-On Fit",
-    "affiliateUrl": "https://bellroy.com/",
-    "ctaLabel": "View Official Bellroy Page",
+    "affiliateUrl": "https://link.amazon/B0eEAhKMb",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Capacity", "value": "20 L" },
-      { "label": "Dimensions", "value": "510 × 380 × 160 mm (~20.1 × 15.0 × 6.3 in)" },
-      { "label": "Empty weight", "value": "950 g (2.09 lb)" },
-      { "label": "Laptop fit", "value": "Separate dedicated compartment up to 16 inches" },
-      { "label": "Materials", "value": "Water-resistant recycled woven fabrics (approx. 80% recycled polyester / nylon blend)" },
-      { "label": "Warranty", "value": "Bellroy 6-year warranty (materials and workmanship)" }
+      {
+        "label": "Capacity",
+        "value": "20 L"
+      },
+      {
+        "label": "Dimensions",
+        "value": "510 × 380 × 160 mm (~20.1 × 15.0 × 6.3 in)"
+      },
+      {
+        "label": "Empty weight",
+        "value": "950 g (2.09 lb)"
+      },
+      {
+        "label": "Laptop fit",
+        "value": "Separate dedicated compartment up to 16 inches"
+      },
+      {
+        "label": "Materials",
+        "value": "Water-resistant recycled woven fabrics (approx. 80% recycled polyester / nylon blend)"
+      },
+      {
+        "label": "Warranty",
+        "value": "Bellroy 6-year warranty (materials and workmanship)"
+      }
     ],
     "pros": [
       "Separate dedicated laptop compartment fits up to 16-inch notebooks without crowding main packing space.",
@@ -537,7 +739,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": "bellroy-transit-workpack-vs-osprey-daylite-plus",
-    "relatedIds": ["bellroy-transit-workpack-20l", "hydro-flask-wide-mouth-32oz", "peak-design-packing-cubes"],
+    "relatedIds": [
+      "bellroy-transit-workpack-20l",
+      "hydro-flask-wide-mouth-32oz",
+      "peak-design-packing-cubes"
+    ],
     "image": {
       "webp": "/assets/images/products/osprey-daylite-plus-20l.webp",
       "fallback": "/assets/images/products/osprey-daylite-plus-20l.jpg",
@@ -549,17 +755,41 @@
     "shortDescription": "A featherweight 1.29 lb 20 L recycled-polyester daypack with PFAS-free DWR, 14-inch laptop/hydration sleeve, and Osprey's lifetime All Mighty Guarantee.",
     "bestFor": "Light commutes, day hikes, and personal-item flights when low weight and lifetime repair coverage matter most",
     "avoidSummary": "You carry a 15-inch or 16-inch laptop or need a formal boxy office aesthetic",
-    "keywords": ["Osprey Daylite Plus", "20L daypack", "lightweight travel backpack", "personal item backpack", "All Mighty Guarantee"],
+    "keywords": [
+      "Osprey Daylite Plus",
+      "20L daypack",
+      "lightweight travel backpack",
+      "personal item backpack",
+      "All Mighty Guarantee"
+    ],
     "pinterestHook": "Osprey Daylite Plus 20L: Ultralight Pack Specs",
-    "affiliateUrl": "https://www.osprey.com/",
-    "ctaLabel": "View Official Osprey Page",
+    "affiliateUrl": "https://link.amazon/B006S08I8",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Capacity", "value": "20 L (1,220 cu. in.)" },
-      { "label": "Dimensions", "value": "18.9 × 11.02 × 9.45 in (48 × 28 × 24 cm)" },
-      { "label": "Empty weight", "value": "1.29 lb (0.585 kg); ~1.33 lb on special fabric editions" },
-      { "label": "Laptop / hydration sleeve", "value": "Multifunctional padded interior sleeve fitting most 14-inch laptops or hydration reservoir" },
-      { "label": "Materials", "value": "bluesign®-certified 100% recycled 300D/600D polyester with PFAS-free DWR" },
-      { "label": "Warranty", "value": "Osprey All Mighty Guarantee™ (lifetime repair or replacement)" }
+      {
+        "label": "Capacity",
+        "value": "20 L (1,220 cu. in.)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "18.9 × 11.02 × 9.45 in (48 × 28 × 24 cm)"
+      },
+      {
+        "label": "Empty weight",
+        "value": "1.29 lb (0.585 kg); ~1.33 lb on special fabric editions"
+      },
+      {
+        "label": "Laptop / hydration sleeve",
+        "value": "Multifunctional padded interior sleeve fitting most 14-inch laptops or hydration reservoir"
+      },
+      {
+        "label": "Materials",
+        "value": "bluesign®-certified 100% recycled 300D/600D polyester with PFAS-free DWR"
+      },
+      {
+        "label": "Warranty",
+        "value": "Osprey All Mighty Guarantee™ (lifetime repair or replacement)"
+      }
     ],
     "pros": [
       "Remarkably light at 1.29 lbs empty — easy on your shoulders during long airport walks or day hikes.",
@@ -611,7 +841,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": "peak-design-vs-bagail-packing-cubes",
-    "relatedIds": ["bagail-compression-packing-cubes", "bellroy-transit-workpack-20l", "osprey-daylite-plus-20l"],
+    "relatedIds": [
+      "bagail-compression-packing-cubes",
+      "bellroy-transit-workpack-20l",
+      "osprey-daylite-plus-20l"
+    ],
     "image": {
       "webp": "/assets/images/products/peak-design-packing-cubes.webp",
       "fallback": "/assets/images/products/peak-design-packing-cubes.jpg",
@@ -623,17 +857,41 @@
     "shortDescription": "Modular, compressible travel packing cubes made from 100% recycled self-healing 70D ripstop nylon with tear-away UltraZips, a clean/dirty divider, and a Lifetime Guarantee.",
     "bestFor": "Frequent carry-on travelers who want durable compression zippers, clean/dirty laundry separation, and lifetime warranty protection",
     "avoidSummary": "You want a single low-cost multi-piece bundle with see-through mesh tops (see Bagail 6-Set)",
-    "keywords": ["Peak Design packing cubes", "compression packing cubes", "carry-on organization", "clean dirty packing cube", "one bag travel"],
+    "keywords": [
+      "Peak Design packing cubes",
+      "compression packing cubes",
+      "carry-on organization",
+      "clean dirty packing cube",
+      "one bag travel"
+    ],
     "pinterestHook": "Peak Design Packing Cubes: Clean/Dirty Divider & Specs",
-    "affiliateUrl": "https://www.peakdesign.com/",
-    "ctaLabel": "View Official Peak Design Page",
+    "affiliateUrl": "https://link.amazon/B0aGv1Umn",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Small cube", "value": "4.5 L compressed / 9 L expanded · 12.6 × 6.7 × 3.1–6.7 in · 110 g (3.9 oz)" },
-      { "label": "Medium cube", "value": "8 L compressed / 18 L expanded · 12.6 × 12.6 × 3.1–6.7 in · 144 g (5.1 oz)" },
-      { "label": "Shell fabric", "value": "100% recycled weatherproof Versa Heal™ 70D ripstop nylon/poly blend" },
-      { "label": "Zippers", "value": "Tear-away UltraZips™ with abrasion-resistant UHMPE thread" },
-      { "label": "Internal layout", "value": "Floating internal divider separating clean and dirty clothes" },
-      { "label": "Warranty", "value": "Peak Design Lifetime Guarantee (functional defects & failures)" }
+      {
+        "label": "Small cube",
+        "value": "4.5 L compressed / 9 L expanded · 12.6 × 6.7 × 3.1–6.7 in · 110 g (3.9 oz)"
+      },
+      {
+        "label": "Medium cube",
+        "value": "8 L compressed / 18 L expanded · 12.6 × 12.6 × 3.1–6.7 in · 144 g (5.1 oz)"
+      },
+      {
+        "label": "Shell fabric",
+        "value": "100% recycled weatherproof Versa Heal™ 70D ripstop nylon/poly blend"
+      },
+      {
+        "label": "Zippers",
+        "value": "Tear-away UltraZips™ with abrasion-resistant UHMPE thread"
+      },
+      {
+        "label": "Internal layout",
+        "value": "Floating internal divider separating clean and dirty clothes"
+      },
+      {
+        "label": "Warranty",
+        "value": "Peak Design Lifetime Guarantee (functional defects & failures)"
+      }
     ],
     "pros": [
       "Moving internal divider separates clean clothes from worn laundry inside the same cube automatically.",
@@ -685,7 +943,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": "peak-design-vs-bagail-packing-cubes",
-    "relatedIds": ["peak-design-packing-cubes", "osprey-daylite-plus-20l", "bellroy-transit-workpack-20l"],
+    "relatedIds": [
+      "peak-design-packing-cubes",
+      "osprey-daylite-plus-20l",
+      "bellroy-transit-workpack-20l"
+    ],
     "image": {
       "webp": "/assets/images/products/bagail-compression-packing-cubes.webp",
       "fallback": "/assets/images/products/bagail-compression-packing-cubes.jpg",
@@ -697,16 +959,37 @@
     "shortDescription": "An all-in-one 6-piece water-resistant nylon compression packing cube set featuring breathable half-mesh panels, dual-way SBS zippers, and a matching shoe or utility pouch.",
     "bestFor": "Families and carry-on/checked-bag travelers who want a complete multi-size organizer bundle with mesh visibility",
     "avoidSummary": "You want a built-in clean/dirty divider and lifetime warranty (see Peak Design Packing Cubes)",
-    "keywords": ["Bagail packing cubes", "compression packing cubes 6 set", "suitcase organizers", "travel cubes", "carry-on packing"],
+    "keywords": [
+      "Bagail packing cubes",
+      "compression packing cubes 6 set",
+      "suitcase organizers",
+      "travel cubes",
+      "carry-on packing"
+    ],
     "pinterestHook": "Bagail 6-Piece Packing Cubes: Sizes & Care Checklist",
-    "affiliateUrl": "https://www.bagail.com/",
-    "ctaLabel": "View Official Bagail Page",
+    "affiliateUrl": "https://link.amazon/B0atsHNLc",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Typical 6-piece sizes", "value": "XL (17.5×12.75 in), L (15×12.75 in), 2× M (14×10 in), S (11×7 in), plus Shoe/Utility Bag (~16.9×10.2 in)" },
-      { "label": "Shell fabric", "value": "Water-resistant high-density nylon (320D nylon or 70D Cordura depending on edition)" },
-      { "label": "Visibility & airflow", "value": "Half-mesh breathable top panel" },
-      { "label": "Compression system", "value": "Double-zipper exterior compression track with dual-way SBS zippers" },
-      { "label": "Care instructions", "value": "Cold gentle wash or hand wash; air dry only (no high-heat dryer)" }
+      {
+        "label": "Typical 6-piece sizes",
+        "value": "XL (17.5×12.75 in), L (15×12.75 in), 2× M (14×10 in), S (11×7 in), plus Shoe/Utility Bag (~16.9×10.2 in)"
+      },
+      {
+        "label": "Shell fabric",
+        "value": "Water-resistant high-density nylon (320D nylon or 70D Cordura depending on edition)"
+      },
+      {
+        "label": "Visibility & airflow",
+        "value": "Half-mesh breathable top panel"
+      },
+      {
+        "label": "Compression system",
+        "value": "Double-zipper exterior compression track with dual-way SBS zippers"
+      },
+      {
+        "label": "Care instructions",
+        "value": "Cold gentle wash or hand wash; air dry only (no high-heat dryer)"
+      }
     ],
     "pros": [
       "Complete 6-piece set organizes an entire carry-on or checked suitcase in one purchase, including a shoe/laundry bag.",
@@ -758,7 +1041,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": null,
-    "relatedIds": ["bellroy-transit-workpack-20l", "osprey-daylite-plus-20l", "hydro-flask-wide-mouth-32oz"],
+    "relatedIds": [
+      "bellroy-transit-workpack-20l",
+      "osprey-daylite-plus-20l",
+      "hydro-flask-wide-mouth-32oz"
+    ],
     "image": {
       "webp": "/assets/images/products/bellroy-tech-kit.webp",
       "fallback": "/assets/images/products/bellroy-tech-kit.jpg",
@@ -770,17 +1057,41 @@
     "shortDescription": "A slim 180-degree clamshell desk and travel tech organizer made from recycled water-resistant fabric with a magnetic power-bank slip pocket and elastic cable loops.",
     "bestFor": "Taming laptop bricks, USB-C cords, earbuds, and a slim power bank in one flat-opening pouch",
     "avoidSummary": "You carry bulky camera batteries, large gaming power bricks, or over-ear headphones",
-    "keywords": ["Bellroy Tech Kit", "cable organizer", "tech pouch", "travel charger bag", "everyday carry organizer"],
+    "keywords": [
+      "Bellroy Tech Kit",
+      "cable organizer",
+      "tech pouch",
+      "travel charger bag",
+      "everyday carry organizer"
+    ],
     "pinterestHook": "Bellroy Tech Kit: 180° Clamshell Desk & Travel Specs",
-    "affiliateUrl": "https://bellroy.com/",
-    "ctaLabel": "View Official Bellroy Page",
+    "affiliateUrl": "https://link.amazon/B0bDq5q7T",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Dimensions", "value": "130 × 230 × 72 mm (~5.1 × 9.1 × 2.8 in)" },
-      { "label": "Weight", "value": "~177–179 g (~6.3 oz)" },
-      { "label": "Opening style", "value": "180° flat clamshell zipper opening" },
-      { "label": "Internal layout", "value": "Magnetic slip pocket for power bank, stretch-mesh pockets, floating wall, elastic cable loops" },
-      { "label": "Materials", "value": "Water-resistant recycled woven fabric with certified leather accents" },
-      { "label": "Warranty", "value": "Bellroy 3-year warranty (materials and workmanship)" }
+      {
+        "label": "Dimensions",
+        "value": "130 × 230 × 72 mm (~5.1 × 9.1 × 2.8 in)"
+      },
+      {
+        "label": "Weight",
+        "value": "~177–179 g (~6.3 oz)"
+      },
+      {
+        "label": "Opening style",
+        "value": "180° flat clamshell zipper opening"
+      },
+      {
+        "label": "Internal layout",
+        "value": "Magnetic slip pocket for power bank, stretch-mesh pockets, floating wall, elastic cable loops"
+      },
+      {
+        "label": "Materials",
+        "value": "Water-resistant recycled woven fabric with certified leather accents"
+      },
+      {
+        "label": "Warranty",
+        "value": "Bellroy 3-year warranty (materials and workmanship)"
+      }
     ],
     "pros": [
       "Unzips 180° completely flat so every cable, dongle, and adapter stays visible on an airplane tray or desk.",
@@ -832,7 +1143,11 @@
     "lastUpdated": "2026-12-16",
     "authorId": "editorial-desk",
     "comparisonSlug": null,
-    "relatedIds": ["osprey-daylite-plus-20l", "bellroy-transit-workpack-20l", "stasher-starter-4pack"],
+    "relatedIds": [
+      "osprey-daylite-plus-20l",
+      "bellroy-transit-workpack-20l",
+      "stasher-starter-4pack"
+    ],
     "image": {
       "webp": "/assets/images/products/hydro-flask-wide-mouth-32oz.webp",
       "fallback": "/assets/images/products/hydro-flask-wide-mouth-32oz.jpg",
@@ -844,17 +1159,41 @@
     "shortDescription": "A dishwasher-safe 32 oz 18/8 stainless-steel vacuum-insulated bottle with a leakproof Flex Cap, TempShield insulation, and Hydro Flask's Limited Lifetime Warranty.",
     "bestFor": "All-day desk hydration, road trips, and airport refills when ice-cube access and dishwasher cleaning matter",
     "avoidSummary": "You need a slim bottle that drops into standard narrow car cup holders",
-    "keywords": ["Hydro Flask 32 oz", "Wide Mouth water bottle", "insulated stainless bottle", "travel water bottle", "dishwasher safe bottle"],
+    "keywords": [
+      "Hydro Flask 32 oz",
+      "Wide Mouth water bottle",
+      "insulated stainless bottle",
+      "travel water bottle",
+      "dishwasher safe bottle"
+    ],
     "pinterestHook": "Hydro Flask 32 oz Wide Mouth: Cup-Holder & Care Facts",
-    "affiliateUrl": "https://www.hydroflask.com/",
-    "ctaLabel": "View Official Hydro Flask Page",
+    "affiliateUrl": "https://link.amazon/B0apzehpZ",
+    "ctaLabel": "Check Current Price on Amazon",
     "keySpecs": [
-      { "label": "Capacity", "value": "32 oz (~946 ml)" },
-      { "label": "Insulation (manufacturer-rated)", "value": "TempShield® double-wall vacuum: up to 24 hrs cold / 12 hrs hot" },
-      { "label": "Material", "value": "18/8 pro-grade stainless steel · BPA- and phthalate-free" },
-      { "label": "Dimensions & weight", "value": "~3.55 in diameter × 11.0 in height · ~0.97 lb empty" },
-      { "label": "Dishwasher safe", "value": "Yes (powder-coated body and Flex Cap)" },
-      { "label": "Warranty", "value": "Hydro Flask Limited Lifetime Warranty (manufacturer defects)" }
+      {
+        "label": "Capacity",
+        "value": "32 oz (~946 ml)"
+      },
+      {
+        "label": "Insulation (manufacturer-rated)",
+        "value": "TempShield® double-wall vacuum: up to 24 hrs cold / 12 hrs hot"
+      },
+      {
+        "label": "Material",
+        "value": "18/8 pro-grade stainless steel · BPA- and phthalate-free"
+      },
+      {
+        "label": "Dimensions & weight",
+        "value": "~3.55 in diameter × 11.0 in height · ~0.97 lb empty"
+      },
+      {
+        "label": "Dishwasher safe",
+        "value": "Yes (powder-coated body and Flex Cap)"
+      },
+      {
+        "label": "Warranty",
+        "value": "Hydro Flask Limited Lifetime Warranty (manufacturer defects)"
+      }
     ],
     "pros": [
       "Dishwasher-safe 18/8 stainless steel and wide mouth opening make ice filling and deep cleaning effortless.",

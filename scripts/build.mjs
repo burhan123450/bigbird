@@ -126,7 +126,7 @@ function renderWebpSource(imageObj) {
 
 function isAffiliateUrl(url) {
   if (!url) return false;
-  return /amazon\.com|amzn\.to|awin1\.com|sjv\.io|anrdoezrs\.net|tkqlhce\.com|avantlink\.com|rakuten/i.test(
+  return /amazon\.com|amzn\.to|link\.amazon|awin1\.com|sjv\.io|anrdoezrs\.net|tkqlhce\.com|avantlink\.com|rakuten/i.test(
     url
   );
 }

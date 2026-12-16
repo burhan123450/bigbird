@@ -178,7 +178,7 @@ for (const file of htmlFiles) {
   for (const match of hrefMatches) {
     const fullTag = match[0];
     const href = match[1];
-    if (/^https?:\/\/(www\.)?(amazon\.com|amzn\.to)/i.test(href)) {
+    if (/^https?:\/\/(www\.)?(amazon\.com|amzn\.to|link\.amazon)/i.test(href)) {
       if (!/rel="[^"]*sponsored/i.test(fullTag) || !/noopener/i.test(fullTag)) {
         failures.push(`${rel}: Amazon link missing sponsored/noopener rel: ${href}`);
       }
