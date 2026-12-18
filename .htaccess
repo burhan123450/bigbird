@@ -1,26 +1,45 @@
-# bigbirdcuration — Hostinger Apache Configuration
+# bigbirdcuration — Hostinger Production Configuration (v2)
 Options -Indexes
 DirectoryIndex index.html
+ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  # Force HTTPS and non-www canonical domain
+
+  # 1. Force HTTPS and non-www canonical domain
   RewriteCond %{HTTPS} !=on [OR]
   RewriteCond %{HTTP_HOST} ^www\.bigbirdcuration\.com$ [NC]
   RewriteRule ^ https://bigbirdcuration.com%{REQUEST_URI} [L,R=301]
+
+  # 2. Clean 301 redirects from legacy URLs (preserves client-side #hash anchors)
+  RewriteRule ^bags-accessories(\.html|/)?$ /womens-fashion/ [L,R=301]
+  RewriteRule ^about\.html$ /about/ [L,R=301]
+  RewriteRule ^contact\.html$ /contact/ [L,R=301]
+  RewriteRule ^affiliate-disclosure\.html$ /affiliate-disclosure/ [L,R=301]
+  RewriteRule ^privacy-policy\.html$ /privacy-policy/ [L,R=301]
+  RewriteRule ^modest-fashion\.html$ /cosmetics-beauty/ [L,R=301]
 </IfModule>
 
 <IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json application/xml application/rss+xml image/svg+xml
 </IfModule>
 
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType text/html "access plus 10 minutes"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType application/rss+xml "access plus 1 hour"
   ExpiresByType text/css "access plus 7 days"
   ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType image/webp "access plus 30 days"
   ExpiresByType image/jpeg "access plus 30 days"
   ExpiresByType image/svg+xml "access plus 30 days"
 </IfModule>

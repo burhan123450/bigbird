@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>bigbirdcuration — Curated Beauty &amp; Handbags</title>
+    <link>https://bigbirdcuration.com/</link>
+    <description>Independent US editorial curation of everyday cosmetics, fragrance-free skincare staples, and handcrafted leather handbags.</description>
+    <language>en-us</language>
+    <atom:link href="https://bigbirdcuration.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The 5-Minute Everyday Neutral Makeup &amp; Skincare Routine</title>
+      <link>https://bigbirdcuration.com/guides/everyday-5-minute-neutral-beauty-routine/</link>
+      <guid isPermaLink="true">https://bigbirdcuration.com/guides/everyday-5-minute-neutral-beauty-routine/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Three coordinated staples—a fragrance-free peptide cream, a self-adjusting medium base, and an iconic 3-piece berry-neutral lip kit—that get you out the door in five minutes.</description>
+      <media:content url="https://bigbirdcuration.com/images/pins/prod-1-pin-3.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>How to Choose an Everyday Top-Grain Leather Tote: Size, Leather &amp; Care Guide</title>
+      <link>https://bigbirdcuration.com/guides/everyday-leather-tote-buying-guide/</link>
+      <guid isPermaLink="true">https://bigbirdcuration.com/guides/everyday-leather-tote-buying-guide/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>What separates durable artisan top-grain leather from coated synthetic totes—plus how to judge strap rivets, base depth, and everyday carry proportions.</description>
+      <media:content url="https://bigbirdcuration.com/images/pins/prod-7-pin-3.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Revlon Rum Raisin 3-Step Lip Kit</title>
+      <link>https://bigbirdcuration.com/picks/revlon-rum-raisin-3-step-lip-kit/</link>
+      <guid isPermaLink="true">https://bigbirdcuration.com/picks/revlon-rum-raisin-3-step-lip-kit/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Iconic 3-piece Rum Raisin lip set pairing ColorStay Longwear Lip Liner, Super Lustrous Lipstick, and Glass Shine Balm in one flattering rose-berry shade.</description>
+      <media:content url="https://bigbirdcuration.com/images/pins/prod-1-pin-1.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Handcrafted Top-Grain Leather Tote Bag</title>
+      <link>https://bigbirdcuration.com/picks/handcrafted-top-grain-leather-tote-bag/</link>
+      <guid isPermaLink="true">https://bigbirdcuration.com/picks/handcrafted-top-grain-leather-tote-bag/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Spacious artisan top-grain leather shoulder tote (18.5&quot; × 13.25&quot; × 3.5&quot;) with a wide main compartment and interior slip pocket for daily carry.</description>
+      <media:content url="https://bigbirdcuration.com/images/pins/prod-7-pin-1.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Olay Regenerist Micro-Sculpting Face Cream (Fragrance-Free)</title>
+      <link>https://bigbirdcuration.com/picks/olay-regenerist-micro-sculpting-face-cream/</link>
+      <guid isPermaLink="true">https://bigbirdcuration.com/picks/olay-regenerist-micro-sculpting-face-cream/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The iconic fragrance-free &quot;Red Jar&quot; formulated with Triple Collagen Peptide and Niacinamide to deeply hydrate, visibly firm, and smooth fine lines day and night.</description>
+      <media:content url="https://bigbirdcuration.com/images/pins/olay-cream-pin-1.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Luxe Color Changing Foundation (Medium)</title>
+      <link>https://bigbirdcuration.com/picks/luxe-color-changing-foundation-medium/</link>
+      <guid isPermaLink="true">https://bigbirdcuration.com/picks/luxe-color-changing-foundation-medium/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Lightweight, hydrating shade-adapting foundation enriched with hyaluronic acid and peptides that blends smoothly to your natural tone for a soft matte finish.</description>
+      <media:content url="https://bigbirdcuration.com/images/pins/luxe-foundation-pin-1.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>
