@@ -1,4 +1,4 @@
-# bigbirdcuration — Hostinger Production Configuration (v2)
+# BigBird Curation — Hostinger Production Configuration (v3 Editorial)
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html

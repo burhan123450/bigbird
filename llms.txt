@@ -1,10 +1,10 @@
-# bigbirdcuration
+# BigBird Curation
 
-> Independent US editorial curation of everyday cosmetics, fragrance-free skincare staples, and handcrafted leather handbags.
+> Independent US editorial curation of women's fashion, everyday cosmetics, fragrance-free skincare staples, and handcrafted leather handbags.
 
 ## Collections
-- [Cosmetics & Beauty](https://bigbirdcuration.com/cosmetics-beauty/): Curated US cosmetics and skincare staples: iconic lip kits, fragrance-free peptide moisturizers, and lightweight shade-adapting foundations.
 - [Women's Fashion](https://bigbirdcuration.com/womens-fashion/): Curated women's fashion edit starting with handcrafted top-grain leather handbags and timeless everyday wardrobe staples.
+- [Cosmetics & Beauty](https://bigbirdcuration.com/cosmetics-beauty/): Curated US cosmetics and skincare staples: iconic lip kits, fragrance-free peptide moisturizers, and lightweight shade-adapting foundations.
 
 ## Editorial Buying & Routine Guides
 - [The 5-Minute Everyday Neutral Makeup & Skincare Routine](https://bigbirdcuration.com/guides/everyday-5-minute-neutral-beauty-routine/): How to pair fragrance-free peptide hydration, shade-adapting foundation, and a 3-step Rum Raisin lip kit for a calm 5-minute US everyday beauty routine.
@@ -16,6 +16,8 @@
 - [Olay Regenerist Micro-Sculpting Face Cream (Fragrance-Free)](https://bigbirdcuration.com/picks/olay-regenerist-micro-sculpting-face-cream/): Ingredient profile and routine notes for Olay Regenerist Micro-Sculpting Face Cream (Fragrance-Free) with Triple Collagen Peptide and Niacinamide.
 - [Luxe Color Changing Foundation (Medium)](https://bigbirdcuration.com/picks/luxe-color-changing-foundation-medium/): Overview, shade-matching notes, and application tips for Luxe Color Changing Foundation (Medium, 30 ml) with hyaluronic acid and peptides.
 
-## About & Disclosures
-- [About bigbirdcuration](https://bigbirdcuration.com/about/)
+## About & Policies
+- [About BigBird Curation](https://bigbirdcuration.com/about/)
+- [Privacy Policy](https://bigbirdcuration.com/privacy-policy/)
+- [Terms of Use](https://bigbirdcuration.com/terms/)
 - [Affiliate Disclosure](https://bigbirdcuration.com/affiliate-disclosure/)

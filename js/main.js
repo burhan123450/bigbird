@@ -1,64 +1,115 @@
-/* bigbirdcuration — Accessible Menu, Submenu, Subcategory Filter Pills, 3-Angle Gallery & Hash Spotlight */
+/* BigBird Curation — Navigation, Inline Search, Subcategory Filters, 3-Photo Gallery & Hash Spotlight */
 (function () {
-  /* 1. Mobile navigation & Women's Fashion submenu */
-  var toggle = document.querySelector("[data-nav-toggle]");
-  var nav = document.querySelector("[data-site-nav]");
-  var subParents = document.querySelectorAll("[data-has-submenu]");
+  /* 1. Mobile navigation drawer */
+  var mBtn = document.querySelector("[data-mobile-toggle]");
+  var mDrawer = document.querySelector("[data-mobile-drawer]");
 
-  function closeSubmenus() {
-    subParents.forEach(function (item) {
-      item.classList.remove("is-sub-open");
-      var btn = item.querySelector("[data-submenu-toggle]");
-      if (btn) btn.setAttribute("aria-expanded", "false");
+  function closeMobileNav() {
+    if (!mBtn || !mDrawer) return;
+    mDrawer.classList.remove("is-open");
+    mBtn.setAttribute("aria-expanded", "false");
+  }
+
+  if (mBtn && mDrawer) {
+    mBtn.addEventListener("click", function () {
+      var open = mDrawer.classList.toggle("is-open");
+      mBtn.setAttribute("aria-expanded", String(open));
     });
   }
 
-  function closeNav() {
-    closeSubmenus();
-    if (!toggle || !nav) return;
-    toggle.setAttribute("aria-expanded", "false");
-    nav.classList.remove("is-open");
+  /* 2. Inline header search (filters on-page product cards or displays instant site directory matches) */
+  var sBtn = document.querySelector("[data-search-toggle]");
+  var sStrip = document.querySelector("[data-search-strip]");
+  var sInput = document.querySelector("[data-search-input]");
+  var sClose = document.querySelector("[data-search-close]");
+  var sQuick = document.querySelector("[data-search-quick]");
+  var searchCards = document.querySelectorAll("[data-pick-title]");
+  var searchEmpty = document.querySelector("[data-search-empty]");
+
+  var DIRECTORY = [
+    { title: "Top-Grain Leather Tote", kind: "Women's Fashion", href: "/picks/handcrafted-top-grain-leather-tote-bag/", kw: "handcrafted top-grain leather tote bag womens fashion handbags purse carryall" },
+    { title: "Revlon Rum Raisin 3-Step Lip Kit", kind: "Cosmetics & Beauty", href: "/picks/revlon-rum-raisin-3-step-lip-kit/", kw: "revlon rum raisin lip kit liner lipstick glass shine balm cosmetics beauty" },
+    { title: "Olay Regenerist Face Cream (Fragrance-Free)", kind: "Cosmetics & Beauty", href: "/picks/olay-regenerist-micro-sculpting-face-cream/", kw: "olay regenerist micro-sculpting face cream fragrance-free peptide niacinamide skincare" },
+    { title: "Luxe Color Changing Foundation (Medium)", kind: "Cosmetics & Beauty", href: "/picks/luxe-color-changing-foundation-medium/", kw: "luxe color changing adaptive foundation medium matte complexion" },
+    { title: "5-Minute Neutral Beauty Routine Guide", kind: "Blog", href: "/guides/everyday-5-minute-neutral-beauty-routine/", kw: "5-minute neutral beauty routine guide skincare lip makeup" },
+    { title: "Top-Grain Leather Tote Buying Guide", kind: "Blog", href: "/guides/everyday-leather-tote-buying-guide/", kw: "everyday top-grain leather tote buying guide sizing handbag" }
+  ];
+
+  function runSearch(q) {
+    var term = (q || "").trim().toLowerCase();
+
+    if (searchCards.length) {
+      var shown = 0;
+      searchCards.forEach(function (c) {
+        var hay = (c.getAttribute("data-pick-title") || "").toLowerCase();
+        var match = !term || hay.indexOf(term) !== -1;
+        c.hidden = !match;
+        if (match) shown += 1;
+      });
+      if (searchEmpty) searchEmpty.hidden = shown > 0;
+    }
+
+    if (sQuick) {
+      if (!term) {
+        sQuick.hidden = true;
+        sQuick.innerHTML = "";
+        return;
+      }
+      var hits = DIRECTORY.filter(function (item) {
+        return item.title.toLowerCase().indexOf(term) !== -1 || item.kw.indexOf(term) !== -1;
+      });
+      if (!hits.length) {
+        sQuick.innerHTML = '<li><a href="/cosmetics-beauty/"><span>No exact match — browse Cosmetics &amp; Beauty</span><span class="search-quick-kind">Explore</span></a></li>';
+        sQuick.hidden = false;
+        return;
+      }
+      sQuick.innerHTML = hits
+        .map(function (it) {
+          return '<li><a href="' + it.href + '"><span>' + it.title + '</span><span class="search-quick-kind">' + it.kind + "</span></a></li>";
+        })
+        .join("");
+      sQuick.hidden = false;
+    }
   }
 
-  subParents.forEach(function (item) {
-    var btn = item.querySelector("[data-submenu-toggle]");
-    if (!btn) return;
-    btn.addEventListener("click", function (e) {
-      e.stopPropagation();
-      var isOpen = item.classList.contains("is-sub-open");
-      closeSubmenus();
-      item.classList.toggle("is-sub-open", !isOpen);
-      btn.setAttribute("aria-expanded", String(!isOpen));
-    });
-  });
+  function closeSearch() {
+    if (!sStrip || !sBtn) return;
+    sStrip.classList.remove("is-open");
+    sBtn.setAttribute("aria-expanded", "false");
+    if (sInput) sInput.value = "";
+    runSearch("");
+  }
 
-  if (toggle && nav) {
-    toggle.addEventListener("click", function () {
-      var expanded = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!expanded));
-      nav.classList.toggle("is-open", !expanded);
-      if (expanded) closeSubmenus();
+  if (sBtn && sStrip) {
+    sBtn.addEventListener("click", function () {
+      var open = sStrip.classList.toggle("is-open");
+      sBtn.setAttribute("aria-expanded", String(open));
+      if (open && sInput) {
+        sInput.focus();
+      } else {
+        closeSearch();
+      }
+    });
+  }
+
+  if (sClose) {
+    sClose.addEventListener("click", closeSearch);
+  }
+
+  if (sInput) {
+    sInput.addEventListener("input", function () {
+      runSearch(sInput.value);
     });
   }
 
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") closeNav();
-  });
-
-  document.addEventListener("click", function (e) {
-    if (nav && nav.classList.contains("is-open") && !nav.contains(e.target) && toggle && !toggle.contains(e.target)) {
-      closeNav();
+    if (e.key === "Escape") {
+      closeMobileNav();
+      closeSearch();
     }
-    subParents.forEach(function (item) {
-      if (item.classList.contains("is-sub-open") && !item.contains(e.target)) {
-        item.classList.remove("is-sub-open");
-        var btn = item.querySelector("[data-submenu-toggle]");
-        if (btn) btn.setAttribute("aria-expanded", "false");
-      }
-    });
   });
 
-  /* 2. Subcategory filter pills + deep-link #sub-<slug> support */
+  /* 3. Subcategory filter pills + deep-link #sub-<slug> support */
   var pills = document.querySelectorAll("[data-filter-pill]");
   var cards = document.querySelectorAll("[data-product-subcat]");
   var emptyBox = document.querySelector("[data-subcat-empty]");
@@ -132,7 +183,7 @@
     });
   }
 
-  /* 3. Interactive 3-photo gallery on Product Brief pages */
+  /* 4. Interactive 3-photo gallery on Product Brief pages */
   var stageImg = document.querySelector("[data-gallery-main-img]");
   var stageWebp = document.querySelector("[data-gallery-main-webp]");
   var stageCaption = document.querySelector("[data-gallery-caption]");
@@ -163,13 +214,13 @@
     });
   }
 
-  /* 4. Hash router: #sub-<subcategory> filter OR Pinterest product hash spotlight */
+  /* 5. Hash router: #sub-<subcategory> filter OR Pinterest product hash spotlight */
   function handleHashRoute() {
     var raw = (window.location.hash || "").replace(/^#/, "").trim().toLowerCase();
     if (!raw) return;
 
     if (raw.indexOf("sub-") === 0 && applySubcategoryFilter(raw)) {
-      closeNav();
+      closeMobileNav();
       return;
     }
 
@@ -196,7 +247,7 @@
   handleHashRoute();
   window.addEventListener("hashchange", handleHashRoute);
 
-  /* 5. Contact form mailto handler */
+  /* 6. Contact form mailto handler */
   var form = document.querySelector("[data-contact-form]");
   var status = document.querySelector("[data-form-status]");
   if (form && status) {
@@ -209,7 +260,7 @@
         status.textContent = "Please complete all fields before sending.";
         return;
       }
-      var subject = encodeURIComponent("bigbirdcuration inquiry from " + name);
+      var subject = encodeURIComponent("BigBird Curation inquiry from " + name);
       var body = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\n" + message);
       window.location.href = "mailto:hello@bigbirdcuration.com?subject=" + subject + "&body=" + body;
       status.textContent = "Opening your email app to send your message to hello@bigbirdcuration.com.";
