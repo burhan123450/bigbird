@@ -4,7 +4,18 @@
    MailerLite, Beehiiv, Formspree). Leave empty ("") to show the built-in
    confirmation message without leaving the page.
    ========================================================================== */
-var EMAIL_FORM_ACTION = "";
+var EMAIL_FORM_ACTION = "https://assets.mailerlite.com/jsonp/2878225/forms/207315557138039954/subscribe";
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("[data-lead-form]").forEach(function (f) {
+    var i = f.querySelector("input[type='email']");
+    if (i) i.name = "fields[email]";
+    [["ml-submit","1"],["anticsrf","true"]].forEach(function (p) {
+      var h = document.createElement("input");
+      h.type = "hidden"; h.name = p[0]; h.value = p[1];
+      f.appendChild(h);
+    });
+  });
+});
 
 /* BigBird Curation — Navigation, Inline Search, Lead Capture, Subcategory Filters, 3-Photo Gallery & Hash Spotlight */
 (function () {
