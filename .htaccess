@@ -1,4 +1,4 @@
-# BigBird Curation — Hostinger Production Configuration (v3 Editorial)
+# BigBird Curation — Hostinger Production Configuration (v4 — 24-Product Catalog)
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
@@ -11,7 +11,10 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^www\.bigbirdcuration\.com$ [NC]
   RewriteRule ^ https://bigbirdcuration.com%{REQUEST_URI} [L,R=301]
 
-  # 2. Clean 301 redirects from legacy URLs (preserves client-side #hash anchors)
+  # 2. Permanent redirect /blog/ and /blog/* -> /guides/
+  RewriteRule ^blog(/.*)?$ /guides/ [L,R=301]
+
+  # 3. Clean 301 redirects from legacy URLs
   RewriteRule ^bags-accessories(\.html|/)?$ /womens-fashion/ [L,R=301]
   RewriteRule ^about\.html$ /about/ [L,R=301]
   RewriteRule ^contact\.html$ /contact/ [L,R=301]

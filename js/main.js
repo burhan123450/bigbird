@@ -1,4 +1,12 @@
-/* BigBird Curation — Navigation, Inline Search, Subcategory Filters, 3-Photo Gallery & Hash Spotlight */
+/* ==========================================================================
+   EMAIL LEAD CAPTURE CONFIGURATION
+   Paste your email provider's form endpoint URL below (e.g. ConvertKit,
+   MailerLite, Beehiiv, Formspree). Leave empty ("") to show the built-in
+   confirmation message without leaving the page.
+   ========================================================================== */
+var EMAIL_FORM_ACTION = "";
+
+/* BigBird Curation — Navigation, Inline Search, Lead Capture, Subcategory Filters, 3-Photo Gallery & Hash Spotlight */
 (function () {
   /* 1. Mobile navigation drawer */
   var mBtn = document.querySelector("[data-mobile-toggle]");
@@ -27,12 +35,28 @@
   var searchEmpty = document.querySelector("[data-search-empty]");
 
   var DIRECTORY = [
-    { title: "Top-Grain Leather Tote", kind: "Women's Fashion", href: "/picks/handcrafted-top-grain-leather-tote-bag/", kw: "handcrafted top-grain leather tote bag womens fashion handbags purse carryall" },
-    { title: "Revlon Rum Raisin 3-Step Lip Kit", kind: "Cosmetics & Beauty", href: "/picks/revlon-rum-raisin-3-step-lip-kit/", kw: "revlon rum raisin lip kit liner lipstick glass shine balm cosmetics beauty" },
-    { title: "Olay Regenerist Face Cream (Fragrance-Free)", kind: "Cosmetics & Beauty", href: "/picks/olay-regenerist-micro-sculpting-face-cream/", kw: "olay regenerist micro-sculpting face cream fragrance-free peptide niacinamide skincare" },
-    { title: "Luxe Color Changing Foundation (Medium)", kind: "Cosmetics & Beauty", href: "/picks/luxe-color-changing-foundation-medium/", kw: "luxe color changing adaptive foundation medium matte complexion" },
-    { title: "5-Minute Neutral Beauty Routine Guide", kind: "Blog", href: "/guides/everyday-5-minute-neutral-beauty-routine/", kw: "5-minute neutral beauty routine guide skincare lip makeup" },
-    { title: "Top-Grain Leather Tote Buying Guide", kind: "Blog", href: "/guides/everyday-leather-tote-buying-guide/", kw: "everyday top-grain leather tote buying guide sizing handbag" }
+    { title: "SUUKSESS Cashmere Blend Sweater (Sand)", kind: "Women's Fashion", href: "/picks/suuksess-cashmere-blend-crew-neck-sweater-sand/", kw: "suuksess cashmere blend oversized crew neck sweater sand knit clothing" },
+    { title: "PRETTYGARDEN Wide Leg Work Pants (Coffee)", kind: "Women's Fashion", href: "/picks/prettygarden-tailored-wide-leg-work-pants-coffee/", kw: "prettygarden tailored wide leg work dress pants coffee trousers clothing" },
+    { title: "Paula's Choice 2% BHA Liquid Exfoliant", kind: "Cosmetics & Beauty", href: "/picks/paulas-choice-2-bha-liquid-exfoliant/", kw: "paulas choice skin perfecting 2 bha liquid exfoliant salicylic skincare" },
+    { title: "L'Oreal True Match Lumi Liquid Blush", kind: "Cosmetics & Beauty", href: "/picks/loreal-true-match-lumi-liquid-blush-dewy-worth-it/", kw: "loreal paris true match lumi le liquid blush dewy worth it makeup" },
+    { title: "JW PEI Gabbi Ruched Hobo Handbag", kind: "Women's Fashion", href: "/picks/jw-pei-gabbi-ruched-hobo-bag/", kw: "jw pei gabbi ruched hobo handbag ivory black bag handbags" },
+    { title: "Michael Kors Jet Set Packable Tote", kind: "Women's Fashion", href: "/picks/michael-kors-jet-set-large-packable-tote-brown/", kw: "michael kors jet set travel large packable tote bag brown acorn handbags" },
+    { title: "Charlotte Tilbury Pillow Talk Lipstick", kind: "Cosmetics & Beauty", href: "/picks/charlotte-tilbury-matte-revolution-pillow-talk/", kw: "charlotte tilbury matte revolution lipstick pillow talk nude pink makeup" },
+    { title: "e.l.f. Halo Glow Liquid Filter", kind: "Cosmetics & Beauty", href: "/picks/elf-halo-glow-liquid-filter/", kw: "elf cosmetics halo glow liquid filter primer complexion makeup" },
+    { title: "COSRX Snail 96 Mucin Power Essence", kind: "Cosmetics & Beauty", href: "/picks/cosrx-advanced-snail-96-essence/", kw: "cosrx advanced snail 96 mucin power essence hydration skincare" },
+    { title: "Sam Edelman Loraine Bit Loafer", kind: "Women's Fashion", href: "/picks/sam-edelman-loraine-bit-loafer/", kw: "sam edelman loraine bit loafer flat shoes work" },
+    { title: "CeraVe Moisturizing Cream 19 oz", kind: "Cosmetics & Beauty", href: "/picks/cerave-moisturizing-cream-19oz/", kw: "cerave moisturizing cream 19 oz fragrance-free ceramide skincare" },
+    { title: "Supergoop! Unseen Sunscreen SPF 50", kind: "Cosmetics & Beauty", href: "/picks/supergoop-unseen-sunscreen-spf-50/", kw: "supergoop unseen sunscreen spf 50 clear gel primer sun care" },
+    { title: "G4Free Pleated Wide Leg Work Pants", kind: "Women's Fashion", href: "/picks/g4free-front-pleated-wide-leg-work-pants-light-khaki/", kw: "g4free front pleated wide leg work pants light khaki trousers clothing" },
+    { title: "La Roche-Posay Anthelios SPF 60", kind: "Cosmetics & Beauty", href: "/picks/la-roche-posay-anthelios-melt-in-milk-spf-60/", kw: "la roche-posay anthelios melt-in milk sunscreen spf 60 sun care" },
+    { title: "Levi's 724 High Rise Straight Jeans", kind: "Women's Fashion", href: "/picks/levis-724-high-rise-straight-jeans/", kw: "levis 724 high rise straight jeans denim clothing" },
+    { title: "IT Cosmetics CC+ Cream SPF 50+", kind: "Cosmetics & Beauty", href: "/picks/it-cosmetics-cc-cream-spf-50/", kw: "it cosmetics cc cream natural full coverage foundation spf 50 makeup" },
+    { title: "Levi's Ribcage Wide Leg Jeans", kind: "Women's Fashion", href: "/picks/levis-ribcage-wide-leg-jeans/", kw: "levis ribcage wide leg jeans far and wide denim clothing" },
+    { title: "Olaplex No.3PLUS Repair Treatment", kind: "Cosmetics & Beauty", href: "/picks/olaplex-no3plus-complete-repair-treatment/", kw: "olaplex no3plus complete repair treatment hair care" },
+    { title: "Petal & Pup Annette Midi Dress", kind: "Women's Fashion", href: "/picks/petal-pup-annette-puff-sleeve-midi-dress-cream/", kw: "petal pup annette puff sleeve shirred midi dress white cream clothing" },
+    { title: "PAVOI 14K Gold Chunky Hoops 30mm", kind: "Women's Fashion", href: "/picks/pavoi-14k-gold-chunky-hoop-earrings-30mm/", kw: "pavoi 14k gold plated chunky open hoop earrings 30mm jewelry" },
+    { title: "5-Minute Neutral Beauty Routine Guide", kind: "Blog", href: "/guides/everyday-5-minute-neutral-beauty-routine/", kw: "5-minute neutral beauty routine guide skincare spf makeup" },
+    { title: "Neutral Work & Weekend Capsule Guide", kind: "Blog", href: "/guides/everyday-leather-tote-buying-guide/", kw: "neutral work weekend capsule wardrobe guide sweater trousers bags" }
   ];
 
   function runSearch(q) {
@@ -109,7 +133,43 @@
     }
   });
 
-  /* 3. Subcategory filter pills + deep-link #sub-<slug> support */
+  /* 3. Reusable email lead-capture forms (configured via EMAIL_FORM_ACTION at top of file) */
+  var leadForms = document.querySelectorAll("[data-lead-form]");
+  leadForms.forEach(function (leadForm) {
+    var emailInput = leadForm.querySelector('input[type="email"]');
+    var statusEl = leadForm.querySelector("[data-lead-status]");
+
+    if (EMAIL_FORM_ACTION) {
+      leadForm.setAttribute("action", EMAIL_FORM_ACTION);
+      leadForm.setAttribute("method", "POST");
+    }
+
+    leadForm.addEventListener("submit", function (e) {
+      var email = (emailInput && emailInput.value ? emailInput.value : "").trim();
+      var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      if (!valid) {
+        e.preventDefault();
+        if (statusEl) {
+          statusEl.textContent = "Please enter a valid email address.";
+          statusEl.classList.add("is-error");
+        }
+        if (emailInput) emailInput.focus();
+        return;
+      }
+
+      if (!EMAIL_FORM_ACTION) {
+        e.preventDefault();
+        if (statusEl) {
+          statusEl.textContent = "You're in! Check your inbox for your checklist.";
+          statusEl.classList.remove("is-error");
+        }
+        leadForm.reset();
+      }
+    });
+  });
+
+  /* 4. Subcategory filter pills + deep-link #sub-<slug> support */
   var pills = document.querySelectorAll("[data-filter-pill]");
   var cards = document.querySelectorAll("[data-product-subcat]");
   var emptyBox = document.querySelector("[data-subcat-empty]");
@@ -183,7 +243,7 @@
     });
   }
 
-  /* 4. Interactive 3-photo gallery on Product Brief pages */
+  /* 5. Interactive 3-photo gallery on Product Brief pages */
   var stageImg = document.querySelector("[data-gallery-main-img]");
   var stageWebp = document.querySelector("[data-gallery-main-webp]");
   var stageCaption = document.querySelector("[data-gallery-caption]");
@@ -214,7 +274,7 @@
     });
   }
 
-  /* 5. Hash router: #sub-<subcategory> filter OR Pinterest product hash spotlight */
+  /* 6. Hash router: #sub-<subcategory> filter OR Pinterest product hash spotlight */
   function handleHashRoute() {
     var raw = (window.location.hash || "").replace(/^#/, "").trim().toLowerCase();
     if (!raw) return;
@@ -247,7 +307,7 @@
   handleHashRoute();
   window.addEventListener("hashchange", handleHashRoute);
 
-  /* 6. Contact form mailto handler */
+  /* 7. Contact form mailto handler */
   var form = document.querySelector("[data-contact-form]");
   var status = document.querySelector("[data-form-status]");
   if (form && status) {

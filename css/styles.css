@@ -434,6 +434,7 @@ p {
 .hero-visual {
   position: relative;
   width: 100%;
+  aspect-ratio: 4 / 3;
   min-height: 460px;
   background-color: var(--tile-1-bg);
   overflow: hidden;
@@ -684,6 +685,8 @@ p {
 .pick-media:hover .pin-save,
 .hero-visual:hover .pin-save,
 .gallery-stage:hover .pin-save,
+.guide-card-media-wrap:hover .pin-save,
+.guide-hero-visual:hover .pin-save,
 .pin-save:focus-visible {
   opacity: 1;
 }
@@ -847,12 +850,43 @@ p {
   border-radius: 0;
 }
 
+.guide-card-media-wrap {
+  position: relative;
+  border-bottom: 1px solid var(--border);
+  background: var(--card-img-bg);
+  overflow: hidden;
+}
+
 .guide-card-media {
   display: block;
   aspect-ratio: 16 / 10;
-  background: var(--card-img-bg);
-  border-bottom: 1px solid var(--border);
   overflow: hidden;
+}
+
+.guide-disclosure {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--meta-muted);
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 2px solid var(--accent);
+}
+
+.guide-hero-visual {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1024 / 349;
+  background: var(--card-img-bg);
+  border: 1px solid var(--border);
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+
+.guide-hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .guide-card-media img {
@@ -1125,34 +1159,51 @@ p {
   width: 34%;
 }
 
+/* Guide Inline Product Callout — Clean 2-Column Desktop (Image + Text), Full Width Mobile */
 .inline-product-callout {
   display: grid;
-  grid-template-columns: 96px 1fr;
-  gap: 20px;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 28px;
   align-items: center;
-  padding: 18px;
+  width: 100%;
+  padding: 24px;
   background: var(--bg);
   border: 1px solid var(--border);
-  margin: 8px 0;
+  margin: 16px 0;
 }
 
-.inline-product-callout img {
-  width: 96px;
+.inline-callout-media {
+  position: relative;
+  width: 100%;
   aspect-ratio: 4 / 5;
-  object-fit: cover;
+  background: var(--card-img-bg);
   border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.inline-callout-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.inline-callout-media:hover .pin-save {
+  opacity: 1;
 }
 
 .inline-callout-body {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
 }
 
 .inline-callout-title {
   font-family: var(--font-heading);
-  font-size: 23px;
+  font-size: 25px;
   font-weight: 600;
+  line-height: 1.2;
 }
 
 .inline-callout-title a {
@@ -1162,12 +1213,122 @@ p {
 .inline-callout-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 4px;
+  gap: 12px;
+  margin-top: 6px;
 }
 
 .inline-callout-actions a {
   text-decoration: none;
+}
+
+/* Reusable Email Lead Capture Component (No Popups, Mobile-First) */
+.lead-capture-section {
+  padding: 0 0 72px;
+}
+
+.lead-capture-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 40px 36px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.lead-capture-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lead-capture-heading {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+.lead-capture-subtext {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--body-muted);
+  max-width: 48ch;
+}
+
+.lead-capture-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lead-capture-row {
+  display: flex;
+  gap: 10px;
+}
+
+.lead-capture-input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 14px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 0;
+}
+
+.lead-capture-submit {
+  height: 46px;
+  padding: 0 22px;
+  white-space: nowrap;
+}
+
+.lead-capture-status {
+  min-height: 20px;
+  font-size: 13px;
+  color: var(--hero-label);
+}
+
+.lead-capture-status.is-error {
+  color: #9A3B30;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+}
+
+.footer-pinterest {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+
+.footer-pinterest:hover {
+  color: var(--accent-hover);
 }
 
 /* Contact Form */
@@ -1364,5 +1525,34 @@ p {
 
   .inline-product-callout {
     grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .inline-callout-media {
+    max-width: 280px;
+  }
+
+  .inline-callout-actions,
+  .inline-callout-actions a {
+    width: 100%;
+  }
+
+  .lead-capture-card {
+    grid-template-columns: 1fr;
+    padding: 28px 20px;
+    gap: 20px;
+  }
+
+  .lead-capture-heading {
+    font-size: 28px;
+  }
+
+  .lead-capture-row {
+    flex-direction: column;
+  }
+
+  .lead-capture-submit {
+    width: 100%;
   }
 }
