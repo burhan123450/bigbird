@@ -5,6 +5,24 @@
    Typography: Cormorant Garamond (500/600) + Inter (400/500, 15px body)
    ========================================================================== */
 
+@font-face {
+  font-family: "Cormorant Garamond Fallback";
+  src: local("Times New Roman"), local("Georgia");
+  size-adjust: 92%;
+  ascent-override: 102%;
+  descent-override: 32%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Segoe UI");
+  size-adjust: 107%;
+  ascent-override: 90%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+}
+
 :root {
   --bg: #FAF8F5;
   --surface: #FFFFFF;
@@ -20,8 +38,8 @@
   --tile-1-bg: #E9DDD3;
   --tile-2-bg: #E6D9D6;
 
-  --font-heading: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: "Cormorant Garamond", "Cormorant Garamond Fallback", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", "Inter Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   --max-w: 1200px;
 }
@@ -948,13 +966,32 @@ p {
 .brief-layout {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
-  gap: 48px;
+  column-gap: 48px;
+  row-gap: 24px;
   align-items: start;
 }
 
 .gallery-panel {
+  grid-column: 1;
+  grid-row: 1 / span 2;
   position: sticky;
   top: 96px;
+}
+
+.brief-header {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.brief-body {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .gallery-stage {
@@ -1248,6 +1285,10 @@ p {
   font-weight: 500;
   line-height: 1.15;
   color: var(--text);
+}
+
+.lead-capture-heading a:hover {
+  color: var(--accent-hover);
 }
 
 .lead-capture-subtext {
@@ -1650,48 +1691,21 @@ p {
   }
 
   /* 4) Product page: title + disclosure + Amazon button first,
-        photo after. The DOM is .brief-layout > .gallery-panel
-        then .brief-info (title, meta, disclosure, CTA, prose).
-        display:contents lets the brief-info children join the
-        flex order without moving anything in the HTML.
-        Browsers without display:contents keep the old order. */
+        photo after (guaranteed in DOM order: .brief-header ->
+        .gallery-panel -> .brief-body without display:contents). */
   .brief-layout {
     display: flex;
     flex-direction: column;
     gap: 18px;
   }
 
-  .brief-info {
-    display: contents;
-  }
-
-  .brief-info > div:first-child {
-    order: 1;
-  }
-
-  .brief-info > .editorial-meta {
-    order: 2;
-  }
-
-  .brief-info > .guide-disclosure {
-    order: 3;
-  }
-
-  .brief-info > .brief-cta-box:nth-of-type(3) {
-    order: 4;
+  .brief-header,
+  .brief-body {
+    gap: 18px;
   }
 
   .gallery-panel {
-    order: 5;
     width: 100%;
-  }
-
-  .brief-info > .brief-prose {
-    order: 6;
-  }
-
-  .brief-info > .brief-cta-box:nth-of-type(5) {
-    order: 7;
   }
 
   .brief-title {
