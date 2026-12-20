@@ -67,7 +67,8 @@ document.addEventListener("DOMContentLoaded", function () {
     { title: "Petal & Pup Annette Midi Dress", kind: "Women's Fashion", href: "/picks/petal-pup-annette-puff-sleeve-midi-dress-cream/", kw: "petal pup annette puff sleeve shirred midi dress white cream clothing" },
     { title: "PAVOI 14K Gold Chunky Hoops 30mm", kind: "Women's Fashion", href: "/picks/pavoi-14k-gold-chunky-hoop-earrings-30mm/", kw: "pavoi 14k gold plated chunky open hoop earrings 30mm jewelry" },
     { title: "5-Minute Neutral Beauty Routine Guide", kind: "Blog", href: "/guides/everyday-5-minute-neutral-beauty-routine/", kw: "5-minute neutral beauty routine guide skincare spf makeup" },
-    { title: "Neutral Work & Weekend Capsule Guide", kind: "Blog", href: "/guides/everyday-leather-tote-buying-guide/", kw: "neutral work weekend capsule wardrobe guide sweater trousers bags" }
+    { title: "Neutral Work & Weekend Capsule Guide", kind: "Blog", href: "/guides/everyday-leather-tote-buying-guide/", kw: "neutral work weekend capsule wardrobe guide sweater trousers bags" },
+{ title: "7 Modest Work Outfits With Wide-Leg Trousers", kind: "Blog", href: "/guides/modest-work-outfits-wide-leg-trousers/", kw: "modest work outfits wide leg trousers office capsule wardrobe guide" }
   ];
 
   function runSearch(q) {
@@ -169,14 +170,39 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
       }
 
-      if (!EMAIL_FORM_ACTION) {
-        e.preventDefault();
-        if (statusEl) {
-          statusEl.textContent = "You're in! Check your inbox for your checklist.";
-          statusEl.classList.remove("is-error");
-        }
-        leadForm.reset();
-      }
+ e.preventDefault();
+if (!EMAIL_FORM_ACTION) {
+  if (statusEl) {
+    statusEl.textContent = "You're in! Check your inbox for your checklist.";
+    statusEl.classList.remove("is-error");
+  }
+  leadForm.reset();
+  return;
+}
+var submitBtn = leadForm.querySelector("[type='submit']");
+if (submitBtn) submitBtn.disabled = true;
+if (statusEl) {
+  statusEl.textContent = "Sending...";
+  statusEl.classList.remove("is-error");
+}
+fetch(EMAIL_FORM_ACTION, {
+  method: "POST",
+  body: new FormData(leadForm),
+  mode: "no-cors"
+}).then(function () {
+  if (statusEl) {
+    statusEl.textContent = "Thank you! Please check your inbox to confirm and get your checklist.";
+    statusEl.classList.remove("is-error");
+  }
+  leadForm.reset();
+}).catch(function () {
+  if (statusEl) {
+    statusEl.textContent = "Something went wrong. Please try again.";
+    statusEl.classList.add("is-error");
+  }
+}).finally(function () {
+  if (submitBtn) submitBtn.disabled = false;
+});
     });
   });
 
