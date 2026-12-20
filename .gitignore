@@ -1,0 +1,38 @@
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Backup archives & raw source imagery
+backups/
+*.zip
+raw-images/
+
+# Generated static build output (keep public/css/ and public/js/ tracked)
+public/*.html
+public/*.xml
+public/*.txt
+public/.htaccess
+public/about/
+public/affiliate-disclosure/
+public/bags-accessories/
+public/blog/
+public/contact/
+public/cosmetics-beauty/
+public/free-checklist/
+public/guides/
+public/picks/
+public/privacy-policy/
+public/terms/
+public/womens-fashion/
+public/images/

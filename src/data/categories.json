@@ -1,0 +1,48 @@
+[
+  {
+    "id": "womens-fashion",
+    "slug": "womens-fashion",
+    "navLabel": "Women's Fashion",
+    "eyebrow": "Women's Edit",
+    "title": "Women's Fashion",
+    "seoTitle": "Women's Fashion — Modest Staples & Bags | BigBird Curation",
+    "metaDescription": "Curated modest women's fashion edit: cashmere-blend sweaters, wide-leg work trousers, high-rise denim, neutral handbags, bit loafers, and gold hoops.",
+    "cardSummary": "Calm neutral knitwear, tailored wide-leg trousers, denim, handbags, loafers, and gold jewelry.",
+    "intro": "Timeless modest silhouettes—cashmere-blend knits, wide-leg work trousers, clean denim, sculptural handbags, bit loafers, and everyday gold hoops.",
+    "directAnswer": "Our Women's Fashion collection highlights calm, modest everyday staples across clothing, shoes, handbags, and jewelry—chosen for clean tailoring, neutral palettes, and easy weekday-to-weekend pairing.",
+    "subcategories": [
+      "Clothing",
+      "Shoes",
+      "Handbags",
+      "Jewelry",
+      "Accessories",
+      "Activewear",
+      "Lingerie & Sleepwear",
+      "Outerwear"
+    ],
+    "showSubmenuInNav": true,
+    "tileBg": "#E9DDD3",
+    "image": "/images/cat-2.jpg",
+    "imageAlt": "Women's Fashion — Sage and cream modest dresses on a wooden garment rack alongside a structured top-handle handbag, silk scarf, and suede mules",
+    "imageWidth": 1024,
+    "imageHeight": 349
+  },
+  {
+    "id": "cosmetics-beauty",
+    "slug": "cosmetics-beauty",
+    "navLabel": "Cosmetics & Beauty",
+    "eyebrow": "Beauty Edit",
+    "title": "Cosmetics & Beauty",
+    "seoTitle": "Cosmetics & Beauty — Skincare & Makeup | BigBird Curation",
+    "metaDescription": "Curated everyday beauty and skincare staples: 2% BHA exfoliant, snail essence, ceramide cream, invisible SPF, CC+ cream, liquid blush, and Pillow Talk lipstick.",
+    "cardSummary": "Evidence-led skincare, invisible daily SPF, soft-focus makeup, and weekly hair care.",
+    "intro": "Calm, evidence-led skincare, invisible daily sunscreens, effortless neutral makeup, and weekly hair care chosen for dependable everyday routines.",
+    "directAnswer": "Our Cosmetics & Beauty edit focuses on practical US skincare, sun care, makeup, and hair staples—prioritizing gentle hydration, no-white-cast SPF, and five-minute neutral color without counter clutter.",
+    "subcategories": ["Makeup", "Skincare", "Sun Care", "Hair Care"],
+    "tileBg": "#E6D9D6",
+    "image": "/images/cat-cosmetics-beauty.jpg",
+    "imageAlt": "Cosmetics & Beauty — Skincare serums, lipstick, blush compact, makeup brushes, and rose quartz gua sha on sunlit travertine",
+    "imageWidth": 1024,
+    "imageHeight": 349
+  }
+]
