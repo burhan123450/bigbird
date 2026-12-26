@@ -858,16 +858,85 @@ ${renderLeadCapture("guides-hub")}`;
     const sectionsHtml = guide.sections
       .map((sec) => {
         const linkedProd = sec.productId ? products.find((p) => p.id === sec.productId) : null;
-        const storeName = linkedProd?.storeName || "Amazon";
-        const calloutPinHref = linkedProd
-          ? pinCreateUrl({
-              pageUrl: `${site.siteUrl}/picks/${linkedProd.slug}/`,
-              mediaPath: linkedProd.cardImage,
-              description: `${linkedProd.title} — ${linkedProd.shortSummary} | ${site.brandName}`,
-            })
+        const storeName = linkedProd?.storeName || sec.productCard?.storeName || "Amazon";
+
+        const secFigure = sec.image
+          ? `          <figure class="guide-figure">
+            <div class="guide-figure-media">
+              ${pictureTag({
+                src: sec.image.src,
+                alt: sec.image.alt,
+                width: sec.image.width,
+                height: sec.image.height,
+                loading: "lazy",
+              })}
+              <a class="pin-save" href="${pinCreateUrl({
+                pageUrl: `${site.siteUrl}${guidePath}`,
+                mediaPath: sec.image.src,
+                description: `${sec.heading} — ${guide.title} | ${site.brandName}`,
+              })}" target="_blank" rel="noopener noreferrer" aria-label="Save ${esc(sec.heading)} to Pinterest">
+                ${PIN_ICON_SVG}
+                Save
+              </a>
+            </div>${sec.image.caption ? `\n            <figcaption class="guide-figure-caption">${esc(sec.image.caption)}</figcaption>` : ""}
+          </figure>`
           : "";
-        const callout = linkedProd
-          ? `            <div class="inline-product-callout">
+
+        const secBullets =
+          sec.bullets && sec.bullets.length
+            ? `          <ul>\n${sec.bullets.map((b) => `            <li>${esc(b)}</li>`).join("\n")}\n          </ul>`
+            : "";
+
+        const secTable = sec.table
+          ? `          <div class="table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>${sec.table.headers.map((h) => `<th scope="col">${esc(h)}</th>`).join("")}</tr>
+              </thead>
+              <tbody>
+${sec.table.rows.map((row) => `                <tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join("")}</tr>`).join("\n")}
+              </tbody>
+            </table>
+          </div>`
+          : "";
+
+        const secGallery =
+          sec.gallery && sec.gallery.length
+            ? `          <div class="guide-outfit-gallery">
+${sec.gallery
+  .map(
+    (gImg) => `            <figure class="guide-figure">
+              <div class="guide-figure-media">
+                ${pictureTag({
+                  src: gImg.src,
+                  alt: gImg.alt,
+                  width: gImg.width,
+                  height: gImg.height,
+                  loading: "lazy",
+                })}
+                <a class="pin-save" href="${pinCreateUrl({
+                  pageUrl: `${site.siteUrl}${guidePath}`,
+                  mediaPath: gImg.src,
+                  description: `${gImg.caption || sec.heading} — ${guide.title} | ${site.brandName}`,
+                })}" target="_blank" rel="noopener noreferrer" aria-label="Save ${esc(gImg.caption || sec.heading)} to Pinterest">
+                  ${PIN_ICON_SVG}
+                  Save
+                </a>
+              </div>${gImg.caption ? `\n              <figcaption class="guide-figure-caption">${esc(gImg.caption)}</figcaption>` : ""}
+            </figure>`
+  )
+  .join("\n")}
+          </div>`
+            : "";
+
+        let callout = "";
+        if (linkedProd) {
+          const calloutPinHref = pinCreateUrl({
+            pageUrl: `${site.siteUrl}/picks/${linkedProd.slug}/`,
+            mediaPath: linkedProd.cardImage,
+            description: `${linkedProd.title} — ${linkedProd.shortSummary} | ${site.brandName}`,
+          });
+          callout = `            <div class="inline-product-callout">
               <div class="inline-callout-media">
                 <a href="/picks/${esc(linkedProd.slug)}/">
                   ${pictureTag({
@@ -892,12 +961,50 @@ ${renderLeadCapture("guides-hub")}`;
                   <a class="btn-outline" href="/picks/${esc(linkedProd.slug)}/">View Details</a>
                 </div>
               </div>
-            </div>`
-          : "";
+            </div>`;
+        } else if (sec.productCard) {
+          const pc = sec.productCard;
+          const pcPinHref = pinCreateUrl({
+            pageUrl: `${site.siteUrl}${guidePath}`,
+            mediaPath: pc.image,
+            description: `${pc.title} — ${pc.summary} | ${site.brandName}`,
+          });
+          callout = `            <div class="inline-product-callout">
+              <div class="inline-callout-media inline-callout-media--natural">
+                ${pictureTag({
+                  src: pc.image,
+                  alt: pc.imageAlt,
+                  width: pc.width,
+                  height: pc.height,
+                  loading: "lazy",
+                })}
+                <a class="pin-save" href="${pcPinHref}" target="_blank" rel="noopener noreferrer" aria-label="Save ${esc(pc.title)} to Pinterest">
+                  ${PIN_ICON_SVG}
+                  Save
+                </a>
+              </div>
+              <div class="inline-callout-body">
+                <span class="pick-store">${esc(storeName)} &middot; ${esc(pc.subcategory)}</span>
+                <h3 class="inline-callout-title">${esc(pc.title)}</h3>
+                <p>${esc(pc.summary)}</p>
+                <div class="inline-callout-actions">
+                  <a class="btn-dark" href="${esc(pc.affiliateUrl)}" rel="nofollow sponsored noopener" target="_blank">Shop at ${esc(storeName)}</a>
+                </div>
+              </div>
+            </div>`;
+        }
 
-        return `          <h2>${esc(sec.heading)}</h2>
-          ${sec.paragraphs.map((p) => `<p>${esc(p)}</p>`).join("\n          ")}
-${callout}`;
+        return [
+          `          <h2>${esc(sec.heading)}</h2>`,
+          secFigure,
+          ...sec.paragraphs.map((p) => `          <p>${esc(p)}</p>`),
+          secBullets,
+          secTable,
+          secGallery,
+          callout,
+        ]
+          .filter(Boolean)
+          .join("\n");
       })
       .join("\n\n");
 
