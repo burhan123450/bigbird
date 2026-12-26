@@ -193,7 +193,7 @@ function renderLayout({
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />${extraHeadHtml}
-  <link rel="stylesheet" href="/css/styles.css" />${schemaHtml}
+  <link rel="stylesheet" href="/css/styles.css?v=20261226" />${schemaHtml}
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -272,7 +272,7 @@ ${mainContent}
     </div>
   </footer>
 
-  <script src="/js/main.js" defer></script>
+  <script src="/js/main.js?v=20261226" defer></script>
 </body>
 </html>
 `;
