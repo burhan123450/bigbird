@@ -26,6 +26,23 @@ function toWebp(imgPath) {
   return imgPath.replace(/\.(jpe?g|png)$/i, ".webp");
 }
 
+function formatHumanDate(isoDate) {
+  if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return isoDate || "";
+  const [y, m, d] = isoDate.split("-").map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  return dt.toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+function latestIsoDate(dates, fallback) {
+  const valid = dates.filter((d) => typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d));
+  return valid.length ? valid.sort().at(-1) : fallback;
+}
+
 function pictureTag({
   src,
   alt,
@@ -669,7 +686,7 @@ function buildProductBriefs() {
             <div class="editorial-meta">
               <span>By <a href="/about/" rel="author">${esc(site.editorialAuthor)}</a></span>
               <span aria-hidden="true">&middot;</span>
-              <span>Updated <time datetime="${esc(site.updatedDate)}">December 19, 2026</time></span>
+              <span>Updated <time datetime="${esc(prod.updatedDate || prod.publishedDate || site.updatedDate)}">${esc(formatHumanDate(prod.updatedDate || prod.publishedDate || site.updatedDate))}</time></span>
             </div>
 
             <p class="guide-disclosure">Affiliate links: we may earn a commission at no extra cost to you.</p>
@@ -824,7 +841,10 @@ ${renderLeadCapture("guides-hub")}`;
       ogImageAlt: "BigBird Curation Editorial Buying & Routine Guides",
       activeNav: "guides",
       publishedTime: "2026-12-18",
-      modifiedTime: site.updatedDate,
+      modifiedTime: latestIsoDate(
+        guides.map((g) => g.updatedDate || g.publishedDate),
+        site.updatedDate
+      ),
       schemas: [
         breadcrumbSchema(hubBreadcrumbs),
         {
@@ -839,6 +859,7 @@ ${renderLeadCapture("guides-hub")}`;
 
   for (const guide of guides) {
     const guidePath = `/guides/${guide.slug}/`;
+    const guideModDate = guide.updatedDate || guide.publishedDate || site.updatedDate;
     const breadcrumbs = [
       { name: "Home", path: "/" },
       { name: "Blog", path: "/guides/" },
@@ -1019,7 +1040,7 @@ ${sec.gallery
           <div class="editorial-meta">
             <span>By <a href="/about/" rel="author">${esc(site.editorialAuthor)}</a></span>
             <span aria-hidden="true">&middot;</span>
-            <span>Updated <time datetime="${esc(site.updatedDate)}">December 19, 2026</time></span>
+            <span>Updated <time datetime="${esc(guideModDate)}">${esc(formatHumanDate(guideModDate))}</time></span>
           </div>
         </div>
       </div>
@@ -1074,7 +1095,7 @@ ${renderLeadCapture(`guide-${guide.slug}`)}`;
         description: guide.metaDescription,
         image: [`${site.siteUrl}${guide.pinImage}`, `${site.siteUrl}${guide.heroImage}`],
         datePublished: guide.publishedDate,
-        dateModified: site.updatedDate,
+        dateModified: guideModDate,
         author: {
           "@type": "Organization",
           name: site.editorialAuthor,
@@ -1104,7 +1125,7 @@ ${renderLeadCapture(`guide-${guide.slug}`)}`;
         ogType: "article",
         activeNav: "guides",
         publishedTime: guide.publishedDate,
-        modifiedTime: site.updatedDate,
+        modifiedTime: guideModDate,
         schemas,
         mainContent,
       })
@@ -1507,20 +1528,47 @@ ${featured.map((p) => renderProductCard(p, { headingTag: "h3" })).join("\n\n")}
   }
 }
 
-/* 6. Sitemap (all 20 product pages + categories + guides + core pages), Robots, RSS Feed & .htaccess */
+/* 6. Sitemap (all product pages + categories + guides + core pages), Robots, RSS Feed & .htaccess */
 function buildSystemFiles() {
+  const latestGuideDate = latestIsoDate(
+    guides.map((g) => g.updatedDate || g.publishedDate),
+    site.updatedDate
+  );
+  const latestSiteDate = latestIsoDate(
+    [
+      site.updatedDate,
+      ...guides.map((g) => g.updatedDate || g.publishedDate),
+      ...products.map((p) => p.updatedDate || p.publishedDate),
+    ],
+    site.updatedDate
+  );
+
   const urls = [
-    { loc: "/", priority: "1.0" },
-    ...categories.map((c) => ({ loc: `/${c.slug}/`, priority: "0.9" })),
-    { loc: "/guides/", priority: "0.9" },
-    ...guides.map((g) => ({ loc: `/guides/${g.slug}/`, priority: "0.8" })),
-    ...products.map((p) => ({ loc: `/picks/${p.slug}/`, priority: "0.8" })),
-    { loc: "/free-checklist/", priority: "0.8" },
-    { loc: "/about/", priority: "0.6" },
-    { loc: "/contact/", priority: "0.5" },
-    { loc: "/affiliate-disclosure/", priority: "0.4" },
-    { loc: "/privacy-policy/", priority: "0.4" },
-    { loc: "/terms/", priority: "0.4" },
+    { loc: "/", priority: "1.0", lastmod: latestSiteDate },
+    ...categories.map((c) => {
+      const catDates = [
+        ...products.filter((p) => p.category === c.id).map((p) => p.updatedDate || p.publishedDate),
+        ...guides.filter((g) => g.category === c.id).map((g) => g.updatedDate || g.publishedDate),
+      ];
+      return { loc: `/${c.slug}/`, priority: "0.9", lastmod: latestIsoDate(catDates, site.updatedDate) };
+    }),
+    { loc: "/guides/", priority: "0.9", lastmod: latestGuideDate },
+    ...guides.map((g) => ({
+      loc: `/guides/${g.slug}/`,
+      priority: "0.8",
+      lastmod: g.updatedDate || g.publishedDate || site.updatedDate,
+    })),
+    ...products.map((p) => ({
+      loc: `/picks/${p.slug}/`,
+      priority: "0.8",
+      lastmod: p.updatedDate || p.publishedDate || site.updatedDate,
+    })),
+    { loc: "/free-checklist/", priority: "0.8", lastmod: "2026-12-20" },
+    { loc: "/about/", priority: "0.6", lastmod: site.updatedDate },
+    { loc: "/contact/", priority: "0.5", lastmod: site.updatedDate },
+    { loc: "/affiliate-disclosure/", priority: "0.4", lastmod: site.updatedDate },
+    { loc: "/privacy-policy/", priority: "0.4", lastmod: site.updatedDate },
+    { loc: "/terms/", priority: "0.4", lastmod: site.updatedDate },
   ];
 
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -1529,7 +1577,7 @@ ${urls
   .map(
     (u) => `  <url>
     <loc>${site.siteUrl}${u.loc}</loc>
-    <lastmod>${site.updatedDate}</lastmod>
+    <lastmod>${u.lastmod}</lastmod>
     <priority>${u.priority}</priority>
   </url>`
   )
