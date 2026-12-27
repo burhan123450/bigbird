@@ -71,7 +71,8 @@ document.addEventListener("DOMContentLoaded", function () {
 { title: "7 Modest Work Outfits With Wide-Leg Trousers", kind: "Blog", href: "/guides/modest-work-outfits-wide-leg-trousers/", kw: "modest work outfits wide leg trousers office capsule wardrobe guide" },
     { title: "Amazon Capsule Wardrobe 2027: 12 Pieces Under $250", kind: "Blog", href: "/guides/amazon-capsule-wardrobe-2027/", kw: "amazon capsule wardrobe 2027 budget neutral staples outfits guide" },
     { title: "Deep Winter Capsule Wardrobe 2027: 25 Essentials", kind: "Blog", href: "/guides/deep-winter-capsule-wardrobe-2027/", kw: "deep winter dark winter capsule wardrobe 2027 jewel tones emerald sapphire burgundy outfits guide" },
-    { title: "Winter Capsule Wardrobe 2027: Checklist & Outfits", kind: "Blog", href: "/guides/winter-capsule-wardrobe-2027/", kw: "winter capsule wardrobe 2027 checklist wool coat puffer boots layering outfits guide" }
+    { title: "Winter Capsule Wardrobe 2027: Checklist & Outfits", kind: "Blog", href: "/guides/winter-capsule-wardrobe-2027/", kw: "winter capsule wardrobe 2027 checklist wool coat puffer boots layering outfits guide" },
+    { title: "How to Build a Capsule Wardrobe in 7 Steps (2027)", kind: "Blog", href: "/guides/how-to-build-a-capsule-wardrobe-2027/", kw: "how to build capsule wardrobe 7 steps wear first method declutter color palette outfit formulas guide" }
   ];
 
   function runSearch(q) {
