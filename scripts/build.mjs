@@ -22,6 +22,10 @@ function esc(str) {
     .replace(/"/g, "&quot;");
 }
 
+function renderInlineText(str) {
+  return esc(str).replace(/\[([^\]]+)\]\((\/[a-z0-9\/-]+)\)/g, '<a href="$2">$1</a>');
+}
+
 function toWebp(imgPath) {
   return imgPath.replace(/\.(jpe?g|png)$/i, ".webp");
 }
@@ -467,6 +471,8 @@ ${catTiles}
           <a class="view-all-link" href="/womens-fashion/">View all</a>
         </div>
 
+        <p class="guide-disclosure">Affiliate links: we may earn a commission at no extra cost to you.</p>
+
         <div class="picks-grid" data-picks-grid>
 ${featured.map((p) => renderProductCard(p, { headingTag: "h3" })).join("\n\n")}
         </div>
@@ -587,6 +593,7 @@ ${catGuides.map((g) => renderGuideCard(g, "h3")).join("\n")}
 
     <section class="page-section">
       <div class="container">
+        <p class="guide-disclosure">Affiliate links: we may earn a commission at no extra cost to you.</p>
 ${filterHtml}        <div class="picks-grid">
 ${catProducts.map((p, idx) => renderProductCard(p, { headingTag: "h2", eager: idx < 2 })).join("\n\n")}
         </div>
@@ -1018,7 +1025,7 @@ ${sec.gallery
         return [
           `          <h2>${esc(sec.heading)}</h2>`,
           secFigure,
-          ...sec.paragraphs.map((p) => `          <p>${esc(p)}</p>`),
+          ...sec.paragraphs.map((p) => `          <p>${renderInlineText(p)}</p>`),
           secBullets,
           secTable,
           secGallery,
@@ -1439,6 +1446,10 @@ function buildStaticPages() {
     <section class="page-section">
       <div class="container container--prose">
         <div class="prose-card checklist-landing-card">
+          <div class="direct-answer-box">
+            <p><strong>Checklist preview (5 steps on 1 page):</strong> 1) Gentle cleanse &amp; weekly BHA · 2) Barrier hydration · 3) Invisible daily broad-spectrum SPF · 4) Sheer soft-focus base &amp; dewy blush · 5) Muted everyday neutral lip.</p>
+          </div>
+
           <form class="lead-capture-form" data-lead-form novalidate>
             <label class="sr-only" for="lead-email-checklist-page">Email address</label>
             <div class="lead-capture-row">
@@ -1447,6 +1458,8 @@ function buildStaticPages() {
             </div>
             <p class="lead-capture-status" role="status" aria-live="polite" data-lead-status></p>
           </form>
+
+          <p class="cta-microcopy">Check your inbox within a minute to confirm your email. No spam, unsubscribe anytime — see our <a href="/privacy-policy/">Privacy Policy</a>.</p>
 
           <h2>What’s inside the one-page checklist</h2>
           <ul>
