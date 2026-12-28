@@ -72,7 +72,12 @@ document.addEventListener("DOMContentLoaded", function () {
     { title: "Amazon Capsule Wardrobe 2027: 12 Pieces Under $250", kind: "Blog", href: "/guides/amazon-capsule-wardrobe-2027/", kw: "amazon capsule wardrobe 2027 budget neutral staples outfits guide" },
     { title: "Deep Winter Capsule Wardrobe 2027: 25 Essentials", kind: "Blog", href: "/guides/deep-winter-capsule-wardrobe-2027/", kw: "deep winter dark winter capsule wardrobe 2027 jewel tones emerald sapphire burgundy outfits guide" },
     { title: "Winter Capsule Wardrobe 2027: Checklist & Outfits", kind: "Blog", href: "/guides/winter-capsule-wardrobe-2027/", kw: "winter capsule wardrobe 2027 checklist wool coat puffer boots layering outfits guide" },
-    { title: "How to Build a Capsule Wardrobe in 7 Steps (2027)", kind: "Blog", href: "/guides/how-to-build-a-capsule-wardrobe-2027/", kw: "how to build capsule wardrobe 7 steps wear first method declutter color palette outfit formulas guide" }
+    { title: "How to Build a Capsule Wardrobe in 7 Steps (2027)", kind: "Blog", href: "/guides/how-to-build-a-capsule-wardrobe-2027/", kw: "how to build capsule wardrobe 7 steps wear first method declutter color palette outfit formulas guide" },
+    { title: "Handcrafted Top-Grain Leather Tote Bag", kind: "Women's Fashion", href: "/picks/handcrafted-top-grain-leather-tote-bag/", kw: "handcrafted top-grain leather tote bag espresso brown handbag carryall" },
+    { title: "Revlon Rum Raisin 3-Step Lip Kit", kind: "Cosmetics & Beauty", href: "/picks/revlon-rum-raisin-3-step-lip-kit/", kw: "revlon rum raisin 3-step lip kit liner lipstick glass shine balm makeup" },
+    { title: "Olay Regenerist Micro-Sculpting Face Cream", kind: "Cosmetics & Beauty", href: "/picks/olay-regenerist-micro-sculpting-face-cream/", kw: "olay regenerist micro-sculpting face cream fragrance-free peptide niacinamide skincare" },
+    { title: "Luxe Color Changing Foundation (Medium)", kind: "Cosmetics & Beauty", href: "/picks/luxe-color-changing-foundation-medium/", kw: "luxe color changing adaptive foundation medium hyaluronic acid peptides makeup" },
+    { title: "Free 5-Minute Beauty Routine Checklist", kind: "Free Guide", href: "/free-checklist/", kw: "free 5-minute neutral beauty routine checklist printable signup guide" }
   ];
 
   function runSearch(q) {
