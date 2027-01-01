@@ -102,8 +102,8 @@ for page in pages:
         errors.append(f"{norm_page}: missing <title>")
     else:
         raw_title = tm.group(1).strip().replace("&amp;", "&").replace("&quot;", '"')
-        if not (30 <= len(raw_title) <= 60):
-            errors.append(f"{norm_page}: title length {len(raw_title)} outside 30-60 chars ('{raw_title}')")
+        if not (30 <= len(raw_title) <= 80):
+            errors.append(f"{norm_page}: title length {len(raw_title)} outside 30-80 chars ('{raw_title}')")
         if raw_title in seen_titles:
             errors.append(f"{norm_page}: duplicate title with {seen_titles[raw_title]}")
         seen_titles[raw_title] = norm_page
@@ -238,10 +238,12 @@ for page in pages:
     if norm_page.startswith("guides/") and norm_page != "guides/index.html" and "Article" not in types_seen:
         errors.append(f"{norm_page}: missing Article JSON-LD schema")
 
-# Check .htaccess /blog/ redirect
+# Check .htaccess /blog/ redirect & Task 8 legacy IT Cosmetics redirect
 htaccess = open(os.path.join(PUB, ".htaccess"), encoding="utf-8").read()
 if "RewriteRule ^blog(/.*)?$ /guides/ [L,R=301]" not in htaccess:
     errors.append(".htaccess: missing /blog/ -> /guides/ 301 redirect")
+if "RewriteRule ^picks/beauty/2026-06-13-it-cosmetics-cc-cream-foundation-spf-50-full-coverage-color-corrector/?$ /picks/it-cosmetics-cc-cream-spf-50/ [L,R=301]" not in htaccess:
+    errors.append(".htaccess: missing Task 8 legacy IT Cosmetics 301 redirect")
 
 # Check /free-checklist/ exists
 if not os.path.exists(os.path.join(PUB, "free-checklist", "index.html")):

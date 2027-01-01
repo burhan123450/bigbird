@@ -23,7 +23,10 @@ function esc(str) {
 }
 
 function renderInlineText(str) {
-  return esc(str).replace(/\[([^\]]+)\]\((\/[a-z0-9\/-]+)\)/g, '<a href="$2">$1</a>');
+  return esc(str)
+    .replace(/\[([^\]]+)\]\((\/[a-z0-9\/-]+)\)/g, '<a href="$2">$1</a>')
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*([^*]+)\*/g, "<em>$1</em>");
 }
 
 function toWebp(imgPath) {
@@ -910,9 +913,14 @@ ${renderLeadCapture("guides-hub")}`;
           </figure>`
           : "";
 
+        const secOrdered =
+          sec.orderedList && sec.orderedList.length
+            ? `          <ol>\n${sec.orderedList.map((b) => `            <li>${renderInlineText(b)}</li>`).join("\n")}\n          </ol>`
+            : "";
+
         const secBullets =
           sec.bullets && sec.bullets.length
-            ? `          <ul>\n${sec.bullets.map((b) => `            <li>${esc(b)}</li>`).join("\n")}\n          </ul>`
+            ? `          <ul>\n${sec.bullets.map((b) => `            <li>${renderInlineText(b)}</li>`).join("\n")}\n          </ul>`
             : "";
 
         const secTable = sec.table
@@ -1025,8 +1033,10 @@ ${sec.gallery
         return [
           `          <h2>${esc(sec.heading)}</h2>`,
           secFigure,
-          ...sec.paragraphs.map((p) => `          <p>${renderInlineText(p)}</p>`),
+          ...(sec.paragraphs || []).map((p) => `          <p>${renderInlineText(p)}</p>`),
+          secOrdered,
           secBullets,
+          ...(sec.afterParagraphs || []).map((p) => `          <p>${renderInlineText(p)}</p>`),
           secTable,
           secGallery,
           callout,
@@ -1071,7 +1081,10 @@ ${sec.gallery
         </div>
 
         <article class="prose-card">
-          <div class="direct-answer-box">
+${
+  guide.skipDefaultIntroBox
+    ? (guide.introParagraphs || []).map((p) => `          <p>${renderInlineText(p)}</p>`).join("\n")
+    : `          <div class="direct-answer-box">
             <p>${esc(guide.directAnswer)}</p>
           </div>
 
@@ -1085,7 +1098,8 @@ ${sec.gallery
 ${tableBody}
               </tbody>
             </table>
-          </div>
+          </div>`
+}
 
 ${sectionsHtml}
         </article>
@@ -1691,6 +1705,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^blog(/.*)?$ /guides/ [L,R=301]
 
   # 3. Clean 301 redirects from legacy URLs
+  RewriteRule ^picks/beauty/2026-06-13-it-cosmetics-cc-cream-foundation-spf-50-full-coverage-color-corrector/?$ /picks/it-cosmetics-cc-cream-spf-50/ [L,R=301]
   RewriteRule ^bags-accessories(\\.html|/)?$ /womens-fashion/ [L,R=301]
   RewriteRule ^about\\.html$ /about/ [L,R=301]
   RewriteRule ^contact\\.html$ /contact/ [L,R=301]
