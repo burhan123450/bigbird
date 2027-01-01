@@ -78,7 +78,8 @@ document.addEventListener("DOMContentLoaded", function () {
     { title: "Olay Regenerist Micro-Sculpting Face Cream", kind: "Cosmetics & Beauty", href: "/picks/olay-regenerist-micro-sculpting-face-cream/", kw: "olay regenerist micro-sculpting face cream fragrance-free peptide niacinamide skincare" },
     { title: "Luxe Color Changing Foundation (Medium)", kind: "Cosmetics & Beauty", href: "/picks/luxe-color-changing-foundation-medium/", kw: "luxe color changing adaptive foundation medium hyaluronic acid peptides makeup" },
     { title: "Free 5-Minute Beauty Routine Checklist", kind: "Free Guide", href: "/free-checklist/", kw: "free 5-minute neutral beauty routine checklist printable signup guide" },
-    { title: "The January Skin Reset: A Simple 4-Week Routine for Beginners", kind: "Blog", href: "/guides/january-skin-reset-routine/", kw: "january skin reset routine 4 week beginners cerave spf cosrx snail bha skincare guide" }
+    { title: "The January Skin Reset: A Simple 4-Week Routine for Beginners", kind: "Blog", href: "/guides/january-skin-reset-routine/", kw: "january skin reset routine 4 week beginners cerave spf cosrx snail bha skincare guide" },
+    { title: "How to Choose the Right Shade of Neutral Lipstick", kind: "Blog", href: "/guides/how-to-choose-neutral-lipstick-shade/", kw: "how to choose neutral lipstick shade nude lipstick undertone cool warm olive lip liner guide" }
   ];
 
   function runSearch(q) {
