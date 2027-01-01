@@ -77,7 +77,8 @@ document.addEventListener("DOMContentLoaded", function () {
     { title: "Revlon Rum Raisin 3-Step Lip Kit", kind: "Cosmetics & Beauty", href: "/picks/revlon-rum-raisin-3-step-lip-kit/", kw: "revlon rum raisin 3-step lip kit liner lipstick glass shine balm makeup" },
     { title: "Olay Regenerist Micro-Sculpting Face Cream", kind: "Cosmetics & Beauty", href: "/picks/olay-regenerist-micro-sculpting-face-cream/", kw: "olay regenerist micro-sculpting face cream fragrance-free peptide niacinamide skincare" },
     { title: "Luxe Color Changing Foundation (Medium)", kind: "Cosmetics & Beauty", href: "/picks/luxe-color-changing-foundation-medium/", kw: "luxe color changing adaptive foundation medium hyaluronic acid peptides makeup" },
-    { title: "Free 5-Minute Beauty Routine Checklist", kind: "Free Guide", href: "/free-checklist/", kw: "free 5-minute neutral beauty routine checklist printable signup guide" }
+    { title: "Free 5-Minute Beauty Routine Checklist", kind: "Free Guide", href: "/free-checklist/", kw: "free 5-minute neutral beauty routine checklist printable signup guide" },
+    { title: "The January Skin Reset: A Simple 4-Week Routine for Beginners", kind: "Blog", href: "/guides/january-skin-reset-routine/", kw: "january skin reset routine 4 week beginners cerave spf cosrx snail bha skincare guide" }
   ];
 
   function runSearch(q) {

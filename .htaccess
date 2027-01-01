@@ -15,6 +15,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^blog(/.*)?$ /guides/ [L,R=301]
 
   # 3. Clean 301 redirects from legacy URLs
+  RewriteRule ^picks/beauty/2026-06-13-it-cosmetics-cc-cream-foundation-spf-50-full-coverage-color-corrector/?$ /picks/it-cosmetics-cc-cream-spf-50/ [L,R=301]
   RewriteRule ^bags-accessories(\.html|/)?$ /womens-fashion/ [L,R=301]
   RewriteRule ^about\.html$ /about/ [L,R=301]
   RewriteRule ^contact\.html$ /contact/ [L,R=301]
