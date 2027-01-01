@@ -32,7 +32,6 @@ FORBIDDEN_WORDS = [
 ]
 DEPRECATED_SCHEMA = {
     "HowTo",
-    "FAQPage",
     "SpecialAnnouncement",
     "ClaimReview",
     "PracticeProblem",

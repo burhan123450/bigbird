@@ -14,6 +14,102 @@ const guides = JSON.parse(fs.readFileSync(path.join(DATA_DIR, "guides.json"), "u
 
 const PIN_ICON_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.017 2C6.486 2 2 6.486 2 12.017c0 4.242 2.636 7.868 6.357 9.327-.088-.792-.167-2.008.035-2.873.182-.781 1.175-4.979 1.175-4.979s-.3-.6-.3-1.487c0-1.393.808-2.433 1.813-2.433.855 0 1.268.642 1.268 1.411 0 .86-.547 2.145-.83 3.336-.236.998.5 1.812 1.484 1.812 1.781 0 3.151-1.878 3.151-4.588 0-2.399-1.724-4.076-4.186-4.076-2.852 0-4.525 2.139-4.525 4.349 0 .862.332 1.786.746 2.288a.3.3 0 0 1 .069.288c-.076.316-.245.998-.278 1.137-.044.183-.145.222-.334.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.527-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.531 0 10.017-4.486 10.017-10.017C22.034 6.486 17.548 2 12.017 2z"/></svg>`;
 
+const HOME_FAQS = [
+  {
+    q: "What does BigBird Curation feature?",
+    a: "BigBird Curation focuses on two everyday edits for US shoppers: modest neutral women's fashion staples and calm, straightforward cosmetics and skincare. Every pick is curated to fit into a low-clutter capsule wardrobe or five-minute daily routine, and you can explore full step-by-step routines in our [editorial buying guides](/guides/).",
+  },
+  {
+    q: "How are products selected for the edit?",
+    a: "Each item is curated for material or formula clarity, neutral palette compatibility, and everyday versatility rather than short-lived viral trends. Every dedicated product page includes a candid Good to know section outlining practical trade-offs, and we never invent prices, ratings, or testing claims.",
+  },
+  {
+    q: "Does BigBird Curation use affiliate links?",
+    a: "Yes. BigBird Curation is reader-supported, and outbound retail links on the site are affiliate links where we may earn a commission on qualifying purchases at no extra cost to you. Always check live price on Amazon along with current sizing and availability before ordering.",
+  },
+  {
+    q: "Is the 5-Minute Neutral Beauty Routine Checklist really free?",
+    a: "Yes, the one-page checklist is completely free and outlines a simple five-step morning order from gentle prep and SPF to a muted everyday lip. You can request it anytime on our Free Checklist page and unsubscribe with one click.",
+  },
+];
+
+const CATEGORY_FAQS = {
+  "womens-fashion": [
+    {
+      q: "What types of clothing and accessories are curated in Women's Fashion?",
+      a: "Our Women's Fashion collection focuses on modest, mix-and-match neutral staples including knitwear, high-rise wide-leg work trousers, classic straight and wide-leg denim, structured totes, bit loafers, and gold hoops. Every piece is curated to pair cleanly across workdays, errands, and travel.",
+    },
+    {
+      q: "How do I filter Women's Fashion picks by category?",
+      a: "Use the filter buttons above the product grid to narrow the collection by Apparel, Shoes, or Bags & Accessories, or select All to view every curated staple side by side. Each card links to a dedicated detail page with fabric notes, styling ideas, and trade-offs.",
+    },
+    {
+      q: "Where can I find outfit ideas using these wardrobe staples?",
+      a: "Our fashion guides pair these neutral staples into repeatable daily formulas for office days, weekends, and seasonal capsules. A helpful starting point is our [7 Modest Work Outfits With Wide-Leg Trousers guide](/guides/modest-work-outfits-wide-leg-trousers/).",
+    },
+    {
+      q: "Where do I check current sizes, colors, and pricing?",
+      a: "BigBird Curation does not list static prices or stock counts because retail listings change frequently. Click through to the retailer from any product page to check live price on Amazon along with current sizes, inseams, and fabric details.",
+    },
+  ],
+  "cosmetics-beauty": [
+    {
+      q: "What skincare and makeup staples are included in Cosmetics & Beauty?",
+      a: "The Cosmetics & Beauty edit covers calm daily skincare foundations—including barrier moisturizers, broad-spectrum SPF, hydrating essences, and a gentle leave-on BHA exfoliant—alongside sheer, neutral everyday makeup and a weekly hair repair step. Every pick is curated for simple, repeatable routines rather than ten-step hauls.",
+    },
+    {
+      q: "How should beginners introduce a new skincare product?",
+      a: "Start with one change at a time, patch test first on a small area of skin, and follow the directions on the manufacturer's label. Our general routine guidance is informational only, not medical advice—if a product stings or causes persistent irritation, stop using it and consult a dermatologist.",
+    },
+    {
+      q: "Is there a beginner skincare routine I can follow step by step?",
+      a: "Yes. Our [January Skin Reset guide](/guides/january-skin-reset-routine/) walks through a calm four-week routine that starts with moisturizer and SPF, adds one hydrating layer, and introduces gentle exfoliation slowly so you can see what suits your skin.",
+    },
+    {
+      q: "Why aren't prices or star ratings shown on beauty product cards?",
+      a: "Prices, shade availability, and ingredient labels can change at any time on third-party retail listings. We omit static prices and ratings so you can check live price on Amazon and verify current shades and ingredients directly before ordering.",
+    },
+  ],
+};
+
+const GUIDES_HUB_FAQS = [
+  {
+    q: "What topics do BigBird Curation guides cover?",
+    a: "Our guides focus on two practical areas: modest neutral capsule wardrobes (seasonal checklists, work outfits, and step-by-step closet planning) and calm, low-clutter daily beauty and skincare routines. Every article is written as an actionable checklist or repeatable formula rather than trend news.",
+  },
+  {
+    q: "Which guide is best if I am building my first capsule wardrobe?",
+    a: "If you want a structured process before buying anything new, start with our [How to Build a Capsule Wardrobe in 7 Steps guide](/guides/how-to-build-a-capsule-wardrobe-2027/). It walks through auditing what you already wear, choosing a neutral palette, and filling only genuine gaps.",
+  },
+  {
+    q: "Are the skincare guides medical advice?",
+    a: "No. All skincare and beauty guides on BigBird Curation are general editorial routine guidance, not medical or dermatological advice. Always patch test first when trying a new formula and consult a dermatologist for persistent skin concerns.",
+  },
+  {
+    q: "How often are BigBird Curation buying guides updated?",
+    a: "Each guide displays its latest updated date near the top of the page. We review guides periodically to keep links working, refine seasonal wardrobe advice, and remove unavailable listings.",
+  },
+];
+
+const CHECKLIST_FAQS = [
+  {
+    q: "What is included in the 5-Minute Neutral Beauty Routine Checklist?",
+    a: "The checklist is a single-page summary of a calm five-step morning routine: gentle cleanse and weekly BHA note (patch test first), barrier hydration, invisible daily broad-spectrum SPF, a sheer soft-focus base with dewy blush, and a muted neutral lip. It is designed to keep your morning routine quick and uncluttered.",
+  },
+  {
+    q: "What happens right after I enter my email address?",
+    a: "You will receive a quick confirmation email within a minute to verify your address (double opt-in). Once you click confirm, your welcome email arrives with the one-page checklist and occasional calm beauty and modest fashion edits.",
+  },
+  {
+    q: "Are there any affiliate links or hidden costs on the checklist page?",
+    a: "No. The checklist page has zero affiliate links and the guide is completely free. You can also read the full routine walkthrough anytime in our [5-Minute Neutral Beauty Routine guide](/guides/everyday-5-minute-neutral-beauty-routine/).",
+  },
+  {
+    q: "How do I unsubscribe or review how my email is handled?",
+    a: "Every email includes a one-click unsubscribe link at the bottom, and we never sell or rent subscriber addresses. Full details on how email signups are handled are listed in our Privacy Policy.",
+  },
+];
+
 function esc(str) {
   return String(str ?? "")
     .replace(/&/g, "&amp;")
@@ -27,6 +123,53 @@ function renderInlineText(str) {
     .replace(/\[([^\]]+)\]\((\/[a-z0-9\/-]+)\)/g, '<a href="$2">$1</a>')
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/\*([^*]+)\*/g, "<em>$1</em>");
+}
+
+function stripInlineMarkdown(str) {
+  return String(str ?? "")
+    .replace(/\[([^\]]+)\]\((\/[a-z0-9\/-]+)\)/g, "$1")
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/\*([^*]+)\*/g, "$1");
+}
+
+function faqSchema(faqs) {
+  if (!faqs || !faqs.length) return null;
+  return {
+    "@type": "FAQPage",
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: stripInlineMarkdown(item.q),
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: stripInlineMarkdown(item.a),
+      },
+    })),
+  };
+}
+
+function renderFaqSection(faqs, idSuffix, { proseWidth = false } = {}) {
+  if (!faqs || !faqs.length) return "";
+  const headingId = `faq-heading-${idSuffix}`;
+  const containerClass = proseWidth ? "container container--prose" : "container";
+  const itemsHtml = faqs
+    .map(
+      (item) => `          <div class="faq-item">
+            <h3 class="faq-question">${esc(stripInlineMarkdown(item.q))}</h3>
+            <p class="faq-answer">${renderInlineText(item.a)}</p>
+          </div>`
+    )
+    .join("\n");
+  return `    <section class="faq-section" aria-labelledby="${esc(headingId)}">
+      <div class="${containerClass}">
+        <div class="faq-header">
+          <span class="eyebrow">Quick Answers</span>
+          <h2 id="${esc(headingId)}">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+${itemsHtml}
+        </div>
+      </div>
+    </section>`;
 }
 
 function toWebp(imgPath) {
@@ -217,7 +360,7 @@ function renderLayout({
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />${extraHeadHtml}
-  <link rel="stylesheet" href="/css/styles.css?v=20261226" />${schemaHtml}
+  <link rel="stylesheet" href="/css/styles.css?v=20270101" />${schemaHtml}
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -484,7 +627,38 @@ ${featured.map((p) => renderProductCard(p, { headingTag: "h3" })).join("\n\n")}
       </div>
     </section>
 
-${renderLeadCapture("home", { linkHeading: true })}`;
+    <section class="editorial-overview-section" aria-labelledby="how-curation-works-heading">
+      <div class="container">
+        <div class="editorial-overview-card">
+          <span class="eyebrow">How BigBird Curation Works</span>
+          <h2 id="how-curation-works-heading">A Calmer Way to Build an Everyday Wardrobe &amp; Vanity</h2>
+          <p>
+            Online shopping for modest women's clothing and daily beauty essentials often feels louder than it needs to be. Instead of publishing endless trend roundups, BigBird Curation gathers a focused edit of dependable neutral staples across <a href="/womens-fashion/">Women's Fashion</a> and <a href="/cosmetics-beauty/">Cosmetics &amp; Beauty</a> so US shoppers can compare practical options without visual clutter.
+          </p>
+          <div class="editorial-overview-grid">
+            <div class="editorial-overview-pillar">
+              <h3>Curated for Real Routines</h3>
+              <p>Every item is curated around neutral color harmony, straightforward ingredients, and repeatable daily wear—from wide-leg office trousers and cashmere-blend knits to barrier creams, invisible SPF, and muted everyday lip shades.</p>
+            </div>
+            <div class="editorial-overview-pillar">
+              <h3>Clear Details &amp; Trade-Offs</h3>
+              <p>Each dedicated product page breaks down fabric blends, routine placement, and a plain-spoken Good to know section so you can weigh fit or texture trade-offs before clicking through to check live price on Amazon.</p>
+            </div>
+            <div class="editorial-overview-pillar">
+              <h3>Step-by-Step Guides</h3>
+              <p>Not sure how pieces work together? Browse our <a href="/guides/">editorial buying guides</a> for seasonal capsule checklists and four-week skincare resets, or download our one-page <a href="/free-checklist/">5-Minute Neutral Beauty Routine Checklist</a>.</p>
+            </div>
+          </div>
+          <p>
+            We never invent prices, star ratings, or product testing claims. Every selection is documented transparently by the BigBird Curation Editorial Desk using stated fabric blends, ingredient lists, and practical styling roles, and we review our collections periodically so links stay accurate and useful. You can read more about our selection standards on our <a href="/about/">About page</a>, or follow our seasonal visual edits on Pinterest.
+          </p>
+        </div>
+      </div>
+    </section>
+
+${renderLeadCapture("home", { linkHeading: true })}
+
+${renderFaqSection(HOME_FAQS, "home")}`;
 
   const schemas = [
     {
@@ -511,6 +685,7 @@ ${renderLeadCapture("home", { linkHeading: true })}`;
         url: `${site.siteUrl}/picks/${p.slug}/`,
       })),
     },
+    faqSchema(HOME_FAQS),
   ];
 
   writeOut(
@@ -614,7 +789,8 @@ ${catProducts.map((p, idx) => renderProductCard(p, { headingTag: "h2", eager: id
     </section>
 
 ${renderLeadCapture(`cat-${cat.slug}`)}
-${relatedGuideHtml}`;
+${relatedGuideHtml}
+${renderFaqSection(CATEGORY_FAQS[cat.id], `cat-${cat.slug}`)}`;
 
     const schemas = [
       breadcrumbSchema(breadcrumbs),
@@ -634,6 +810,7 @@ ${relatedGuideHtml}`;
           url: `${site.siteUrl}/picks/${p.slug}/`,
         })),
       },
+      faqSchema(CATEGORY_FAQS[cat.id]),
     ];
 
     writeOut(
@@ -839,7 +1016,9 @@ ${guides.map((g) => renderGuideCard(g, "h2")).join("\n\n")}
       </div>
     </section>
 
-${renderLeadCapture("guides-hub")}`;
+${renderLeadCapture("guides-hub")}
+
+${renderFaqSection(GUIDES_HUB_FAQS, "guides-hub")}`;
 
   writeOut(
     "guides/index.html",
@@ -862,6 +1041,7 @@ ${renderLeadCapture("guides-hub")}`;
           name: "Editorial Buying & Routine Guides",
           url: `${site.siteUrl}/guides/`,
         },
+        faqSchema(GUIDES_HUB_FAQS),
       ],
       mainContent: hubMain,
     })
@@ -1106,7 +1286,9 @@ ${sectionsHtml}
       </div>
     </section>
 
-${renderLeadCapture(`guide-${guide.slug}`)}`;
+${renderLeadCapture(`guide-${guide.slug}`)}
+
+${renderFaqSection(guide.faqs, `guide-${guide.slug}`, { proseWidth: true })}`;
 
     const schemas = [
       breadcrumbSchema(breadcrumbs),
@@ -1133,6 +1315,7 @@ ${renderLeadCapture(`guide-${guide.slug}`)}`;
         },
         mainEntityOfPage: `${site.siteUrl}${guidePath}`,
       },
+      faqSchema(guide.faqs),
     ];
 
     writeOut(
@@ -1201,9 +1384,19 @@ function buildStaticPages() {
             <li><strong>Honest trade-offs:</strong> Every product page includes a candid <em>Good to know</em> section—we never invent prices, ratings, or exaggerated promises.</li>
           </ul>
 
-          <h2>Reader Transparency</h2>
+          <h2>Our Editorial Process &amp; Selection Criteria</h2>
           <p>
-            BigBird Curation is reader-supported. When you click through our retail links and complete a qualifying purchase on Amazon.com, we earn an affiliate commission at no extra cost to you. Read our full <a href="/affiliate-disclosure/">Affiliate Disclosure</a>, <a href="${esc(site.pinterestUrl)}" target="_blank" rel="noopener noreferrer">Follow ${esc(site.pinterestHandle)} on Pinterest</a>, or reach our editorial desk via our <a href="/contact/">Contact page</a>.
+            Every product brief and buying guide on BigBird Curation is assembled by the <strong>BigBird Curation Editorial Desk</strong> using consistent, practical criteria: fabric or ingredient transparency, modest silhouettes that layer cleanly across seasons, broad everyday utility, and clear fit or texture notes. Rather than claiming hands-on laboratory testing or publishing invented star scores, we document each item's stated specifications, styling role, and practical limitations so readers can decide whether it fits their own closet or bathroom shelf.
+          </p>
+
+          <h2>How Guides &amp; Picks Are Updated</h2>
+          <p>
+            Fashion inventory and cosmetic packaging shift over time. We review our <a href="/guides/">editorial guides</a> and curated product pages periodically to verify active retail links, replace unavailable listings, and refine seasonal wardrobe formulas. Each guide and product brief displays its latest updated date near the top of the page, and we only update a date when meaningful edits have been made.
+          </p>
+
+          <h2>Affiliate Disclosure &amp; Reader Transparency</h2>
+          <p>
+            BigBird Curation is reader-supported. When you click through our retail links and complete a qualifying purchase on Amazon.com, we may earn an affiliate commission at no extra cost to you. Affiliate relationships never influence which trade-offs we note, and we encourage readers to check live price, sizing, and ingredient labels directly on the retailer page before ordering. Read our full <a href="/affiliate-disclosure/">Affiliate Disclosure</a>, <a href="${esc(site.pinterestUrl)}" target="_blank" rel="noopener noreferrer">Follow ${esc(site.pinterestHandle)} on Pinterest</a>, or reach our editorial desk via our <a href="/contact/">Contact page</a>.
           </p>
         </article>
       </div>
@@ -1445,6 +1638,7 @@ function buildStaticPages() {
           url: `${site.siteUrl}/free-checklist/`,
           description: "Get our free one-page 5-Minute Neutral Beauty Routine Checklist plus calm curated beauty and modest fashion picks.",
         },
+        faqSchema(CHECKLIST_FAQS),
       ],
       mainContent: `${renderBreadcrumbs(checklistCrumbs)}
     <section class="page-intro">
@@ -1475,15 +1669,32 @@ function buildStaticPages() {
 
           <p class="cta-microcopy">Check your inbox within a minute to confirm your email. No spam, unsubscribe anytime — see our <a href="/privacy-policy/">Privacy Policy</a>.</p>
 
-          <h2>What’s inside the one-page checklist</h2>
+          <h2>Step-by-Step Preview: What’s Inside</h2>
+          <p>
+            Designed to print or keep saved on your phone, the one-page checklist lays out a repeatable five-minute morning sequence without crowded shelves or complicated layering:
+          </p>
           <ul>
-            <li><strong>Step-by-step morning order:</strong> calm skincare prep, daily broad-spectrum SPF, and effortless five-minute neutral color without counter clutter.</li>
-            <li><strong>Capsule-friendly beauty staples:</strong> dependable formulas and versatile neutral shades that work for workdays and weekends.</li>
-            <li><strong>Thoughtful editorial updates:</strong> occasional curated beauty and modest fashion edits sent straight to your inbox—no spam, unsubscribe anytime.</li>
+            <li><strong>Step 1 — Gentle Prep:</strong> A calm morning rinse or mild cleanser, plus a simple note on keeping leave-on BHA exfoliation to one or two evenings a week (always patch test first).</li>
+            <li><strong>Step 2 — Barrier Hydration:</strong> A plain, fragrance-free moisturizing layer so skin feels comfortable before makeup or cold weather.</li>
+            <li><strong>Step 3 — Daily Broad-Spectrum SPF:</strong> Applying invisible or lightweight sunscreen as your final skincare step every morning.</li>
+            <li><strong>Step 4 — Sheer Base &amp; Soft Flush:</strong> One light complexion layer paired with a blendable neutral blush for an awake, natural finish.</li>
+            <li><strong>Step 5 — Muted Everyday Lip:</strong> A low-maintenance neutral-rose lip finish that pairs smoothly with workwear and weekend outfits.</li>
           </ul>
+
+          <h2>Who This Checklist Is For</h2>
+          <p>
+            This guide is built for busy readers who want a reliable weekday beauty order they can finish in five minutes—especially beginners simplifying an overcrowded bathroom drawer, travelers packing light, or anyone pairing a calm neutral vanity with a <a href="/guides/everyday-5-minute-neutral-beauty-routine/">minimalist everyday routine</a>. You can start with the basics you already own and build slowly rather than buying a full new shelf at once. It is general routine guidance, not medical advice.
+          </p>
+
+          <h2>What Happens After You Sign Up</h2>
+          <p>
+            We use double opt-in so your inbox stays protected and clutter-free. Within a minute of submitting your email, you will receive a short confirmation message asking you to verify your address. Once you click the confirmation link, your welcome email arrives immediately with the one-page checklist, followed by occasional curated beauty and modest fashion edits when new guides are published. We never sell or share subscriber addresses, and every email includes a one-click unsubscribe link—review full details in our <a href="/privacy-policy/">Privacy Policy</a>.
+          </p>
         </div>
       </div>
-    </section>`,
+    </section>
+
+${renderFaqSection(CHECKLIST_FAQS, "free-checklist", { proseWidth: true })}`,
     })
   );
 

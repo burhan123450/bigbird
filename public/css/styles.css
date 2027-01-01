@@ -1937,3 +1937,139 @@ p {
     padding: 24px 16px;
   }
 }
+
+/* ==========================================================================
+   Editorial Overview & FAQ Sections (Plain Stacked, Square Corners)
+   ========================================================================== */
+.editorial-overview-section {
+  padding: 56px 0;
+  border-top: 1px solid var(--border);
+}
+
+.editorial-overview-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 40px 44px;
+}
+
+.editorial-overview-card h2 {
+  font-size: 34px;
+  line-height: 1.18;
+  margin-top: 8px;
+  margin-bottom: 16px;
+}
+
+.editorial-overview-card p {
+  color: var(--body-muted);
+  margin-bottom: 14px;
+  max-width: 72ch;
+}
+
+.editorial-overview-card p:last-child {
+  margin-bottom: 0;
+}
+
+.editorial-overview-card a {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.editorial-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 24px 0 22px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+
+.editorial-overview-pillar h3 {
+  font-size: 22px;
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.editorial-overview-pillar p {
+  font-size: 14.5px;
+  margin-bottom: 0;
+}
+
+.faq-section {
+  padding: 56px 0 64px;
+  border-top: 1px solid var(--border);
+}
+
+.faq-header {
+  margin-bottom: 24px;
+}
+
+.faq-header h2 {
+  font-size: 34px;
+  line-height: 1.18;
+  margin-top: 6px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 24px 28px;
+}
+
+.faq-question {
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.28;
+  color: var(--text);
+  margin: 0 0 10px;
+}
+
+.faq-answer {
+  color: var(--body-muted);
+  font-size: 15px;
+  line-height: 1.65;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.faq-answer a {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .editorial-overview-section,
+  .faq-section {
+    padding: 40px 0;
+  }
+
+  .editorial-overview-card {
+    padding: 28px 20px;
+  }
+
+  .editorial-overview-card h2,
+  .faq-header h2 {
+    font-size: 29px;
+  }
+
+  .editorial-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .faq-item {
+    padding: 20px 18px;
+  }
+
+  .faq-question {
+    font-size: 21px;
+  }
+}
