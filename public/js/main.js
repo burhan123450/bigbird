@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", function () {
     { title: "5-Minute Neutral Beauty Routine Guide", kind: "Blog", href: "/guides/everyday-5-minute-neutral-beauty-routine/", kw: "5-minute neutral beauty routine guide skincare spf makeup" },
     { title: "Neutral Work & Weekend Capsule Guide", kind: "Blog", href: "/guides/everyday-leather-tote-buying-guide/", kw: "neutral work weekend capsule wardrobe guide sweater trousers bags" },
 { title: "7 Modest Work Outfits With Wide-Leg Trousers", kind: "Blog", href: "/guides/modest-work-outfits-wide-leg-trousers/", kw: "modest work outfits wide leg trousers office capsule wardrobe guide" },
-    { title: "Amazon Capsule Wardrobe 2027: 12 Pieces Under $250", kind: "Blog", href: "/guides/amazon-capsule-wardrobe-2027/", kw: "amazon capsule wardrobe 2027 budget neutral staples outfits guide" },
+    { title: "Amazon Capsule Wardrobe 2027: 12 Everyday Neutral Pieces", kind: "Blog", href: "/guides/amazon-capsule-wardrobe-2027/", kw: "amazon capsule wardrobe 2027 budget neutral staples outfits guide" },
     { title: "Deep Winter Capsule Wardrobe 2027: 25 Essentials", kind: "Blog", href: "/guides/deep-winter-capsule-wardrobe-2027/", kw: "deep winter dark winter capsule wardrobe 2027 jewel tones emerald sapphire burgundy outfits guide" },
     { title: "Winter Capsule Wardrobe 2027: Checklist & Outfits", kind: "Blog", href: "/guides/winter-capsule-wardrobe-2027/", kw: "winter capsule wardrobe 2027 checklist wool coat puffer boots layering outfits guide" },
     { title: "How to Build a Capsule Wardrobe in 7 Steps (2027)", kind: "Blog", href: "/guides/how-to-build-a-capsule-wardrobe-2027/", kw: "how to build capsule wardrobe 7 steps wear first method declutter color palette outfit formulas guide" },
