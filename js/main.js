@@ -80,7 +80,8 @@ document.addEventListener("DOMContentLoaded", function () {
     { title: "Free 5-Minute Beauty Routine Checklist", kind: "Free Guide", href: "/free-checklist/", kw: "free 5-minute neutral beauty routine checklist printable signup guide" },
     { title: "The January Skin Reset: A Simple 4-Week Routine for Beginners", kind: "Blog", href: "/guides/january-skin-reset-routine/", kw: "january skin reset routine 4 week beginners cerave spf cosrx snail bha skincare guide" },
     { title: "How to Choose the Right Shade of Neutral Lipstick", kind: "Blog", href: "/guides/how-to-choose-neutral-lipstick-shade/", kw: "how to choose neutral lipstick shade nude lipstick undertone cool warm olive lip liner guide" },
-    { title: "The Complete Capsule Wardrobe Checklist (2027)", kind: "Blog", href: "/guides/capsule-wardrobe-checklist-2027/", kw: "complete capsule wardrobe checklist 2027 essentials basics 25 35 50 piece minimalist closet guide" }
+    { title: "The Complete Capsule Wardrobe Checklist (2027)", kind: "Blog", href: "/guides/capsule-wardrobe-checklist-2027/", kw: "complete capsule wardrobe checklist 2027 essentials basics 25 35 50 piece minimalist closet guide" },
+    { title: "Best Wide-Leg Work Pants on Amazon: 3 Picks Compared", kind: "Blog", href: "/guides/best-wide-leg-work-pants-amazon/", kw: "best wide leg work pants amazon prettygarden g4free shiftready btfbm trousers fit length comparison guide" }
   ];
 
   function runSearch(q) {
