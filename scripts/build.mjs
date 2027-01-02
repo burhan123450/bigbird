@@ -1180,13 +1180,8 @@ ${sec.gallery
             </div>`;
         } else if (sec.productCard) {
           const pc = sec.productCard;
-          const pcPinHref = pinCreateUrl({
-            pageUrl: `${site.siteUrl}${guidePath}`,
-            mediaPath: pc.image,
-            description: `${pc.title} — ${pc.summary} | ${site.brandName}`,
-          });
-          callout = `            <div class="inline-product-callout">
-              <div class="inline-callout-media inline-callout-media--natural">
+          const pcMediaHtml = pc.image
+            ? `\n              <div class="inline-callout-media inline-callout-media--natural">
                 ${pictureTag({
                   src: pc.image,
                   alt: pc.imageAlt,
@@ -1194,11 +1189,17 @@ ${sec.gallery
                   height: pc.height,
                   loading: "lazy",
                 })}
-                <a class="pin-save" href="${pcPinHref}" target="_blank" rel="noopener noreferrer" aria-label="Save ${esc(pc.title)} to Pinterest">
+                <a class="pin-save" href="${pinCreateUrl({
+                  pageUrl: `${site.siteUrl}${guidePath}`,
+                  mediaPath: pc.image,
+                  description: `${pc.title} — ${pc.summary} | ${site.brandName}`,
+                })}" target="_blank" rel="noopener noreferrer" aria-label="Save ${esc(pc.title)} to Pinterest">
                   ${PIN_ICON_SVG}
                   Save
                 </a>
-              </div>
+              </div>`
+            : "";
+          callout = `            <div class="inline-product-callout${pc.image ? "" : " inline-product-callout--no-media"}">${pcMediaHtml}
               <div class="inline-callout-body">
                 <span class="pick-store">${esc(storeName)} &middot; ${esc(pc.subcategory)}</span>
                 <h3 class="inline-callout-title">${esc(pc.title)}</h3>

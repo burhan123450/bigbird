@@ -1232,6 +1232,10 @@ p {
   margin: 16px 0;
 }
 
+.inline-product-callout--no-media {
+  grid-template-columns: 1fr;
+}
+
 .inline-callout-media {
   position: relative;
   width: 100%;
